@@ -42,6 +42,7 @@
       notices: `<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M13 45h38l-4.5-6.5V27a14.5 14.5 0 0 0-29 0v11.5L13 45Z"/><path d="M29 12v-1a3 3 0 0 1 6 0v1M26 51a6.5 6.5 0 0 0 12 0"/></svg>`,
       library: `<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M11 15h10v38H11zM24 9h10v44H24zM38 13l10-3 9 40-10 3z"/><path d="M14 22h4M27 17h4M42 21l7-2"/></svg>`,
       ebook: `<svg viewBox="0 0 64 64" aria-hidden="true"><rect x="13" y="5" width="38" height="54" rx="1"/><path d="M20 18c5-1.3 9.4.1 12 3.2v21c-3.6-3-8-4.1-12-3.2ZM44 18c-5-1.3-9.4.1-12 3.2v21c3.6-3 8-4.1 12-3.2Z"/><path d="M24 27h5M35 27h5M24 33h5M35 33h5M29 51h6"/></svg>`,
+      forum: `<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M7 11h31v24H19L10 44v-9H7z"/><path d="M26 23h31v21H45l-8 8v-8H26z"/><path d="M15 21h15M15 27h10M34 32h15M34 38h9"/></svg>`,
       arrowUpRight: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke-width="1.8"/></svg>`,
       arrowLeft: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7M8 12h11"/></svg>`,
       arrowRight: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7M5 12h11"/></svg>`,
@@ -143,6 +144,10 @@
             <a class="shortcut" href="${escapeHTML(ebooksUrl.href)}" target="_blank" rel="noopener noreferrer" data-open-new-tab>
               <span class="shortcut-icon">${icon('ebook')}</span>
               <span class="shortcut-label">Ebooks</span>
+            </a>
+            <a class="shortcut" href="https://ava.ufpe.br/extensao/mod/forum/view.php?id=584" target="_blank" rel="noopener noreferrer" data-open-new-tab>
+              <span class="shortcut-icon">${icon('forum')}</span>
+              <span class="shortcut-label">Fórum de apresentação</span>
             </a>
           </div>
         </section>
@@ -589,6 +594,8 @@
               src="${escapeHTML(embedUrl)}"
               title="${title}: ${description}"
               loading="lazy"
+              scrolling="no"
+              frameborder="0"
               allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
               referrerpolicy="strict-origin-when-cross-origin"
               allowfullscreen></iframe>
@@ -2134,7 +2141,7 @@
   }
 
   function visibleCards() {
-    if (window.innerWidth <= 720) return 1;
+    if (window.innerWidth <= 900) return 1;
     if (window.innerWidth <= 980) return 2;
     return 3;
   }

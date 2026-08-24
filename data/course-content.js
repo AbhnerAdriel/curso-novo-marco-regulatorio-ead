@@ -2416,9 +2416,9 @@
                     id: 'documentos-institucionais-modulo-03',
                     label: 'Documentos institucionais UFPE/SPREAD',
                     items: [
-                      { type: 'Guia orientador', text: 'UNIVERSIDADE FEDERAL DE PERNAMBUCO. Secretaria de Programas de Educação Aberta e Digital. Guia Orientador para Adequação dos Cursos de Licenciatura ao Novo Marco Legal da Educação a Distância. Produção: Dayse Patrícia Pereira Barbosa. Recife: UFPE/SPREAD/UAB, 2025.' },
-                      { type: 'Guia orientador', text: 'UNIVERSIDADE FEDERAL DE PERNAMBUCO. Secretaria de Programas de Educação Aberta e Digital. Guia orientador para adequação dos cursos de licenciatura ao novo marco legal da EaD. Recife: EAD UFPE/SPREAD, 2025.' },
-                      { type: 'Volume 2', text: 'UNIVERSIDADE FEDERAL DE PERNAMBUCO. Secretaria de Programas de Educação Aberta e Digital. Regulação da Educação a Distância no Brasil: trajetória normativa, qualidade e o novo marco regulatório. Volume 2. Recife: UFPE/SPREAD, 2026.' }
+                      { type: 'Guia orientador', text: 'UNIVERSIDADE FEDERAL DE PERNAMBUCO. Secretaria de Programas de Educação Aberta e Digital. Guia Orientador para Adequação dos Cursos de Licenciatura ao Novo Marco Legal da Educação a Distância. Produção: Dayse Patrícia Pereira Barbosa. Recife: UFPE/SPREAD/UAB, 2025.', href: 'https://ava.ufpe.br/extensao/pluginfile.php/10032/mod_folder/content/0/Guia%20-%20Novo%20Marco%20Regulat%C3%B3rio%20%283%29.pdf', linkLabel: 'Acessar guia' },
+                      { type: 'Guia orientador', text: 'UNIVERSIDADE FEDERAL DE PERNAMBUCO. Secretaria de Programas de Educação Aberta e Digital. Guia orientador para adequação dos cursos de licenciatura ao novo marco legal da EaD. Recife: EAD UFPE/SPREAD, 2025.', href: 'https://ava.ufpe.br/extensao/pluginfile.php/10032/mod_folder/content/0/Guia%20-%20Novo%20Marco%20Regulat%C3%B3rio%20%283%29.pdf', linkLabel: 'Acessar guia' },
+                      { type: 'Volume 2', text: 'UNIVERSIDADE FEDERAL DE PERNAMBUCO. Secretaria de Programas de Educação Aberta e Digital. Regulação da Educação a Distância no Brasil: trajetória normativa, qualidade e o novo marco regulatório. Volume 2. Recife: UFPE/SPREAD, 2026.', href: 'https://ava.ufpe.br/extensao/pluginfile.php/10032/mod_folder/content/0/Ebook%20-%20Volume%2002.pdf', linkLabel: 'Acessar e-book' }
                     ]
                   }
                 ]

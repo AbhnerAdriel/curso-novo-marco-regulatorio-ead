@@ -557,16 +557,24 @@ html[data-view="module"] body {
 .lesson-media__frame {
   position: relative;
   isolation: isolate;
+  min-width: 0;
   aspect-ratio: 16 / 9;
+  overflow: hidden;
   background: var(--neutral-950);
 }
 
 .lesson-media iframe,
 .lesson-media__frame > img {
+  position: absolute;
+  inset: 0;
+  display: block;
   width: 100%;
   height: 100%;
+  max-width: 100%;
   border: 0;
 }
+
+.lesson-media iframe { overflow: hidden; }
 
 .lesson-media__frame > img {
   object-fit: cover;
