@@ -205,6 +205,53 @@ img { max-width: 100%; display: block; }
 }
 .guide-link:hover svg { transform: translate(3px,-3px); }
 
+.pedagogical-project-link {
+  width: min(100%, 265px);
+  min-height: 48px;
+  margin-top: .9rem;
+  padding: .6rem .7rem;
+  display: grid;
+  grid-template-columns: 18px minmax(0, 1fr) 14px;
+  gap: .4rem;
+  align-items: center;
+  color: var(--ink);
+  background: var(--cyan);
+  border: 2px solid var(--cyan);
+  border-radius: 999px;
+  font-family: var(--font-display);
+  font-size: .66rem;
+  font-weight: 800;
+  letter-spacing: .04em;
+  line-height: 1.1;
+  white-space: nowrap;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: color var(--duration-fast) var(--ease-standard), background-color var(--duration-fast) var(--ease-standard), border-color var(--duration-fast) var(--ease-standard), transform var(--duration-fast) var(--ease-standard);
+}
+
+.pedagogical-project-link__icon {
+  width: 18px;
+  height: 21px;
+  display: grid;
+  place-items: center;
+  color: var(--ink);
+}
+
+.pedagogical-project-link svg {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.pedagogical-project-link__icon svg { width: 100%; height: 100%; }
+.pedagogical-project-link:hover { color: var(--ink); background: var(--white); border-color: var(--white); transform: translateY(-2px); }
+.pedagogical-project-link:hover .pedagogical-project-link__icon { color: var(--ink); }
+.pedagogical-project-link:focus-visible { outline: 3px solid var(--cyan); outline-offset: 4px; }
+
 .hero-wave {
   position: absolute;
   z-index: 3;
@@ -651,6 +698,7 @@ html.reveal-ready [data-reveal].is-reveal-immediate {
   .course-presentation__layout { width: min(calc(100% - 2rem), 680px); gap: 2.5rem; }
   .course-presentation__header h2 { font-size: clamp(2.3rem, 9vw, 3.25rem); }
   .guide-link { width: 100%; max-width: 330px; }
+  .pedagogical-project-link { width: min(100%, 265px); max-width: 265px; }
   .metrics-grid { grid-template-columns: 1fr 1fr; }
   .metric + .metric { border-left: 1px solid rgba(0,179,211,.55); }
   .metric:nth-child(3) { border-left: 0; }
@@ -677,6 +725,7 @@ html.reveal-ready [data-reveal].is-reveal-immediate {
   }
   .course-title { font-size: clamp(2.2rem, 9.5vw, 2.55rem); }
   .guide-link { min-height: 56px; padding-inline: 1.1rem; }
+  .pedagogical-project-link { font-size: .64rem; }
 }
 
 @media (max-width: 360px) {

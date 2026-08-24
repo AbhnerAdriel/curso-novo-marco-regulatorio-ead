@@ -539,16 +539,6 @@
             headingSize: 'compact',
             blocks: [
               {
-                type: 'video',
-                slot: 'lead',
-                title: 'Vídeo de abertura',
-                description: 'Conceitos fundamentais da nova legislação da Educação a Distância',
-                provider: 'Eduplay',
-                embedUrl: '',
-                poster: 'assets/mulher-negra-olhando-para-com.webp',
-                posterAlt: 'Participante acompanhando uma formação on-line em um notebook'
-              },
-              {
                 type: 'narrative',
                 heading: 'Apresentação',
                 paragraphs: [
@@ -1893,6 +1883,8 @@
         status: 'published',
         cardTitle: 'Licenciaturas e a Atuação do Tutor no Novo Marco Regulatório',
         title: 'Licenciaturas e a Atuação do Tutor no Novo Marco Regulatório',
+        banner: 'assets/banner-modulo-03.webp',
+        bannerPosition: 'center',
         pages: [
           {
             id: '01',
@@ -1900,7 +1892,7 @@
             unit: 'Unidade 01',
             title: 'O Novo Marco das Licenciaturas: a Resolução CNE/CP nº 4/2024 e os núcleos formativos',
             blocks: [
-              { type: 'video', slot: 'lead', title: 'Vídeo de abertura do Módulo 3', description: 'Licenciaturas e a atuação do tutor no novo marco regulatório', provider: 'Eduplay' },
+              { type: 'video', slot: 'lead', title: 'Vídeo de abertura do Módulo 3', description: 'Licenciaturas e a atuação do tutor no novo marco regulatório', provider: 'Eduplay', embedUrl: 'https://eduplay.rnp.br/app/video/embed/465302' },
               {
                 type: 'narrative',
                 heading: 'Quatro núcleos para organizar a formação docente',
@@ -2440,13 +2432,15 @@
         status: 'published',
         cardTitle: 'O Tutor da UAB diante do Novo Cenário',
         title: 'O Tutor da UAB diante do Novo Cenário: comunicação, acompanhamento e boas práticas',
+        banner: 'assets/banner-modulo-04.webp',
+        bannerPosition: 'center',
         pages: [
           {
             id: '01',
-            label: 'Abertura',
-            unit: 'Abertura do módulo',
-            title: 'O Tutor da UAB diante do Novo Cenário',
-            navTitle: 'Vídeo de abertura',
+            label: 'Abertura e apresentação',
+            unit: 'Unidade 01',
+            title: 'O Tutor da UAB diante do Novo Cenário: comunicação, acompanhamento e boas práticas',
+            navTitle: 'Abertura e apresentação',
             headingSize: 'compact',
             blocks: [
               {
@@ -2454,17 +2448,9 @@
                 slot: 'lead',
                 title: 'Vídeo de abertura do Módulo 4',
                 description: 'O Tutor da UAB diante do Novo Cenário: comunicação, acompanhamento e boas práticas',
-                provider: 'Eduplay'
-              }
-            ]
-          },
-          {
-            id: '02',
-            label: 'Apresentação',
-            unit: 'Unidade 01',
-            title: 'O Tutor da UAB diante do Novo Cenário: comunicação, acompanhamento e boas práticas',
-            headingSize: 'compact',
-            blocks: [
+                provider: 'Eduplay',
+                embedUrl: 'https://eduplay.rnp.br/app/video/embed/466776'
+              },
               {
                 type: 'narrative',
                 heading: 'Apresentação',
@@ -2504,17 +2490,18 @@
             ]
           },
           {
-            id: '03',
+            id: '02',
             label: 'Situação-problema',
             unit: 'Unidade 01',
             title: 'Um estudante que quase “desapareceu” das atividades',
             headingSize: 'compact',
             blocks: [
               {
-                type: 'imagePlaceholder',
-                heading: 'Um estudante com dificuldades de acesso e baixa visão',
-                description: 'Imagem a inserir: fotografia correspondente ao contexto da situação-problema, com referência de estilo e enquadramento do material-fonte.',
-                caption: 'Imagem de referência — substituir por imagem correspondente ao contexto desta situação-problema.'
+                type: 'contentImage',
+                src: 'assets/imagem-pagina02mod04.webp',
+                alt: 'Três estudantes participam de uma atividade colaborativa em torno de um notebook que exibe uma interface de alto contraste.',
+                captionTitle: 'Acessibilidade digital',
+                caption: 'Estudante com baixa visão participa de uma atividade acadêmica colaborativa, utilizando recursos digitais de ampliação e alto contraste para acessar o conteúdo.'
               },
               {
                 type: 'scenario',
@@ -2553,7 +2540,7 @@
             ]
           },
           {
-            id: '04',
+            id: '03',
             label: 'Comunicação e acompanhamento',
             unit: 'Unidade 01 · Capítulo 01',
             title: 'Comunicação e acompanhamento no cotidiano da tutoria',
@@ -2587,7 +2574,7 @@
             ]
           },
           {
-            id: '05',
+            id: '04',
             label: 'Docência, mediação e tutoria',
             unit: 'Unidade 01 · Capítulo 02',
             title: 'Quem faz o quê: docência, mediação pedagógica e tutoria',
@@ -2646,7 +2633,7 @@
             ]
           },
           {
-            id: '06',
+            id: '05',
             label: 'Infraestrutura e acessibilidade',
             unit: 'Unidade 01 · Capítulo 03',
             title: 'Infraestrutura, acessibilidade e o papel do tutor',
@@ -2732,7 +2719,7 @@
             ]
           },
           {
-            id: '07',
+            id: '06',
             label: 'Apresentação',
             unit: 'Unidade 02',
             title: 'Estudos de Caso: Aplicando os Conhecimentos do Curso de Formação de Tutores',
@@ -2786,17 +2773,18 @@
             ]
           },
           {
-            id: '08',
+            id: '07',
             label: 'Situação-problema',
             unit: 'Unidade 02',
             title: 'Três decisões para um tutor experiente',
             headingSize: 'compact',
             blocks: [
               {
-                type: 'imagePlaceholder',
-                heading: 'Decisões em um processo de transição',
-                description: 'Imagem a inserir: fotografia correspondente ao contexto da situação-problema, com referência de estilo e enquadramento do material-fonte.',
-                caption: 'Imagem de referência — substituir por imagem correspondente ao contexto desta situação-problema.'
+                type: 'contentImage',
+                src: 'assets/imagem-pagina07mod04.webp',
+                alt: 'Equipe reunida em torno de uma mesa, analisando um diagrama para planejar decisões durante a transição do curso.',
+                captionTitle: 'Planejamento da transição',
+                caption: 'Tutor e equipe acadêmica analisam alternativas para adequar o curso às novas normas, construindo coletivamente decisões para o período de transição.'
               },
               {
                 type: 'scenario',
@@ -2821,7 +2809,7 @@
             ]
           },
           {
-            id: '09',
+            id: '08',
             label: 'Estudo de caso 1',
             unit: 'Unidade 02 · Capítulo 01',
             title: 'Uma licenciatura 100% EaD diante da vedação legal',
@@ -2875,7 +2863,7 @@
             ]
           },
           {
-            id: '10',
+            id: '09',
             label: 'Estudo de caso 2',
             unit: 'Unidade 02 · Capítulo 02',
             title: 'Quem conduz a atividade síncrona mediada?',
@@ -2916,7 +2904,7 @@
             ]
           },
           {
-            id: '11',
+            id: '10',
             label: 'Estudo de caso 3',
             unit: 'Unidade 02 · Capítulo 03',
             title: 'A adequação do PPC e o apoio do tutor durante a transição',
@@ -2990,7 +2978,7 @@
             ]
           },
           {
-            id: '12',
+            id: '11',
             label: 'Avaliação final',
             unit: 'Avaliação',
             title: 'Avaliação final somativa do curso',
@@ -2999,15 +2987,18 @@
               {
                 type: 'assessmentPlaceholder',
                 heading: 'Avaliação final somativa do curso',
+                status: 'Avaliação disponível',
+                actionLabel: 'Acessar avaliação final',
+                actionHref: 'https://ava.ufpe.br/extensao/mod/quiz/view.php?id=587',
                 paragraphs: [
-                  'Esta página reúne a avaliação final somativa do Curso de Formação de Tutores UAB/UFPE, com questões sorteadas de um banco de questões, cobrindo os conteúdos trabalhados ao longo das 40 horas do curso: a trajetória histórica e regulatória da EaD, os conceitos do Decreto nº 12.456/2025, os formatos de oferta, a docência, a mediação pedagógica, a tutoria, a avaliação, os núcleos formativos da Resolução CNE/CP nº 4/2024 e a adequação de PPCs.',
+                  'Esta página apresenta a avaliação final somativa do Curso de Formação de Tutores UAB/UFPE, com questões sorteadas de um banco de questões, cobrindo os conteúdos trabalhados ao longo das 40 horas do curso: a trajetória histórica e regulatória da EaD, os conceitos do Decreto nº 12.456/2025, os formatos de oferta, a docência, a mediação pedagógica, a tutoria, a avaliação, os núcleos formativos da Resolução CNE/CP nº 4/2024 e a adequação de PPCs.',
                   'A aprovação, conforme o aproveitamento mínimo definido pela SPREAD, dá direito à certificação como tutor da UAB/UFPE.'
                 ]
               }
             ]
           },
           {
-            id: '13',
+            id: '12',
             label: 'Referências',
             unit: 'Módulo 04',
             title: 'Referências',
@@ -3018,7 +3009,7 @@
                 showCount: false,
                 eyebrow: 'Fontes utilizadas no Módulo 04',
                 heading: 'Referências e aprofundamentos',
-                introduction: 'O Módulo 4 encerra o Curso de Formação de Tutores UAB/UFPE. Está estruturado em 13 páginas, divididas em duas unidades: a Unidade 01 (Páginas 01 a 05) trata da atuação cotidiana do tutor — comunicação, acompanhamento, boas práticas e acessibilidade —, e a Unidade 02 (Páginas 06 a 10) reúne três estudos de caso que integram os conteúdos de todo o curso. As páginas de abertura, avaliação e referências completam o módulo. Cada página é independente e pode ser acessada diretamente pelo menu do curso no AVA.',
+                introduction: 'O Módulo 4 encerra o Curso de Formação de Tutores UAB/UFPE. Está estruturado em 12 páginas, divididas em duas unidades: a Unidade 01 (Páginas 01 a 05) trata da atuação cotidiana do tutor — comunicação, acompanhamento, boas práticas e acessibilidade —, e a Unidade 02 (Páginas 06 a 10) reúne três estudos de caso que integram os conteúdos de todo o curso. As páginas de abertura, avaliação e referências completam o módulo. Cada página é independente e pode ser acessada diretamente pelo menu do curso no AVA.',
                 groups: [
                   {
                     id: 'legislacao-modulo-04',
