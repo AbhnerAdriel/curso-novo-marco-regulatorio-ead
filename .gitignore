@@ -1,2 +1,6 @@
 # Perfis e artefatos locais de auditorias automatizadas
 .tmp-*/
+
+# Saídas reproduzíveis do build e das conferências no navegador
+dist/
+node_modules/

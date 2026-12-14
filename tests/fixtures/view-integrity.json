@@ -1,0 +1,276 @@
+{
+  "home": {
+    "textSha256": "ddac081ac18bf5fa1a516ce5a61d5a92196162f93279393f1b8e0151875b8e2e",
+    "externalUrls": [
+      "http://localhost/index.html#/guia",
+      "https://heyzine.com/flip-book/ae961aa546.html",
+      "https://eduplay.rnp.br/app/video/embed/465268",
+      "https://ava.ufpe.br/extensao/mod/forum/view.php?id=559",
+      "http://localhost/index.html#/biblioteca",
+      "http://localhost/index.html#/ebooks",
+      "https://ava.ufpe.br/extensao/mod/forum/view.php?id=584"
+    ]
+  },
+  "guia": {
+    "textSha256": "882858b0cf1370944d4be606e42288e3a0cce22c6957e9e7d8255672d8cca5d3",
+    "externalUrls": []
+  },
+  "avisos": {
+    "textSha256": "a0e78939fe200b7205496da4176d8758b94990a836a39c94746ba401ac66281c",
+    "externalUrls": []
+  },
+  "biblioteca": {
+    "textSha256": "29e1fc6e204f020e0ddc737a78ff094b201324f94e7551d3de95f1b56792883f",
+    "externalUrls": [
+      "https://ava.ufpe.br/extensao/pluginfile.php/10032/mod_folder/content/0/Artigo_1_Decreto_12456_2025.docx.pdf",
+      "https://ava.ufpe.br/extensao/pluginfile.php/10032/mod_folder/content/0/Artigo_2_Portaria_MEC_378_2025.docx.pdf",
+      "https://ava.ufpe.br/extensao/pluginfile.php/10032/mod_folder/content/0/Artigo_3_Resolucao_CNE_CP_4_2024.docx.pdf",
+      "https://ava.ufpe.br/extensao/pluginfile.php/10032/mod_folder/content/0/Artigo_4_O_Marco_Regulatorio_dos_cursos_de_graduacao_a_dist.pdf",
+      "https://ava.ufpe.br/extensao/pluginfile.php/10032/mod_folder/content/0/Artigo_5_Portaria-n-506-de-14-de-julho-de-2025.pdf",
+      "https://ava.ufpe.br/extensao/pluginfile.php/10032/mod_folder/content/0/Guia%20-%20Novo%20Marco%20Regulat%C3%B3rio%20%283%29.pdf"
+    ]
+  },
+  "ebooks": {
+    "textSha256": "72331c5958979fccc88338537e0b5e8123875a97abede42db465d613072976dd",
+    "externalUrls": [
+      "https://ava.ufpe.br/extensao/pluginfile.php/10032/mod_folder/content/0/Ebook%20-%20Volume%2001.pdf",
+      "https://ava.ufpe.br/extensao/pluginfile.php/10032/mod_folder/content/0/Ebook%20-%20Volume%2002.pdf"
+    ]
+  },
+  "modulo-01/pagina-01": {
+    "textSha256": "c498ce77060fc7798fb3f70cfbc5ac53b0b2735b8d61b206ece9108518921947",
+    "externalUrls": [
+      "https://eduplay.rnp.br/app/video/embed/465269"
+    ]
+  },
+  "modulo-01/pagina-02": {
+    "textSha256": "6cb23a3f8156d681d3fbbf970723e8a11759bbfb9da6376837cd65744fd21cfe",
+    "externalUrls": []
+  },
+  "modulo-01/pagina-03": {
+    "textSha256": "6c14477b8ea94ca1fd110316a1a8f9c6b00b36b62798d7d01274a30aafef4dd3",
+    "externalUrls": []
+  },
+  "modulo-01/pagina-04": {
+    "textSha256": "a1300661ee84cbb9b53d2dd26bd5885f96ee38f4dcc56659e2298869ed555be0",
+    "externalUrls": []
+  },
+  "modulo-01/pagina-05": {
+    "textSha256": "730d1a2f122f57d7dac17a85e89af4f47b1b8195e9645305c4d0c71ac6c79ee4",
+    "externalUrls": []
+  },
+  "modulo-01/pagina-06": {
+    "textSha256": "ad2f31b6ad56c17702ab96b4bc243e0218b8158bd07aa48853bccbbcc05f80ad",
+    "externalUrls": []
+  },
+  "modulo-01/pagina-07": {
+    "textSha256": "f9b5098cb1fe92801ae5cc0eff06a9723a920878f96d4463779fe1c54cce91e5",
+    "externalUrls": []
+  },
+  "modulo-01/pagina-08": {
+    "textSha256": "426b33d017964951b85b0e2d40e7c35cefee346058d19e24622ca31b5f247cd9",
+    "externalUrls": []
+  },
+  "modulo-01/pagina-09": {
+    "textSha256": "41b5c6a6b01942fabf9f97d7648cb517660614dbad39c631c26077a2b30fcdf2",
+    "externalUrls": []
+  },
+  "modulo-01/pagina-10": {
+    "textSha256": "26d4d463787ffd96acb9fadb03e4911dffb47251f7023aed4bd1782fda1e13d8",
+    "externalUrls": []
+  },
+  "modulo-02/pagina-01": {
+    "textSha256": "cb55c0de69390541614252cf777903103acee4346ab256c6c738dda59feab06b",
+    "externalUrls": [
+      "https://eduplay.rnp.br/app/video/embed/465299",
+      "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12456.htm",
+      "https://www.gov.br/mec/pt-br/acesso-a-informacao/perguntas-frequentes/educacao-a-distancia/quais-os-formatos-de-oferta",
+      "https://www.in.gov.br/web/dou/-/portaria-mec-n-378-de-19-de-maio-de-2025-630395302",
+      "https://www.in.gov.br/en/web/dou/-/portaria-mec-n-506-de-10-de-julho-de-2025-641610361"
+    ]
+  },
+  "modulo-02/pagina-02": {
+    "textSha256": "5e75d396290374be33a9b07543b6066482091030a95a5b160073b25b92a9f4fd",
+    "externalUrls": []
+  },
+  "modulo-02/pagina-03": {
+    "textSha256": "0bde8249d6f14ac0583139cfd1b5678e568289e7f79a8e5499e909c26c652be9",
+    "externalUrls": []
+  },
+  "modulo-02/pagina-04": {
+    "textSha256": "460bcec65b92ec28e6c976129958ef58b4976fbf2dc2d04c1f717b9abdbb0d13",
+    "externalUrls": [
+      "https://www.in.gov.br/web/dou/-/portaria-mec-n-378-de-19-de-maio-de-2025-630395302",
+      "https://mecnormas.mec.gov.br/pesquisa/detalhar/4599",
+      "https://www.gov.br/mec/pt-br/acesso-a-informacao/perguntas-frequentes/educacao-a-distancia/as-mudancas-se-aplicam-imediatamente"
+    ]
+  },
+  "modulo-02/pagina-05": {
+    "textSha256": "3840ee3c74257019884805797bd7322feb2bd012cf57e18e3227bc11edc7e04d",
+    "externalUrls": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12456.htm",
+      "https://www.in.gov.br/en/web/dou/-/portaria-mec-n-506-de-10-de-julho-de-2025-641610361"
+    ]
+  },
+  "modulo-02/pagina-06": {
+    "textSha256": "7832960f149dd95c0af91238692564129c9ba6ee12fe0d4782be6e98a51c3528",
+    "externalUrls": []
+  },
+  "modulo-02/pagina-07": {
+    "textSha256": "f7a9aadff36d966027b9e1a0a0be3d892ba1b69e62bd968bf9ace26458b92709",
+    "externalUrls": []
+  },
+  "modulo-02/pagina-08": {
+    "textSha256": "5054b077af83c43711b19de85f531388260d46c91e2418d5d04326b88633a70f",
+    "externalUrls": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12456.htm",
+      "https://www.in.gov.br/en/web/dou/-/portaria-mec-n-506-de-10-de-julho-de-2025-641610361"
+    ]
+  },
+  "modulo-02/pagina-09": {
+    "textSha256": "b4efadb3c84b2c92e35a48e4f98000f3619c517b195f6a99f736c21909e7c0d0",
+    "externalUrls": []
+  },
+  "modulo-02/pagina-10": {
+    "textSha256": "4ae1f0ed3f14c54470312835ad2bf41d2673b59c940e6a61f4f7a5825633a6db",
+    "externalUrls": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12456.htm",
+      "https://www.gov.br/mec/pt-br/politica-regulacao-supervisao-educacao-superior/ead/documentos/referenciais_qualidade.pdf"
+    ]
+  },
+  "modulo-02/pagina-11": {
+    "textSha256": "f8f3a1d655f3a31284b7260e6d15f87e2ec6304536ba8e4c6cd65c63ab5f31d0",
+    "externalUrls": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12456.htm",
+      "https://www.in.gov.br/web/dou/-/portaria-mec-n-378-de-19-de-maio-de-2025-630395302",
+      "https://mecnormas.mec.gov.br/pesquisa/detalhar/4599",
+      "https://www.in.gov.br/en/web/dou/-/portaria-mec-n-506-de-10-de-julho-de-2025-641610361",
+      "https://mecnormas.mec.gov.br/pesquisa/detalhar/7460",
+      "https://www.gov.br/mec/pt-br/politica-regulacao-supervisao-educacao-superior/ead/documentos/referenciais_qualidade.pdf",
+      "https://mecnormas.mec.gov.br/pesquisa/detalhar/5042",
+      "https://www.gov.br/mec/pt-br/acesso-a-informacao/perguntas-frequentes/educacao-a-distancia/quais-os-formatos-de-oferta",
+      "https://www.gov.br/mec/pt-br/politica-regulacao-supervisao-educacao-superior/ead/documentos/flyer.pdf",
+      "https://www.gov.br/mec/pt-br/politica-regulacao-supervisao-educacao-superior/ead/documentos/referenciais_qualidade.pdf",
+      "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/articulacao-e-inovacao-em-educacao-aberta/sistema-universidade-aberta-do-brasil/normativos-uab",
+      "https://mecnormas.mec.gov.br/",
+      "https://www.youtube.com/watch?v=5C6vchlQXiA",
+      "https://www.youtube.com/watch?v=4LtbAsI5Jrw"
+    ]
+  },
+  "modulo-03/pagina-01": {
+    "textSha256": "3b8f44ebfcb71b262cd786218bfdfc1402918a0564925227a1a965c5c47a2c25",
+    "externalUrls": [
+      "https://eduplay.rnp.br/app/video/embed/465302",
+      "https://www.gov.br/mec/pt-br/cne/resolucoes-cp-2024"
+    ]
+  },
+  "modulo-03/pagina-02": {
+    "textSha256": "ec7894303889b231f2b597e22d46e97046bec24c1498dd977f5eb2692fc1325c",
+    "externalUrls": []
+  },
+  "modulo-03/pagina-03": {
+    "textSha256": "5bdac194ffdb19f4bb51fb05b30e7a9bce6f68d94e0da78d69bfffcf7b4fde80",
+    "externalUrls": []
+  },
+  "modulo-03/pagina-04": {
+    "textSha256": "11e0b5f0961644433f8f32864a20cc9b8fa25e7a36adbeeb003902174c81f266",
+    "externalUrls": [
+      "https://www.gov.br/mec/pt-br/politica-regulacao-supervisao-educacao-superior/ead/legislacao",
+      "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12456.htm"
+    ]
+  },
+  "modulo-03/pagina-05": {
+    "textSha256": "7c8b84937e23eba7e9f26b3afdf0bba259d798cecd3ac7a14eb79f1348131b2e",
+    "externalUrls": []
+  },
+  "modulo-03/pagina-06": {
+    "textSha256": "ce52ffbf83c65ce1c1017c15810c625372daae60155244f6dad23c19b6c6feb6",
+    "externalUrls": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12456.htm"
+    ]
+  },
+  "modulo-03/pagina-07": {
+    "textSha256": "4dea4df5a19e1a48fc763d456145c573c0f7cf4797bace78408cd96d3cfce997",
+    "externalUrls": [
+      "https://www.gov.br/mec/pt-br/centrais-de-conteudo/atos-normativos/2025",
+      "https://www.gov.br/mec/pt-br/centrais-de-conteudo/comunicados/mec-publica-portaria-de-regulamentacao-do-decreto-ead"
+    ]
+  },
+  "modulo-03/pagina-08": {
+    "textSha256": "f68ebe33f1e76cec345a7938b600e0fdaacecefc2933a3066ebd588b24d4f833",
+    "externalUrls": [
+      "https://www.ufpe.br/en/spread/programas/uab"
+    ]
+  },
+  "modulo-03/pagina-09": {
+    "textSha256": "ebe6928ebe18f32c06fc225144d8db26c68c9b62b08d3f4600f53f3363b05cfd",
+    "externalUrls": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12456.htm",
+      "https://www.gov.br/mec/pt-br/cne/resolucoes-cp-2024",
+      "https://www.gov.br/mec/pt-br/centrais-de-conteudo/atos-normativos/2025",
+      "https://www.gov.br/mec/pt-br/centrais-de-conteudo/comunicados/mec-publica-portaria-de-regulamentacao-do-decreto-ead",
+      "https://www.ufpe.br/en/proext/normas",
+      "https://ava.ufpe.br/extensao/pluginfile.php/10032/mod_folder/content/0/Guia%20-%20Novo%20Marco%20Regulat%C3%B3rio%20%283%29.pdf",
+      "https://ava.ufpe.br/extensao/pluginfile.php/10032/mod_folder/content/0/Guia%20-%20Novo%20Marco%20Regulat%C3%B3rio%20%283%29.pdf",
+      "https://ava.ufpe.br/extensao/pluginfile.php/10032/mod_folder/content/0/Ebook%20-%20Volume%2002.pdf"
+    ]
+  },
+  "modulo-04/pagina-01": {
+    "textSha256": "d12dc12ece41756e45b3cfe0257c2cb88f3428afe5619e08be7a84c6608d3063",
+    "externalUrls": [
+      "https://eduplay.rnp.br/app/video/embed/466776"
+    ]
+  },
+  "modulo-04/pagina-02": {
+    "textSha256": "912a568c147ce4edab775745ec80974941e432228889591e7d8920f90e5b07b8",
+    "externalUrls": []
+  },
+  "modulo-04/pagina-03": {
+    "textSha256": "8ff99e77151e66d8a68588122b1a9c48fd9f2a6cd0b55ecf275ee82509590087",
+    "externalUrls": []
+  },
+  "modulo-04/pagina-04": {
+    "textSha256": "9b840f424b941406a88029e9b7b5789afbf19ca742892f228b0f18edbe704d07",
+    "externalUrls": []
+  },
+  "modulo-04/pagina-05": {
+    "textSha256": "f4530545df5fb18690bb411dfe3f9ca3e445cb5014f652f89f6a30cdeaa5a39f",
+    "externalUrls": []
+  },
+  "modulo-04/pagina-06": {
+    "textSha256": "3c2b993779dd87a6e168d1bace5bb5189ac0e06af0025928d3c63902e48ec7a2",
+    "externalUrls": []
+  },
+  "modulo-04/pagina-07": {
+    "textSha256": "9060def922a53854d350cb6d45943289551a6c732e61c4b7493ca5718950c917",
+    "externalUrls": []
+  },
+  "modulo-04/pagina-08": {
+    "textSha256": "5544e5a27e0d6c7d33f18d2b51fe9b875bfd18437a46e7a8c5bfee2d032ba1e4",
+    "externalUrls": []
+  },
+  "modulo-04/pagina-09": {
+    "textSha256": "0880851ccc7b617429d07c0db7d28bbe98b38721b7cb670c26305ff2a977ac3c",
+    "externalUrls": []
+  },
+  "modulo-04/pagina-10": {
+    "textSha256": "f28a83c26d8522444a8ae24807dc06660698183307de140f55ff29384d5ecf02",
+    "externalUrls": []
+  },
+  "modulo-04/pagina-11": {
+    "textSha256": "24c4ae2154206f96b827c130bdc3746bc52ce6d19bd399da208dea81d34082d7",
+    "externalUrls": [
+      "https://ava.ufpe.br/extensao/mod/quiz/view.php?id=587"
+    ]
+  },
+  "modulo-04/pagina-12": {
+    "textSha256": "9148d5482e5e6a39f883aac60062aa142791a2bca5e3af0aeeb73831a66e7083",
+    "externalUrls": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12456.htm",
+      "https://www.gov.br/mec/pt-br/cne/resolucoes-cp-2024",
+      "https://www.planalto.gov.br/ccivil_03/leis/l9394.htm",
+      "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/decreto/d5800.htm",
+      "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/decreto/d9057.htm"
+    ]
+  }
+}

@@ -1,109 +1,95 @@
-# Novo Marco Regulatório da EaD: legislação e aplicação na educação superior — SPA para Moodle
+# Novo Marco Regulatório da EaD — projetos para Moodle
 
-Projeto front-end em HTML, CSS e JavaScript puro, sem dependências de runtime ou etapa de build.
+O curso usa entradas independentes e componentes compartilhados, seguindo a organização do projeto PICS fornecido como referência. O build gera **cinco ZIPs em `dist/packages/`: a Home e os quatro módulos**, além das respectivas pastas independentes. Textos, atividades, referências, vídeos, imagens e apresentação visual foram preservados.
 
-## Estrutura
+| Parte | Entrada para desenvolvimento | Saída para publicação |
+| --- | --- | --- |
+| Home, guia, avisos, biblioteca e ebooks | `projects/home/index.html` | `dist/packages/home.zip` |
+| Módulo 01 | `projects/modulo-1/index.html` | `dist/packages/modulo-01.zip` |
+| Módulo 02 | `projects/modulo-2/index.html` | `dist/packages/modulo-02.zip` |
+| Módulo 03 | `projects/modulo-3/index.html` | `dist/packages/modulo-03.zip` |
+| Módulo 04 | `projects/modulo-4/index.html` | `dist/packages/modulo-04.zip` |
 
-- `index.html` — shell único e acessível da SPA.
-- `assets/css/styles.css` — identidade visual e componentes da Home.
-- `assets/css/module.css` — banner, conteudo educacional, accordions e navegacao lateral dos modulos.
-- `app.js` — templates, roteamento por hash, estados de rota e interações.
-- `data/course-content.js` — registro central dos módulos, páginas e blocos de conteúdo.
-- `assets/` — imagens otimizadas usadas pela Home e pelos módulos.
+## Executar, conferir e gerar
 
-## Como executar localmente
+Use Node.js 22 ou superior. Não há dependências npm para instalar.
 
-Sirva a pasta por HTTP. Exemplos:
-
-```powershell
-python -m http.server 8000
+```sh
+npm start
 ```
 
-Depois, acesse `http://localhost:8000/index.html`.
+Abra `http://localhost:8080`. O `index.html` da raiz encaminha para a entrada correta e mantém as rotas antigas, como `index.html#/modulo/2`. Sirva os arquivos por HTTP; as entradas usam módulos JavaScript.
 
-## Rotas
+```sh
+npm run check
+npm run build
+npm run smoke
+```
 
-A SPA usa rotas hash, compatíveis com hospedagem estática e sem configuração de rewrite no servidor:
+- `check`: verifica sintaxe, dependências locais, conteúdo preservado, conexões e empacotamento.
+- `build`: gera `dist/home/`, as quatro pastas `dist/modulo-01/` a `dist/modulo-04/` e os cinco ZIPs correspondentes em `dist/packages/`.
+- `smoke`: confere as 47 telas no Chrome ou Edge, os pacotes servidos isoladamente, a navegação local e conexões entre recursos Moodle simulados. Salva relatório e capturas em `dist/qa/`. As mídias externas são bloqueadas somente nesse teste; sua disponibilidade não é avaliada por ele. Defina `BROWSER_BIN` para escolher o navegador.
+
+Para gerar ou abrir somente um módulo:
+
+```sh
+npm run build -- --project modulo-2
+npm start -- --dir dist/modulo-02
+```
+
+`npm run build -- --project home` atualiza a pasta da Home e gera `dist/packages/home.zip`. A opção `--no-zip` gera apenas as pastas de distribuição.
+
+## Configurar as conexões
+
+Edite [course-connections.js](course-connections.js) com as URLs reais dos recursos Arquivo do Moodle:
+
+```js
+export const connections = Object.freeze({
+  home: 'https://seu-moodle.example/mod/resource/view.php?id=100',
+  'modulo-1': 'https://seu-moodle.example/mod/resource/view.php?id=101',
+  'modulo-2': 'https://seu-moodle.example/mod/resource/view.php?id=102',
+  'modulo-3': 'https://seu-moodle.example/mod/resource/view.php?id=103',
+  'modulo-4': 'https://seu-moodle.example/mod/resource/view.php?id=104'
+});
+```
+
+Os IDs acima são exemplos. Os destinos dos módulos ficam vazios inicialmente porque os recursos ainda precisam ser identificados na instalação de destino. Os links de avisos, apresentação e projeto pedagógico que já existiam foram mantidos em `activities`.
+
+No desenvolvimento, uma conexão vazia abre a pasta local do outro projeto. Na distribuição, esse link fica desativado até receber uma URL. A paginação dentro do próprio módulo sempre usa seu documento atual, preservando o caminho `pluginfile.php`, os parâmetros e a página de destino. Após alterar a configuração, gere e substitua as saídas publicadas.
+
+Veja [MOODLE-INTEGRATION.md](MOODLE-INTEGRATION.md) para o fluxo de publicação, incluindo a Home.
+
+## Organização e manutenção
 
 ```text
-#/                              Home
-#/modulo/01/pagina/01           Página 01 do Módulo 01
-#/modulo/01/pagina/02           Página 02 do Módulo 01
-#/modulo/01/pagina/03           Página 03 do Módulo 01
-#/modulo/01/pagina/04           Página 04 do Módulo 01
-#/modulo/01/pagina/05           Página 05 do Módulo 01
-#/modulo/01/pagina/06           Página 06 do Módulo 01
-#/modulo/01/pagina/07           Página 07 do Módulo 01
-#/modulo/01/pagina/08           Página 08 do Módulo 01
-#/modulo/01/pagina/09           Página 09 do Módulo 01
-#/modulo/01/pagina/10           Página 10 do Módulo 01
-#/modulo/02/pagina/01           Página 01 do Módulo 02
-#/modulo/02/pagina/02           Página 02 do Módulo 02
-#/modulo/02/pagina/03           Página 03 do Módulo 02
-#/modulo/02/pagina/04           Página 04 do Módulo 02
-#/guia                          Guia do curso
-#/avisos                        Avisos
-#/biblioteca                    Biblioteca
+course-connections.js        destinos dos recursos e atividades
+index.html                   encaminhamento e compatibilidade de rotas
+projects/
+  home/                      index.html e project.js
+  modulo-1/ ... modulo-4/     index.html, project.js e content.js de cada módulo
+assets/
+  images/                    imagens originais
+  css/                       estilos compartilhados
+  js/
+    app.js                   ciclo de vida da aplicação
+    config.js                configuração compartilhada
+    core/                    rotas, links, persistência e utilitários
+    components/              ícones, blocos didáticos e interações
+    data/                    catálogo e agregador para ferramentas
+    views/                   Home, páginas auxiliares e módulos
+scripts/                     servidor, validação, build e conferência no navegador
+tests/                       conteúdo, telas, conexões e pacotes
+dist/                        artefatos gerados; não editar
 ```
 
-Os cards dos módulos abrem a rota correspondente em uma nova aba, com `noopener` e indicação acessível. Rotas antigas no formato `#/modulo/1` continuam abrindo a primeira página do módulo.
+Edite o conteúdo de cada módulo em `projects/modulo-N/content.js`. A Home e suas páginas auxiliares são renderizadas em `assets/js/views/home-view.js`. `assets/js/data/catalog.js` guarda os dados do curso e os metadados dos cards, sem carregar as aulas completas dos quatro módulos. `assets/js/data/course.js` agrega todo o conteúdo para ferramentas e testes; não acompanha os pacotes publicados.
 
-Ao navegar dentro de um módulo, a primeira página abre no topo do banner; as páginas seguintes começam na barra de localização e progresso do módulo, mantendo toda a `module-toolbar` visível e sem rolagem animada entre as posições.
+Cada página mantém `id`, `label`, `unit`, `title` e `blocks`. A navegação, o total de páginas e o progresso são derivados desse conteúdo. Preserve IDs com dois dígitos e `status: 'published'` para módulos disponíveis. `draft` mantém a tela de preparação em acessos diretos.
 
-## Adicionar conteúdo
+Os blocos didáticos e interações existentes continuam em `assets/js/components/unit-content.js` e `interactions.js`. `slot: 'lead'`, `layout: 'section'` e `headingSize` mantêm seus comportamentos anteriores. Para configurar um vídeo, use `embedUrl` HTTPS no bloco correspondente; o vídeo de apresentação fica em `course.presentationVideo` no catálogo. Um endereço vazio mantém o pôster e a indicação de preparação.
 
-Todo o conteúdo é orientado a dados em `data/course-content.js`. Para publicar uma página nova:
+A navegação conserva teclado, foco, anúncios acessíveis, menu responsivo, progresso, accordions e preferência de movimento reduzido. A primeira página abre no banner; as demais começam na barra de localização do módulo.
 
-1. localize o módulo no array `modules`;
-2. adicione um objeto ao array `pages`, com `id`, `label`, `unit`, `title` e `blocks`;
-3. use os blocos já suportados: `video`, `narrative`, `scenario`, `stickyStack`, `accordionGroup`, `ebookReading`, `conceptIntro`, `splitNarrative`, `verticalTimeline`, `horizontalAccordion`, `regulationContext`, `regulationComparison`, `offerFormats`, `courseRestrictions`, `caseStudy`, `questionPrompts`, `chapterDivider`, `activityComparison`, `mediatedActivityFocus`, `professionalRoles`, `references`, `trueFalse`, `multipleChoice` e `summary`; para mídia antes do título da página, acrescente `slot: 'lead'` ao bloco, ou use `layout: 'section'` para apresentá-la no fluxo do conteúdo;
-4. mantenha os IDs numéricos com dois dígitos (`01`, `02`, `03`...).
+As assinaturas em `tests/fixtures/` registram os dados, imagens, textos apresentados e links externos anteriores à reorganização. Ao fazer uma futura alteração didática intencional, revise essas referências junto com o conteúdo. Uma simples reorganização de arquivos não deve alterar essas assinaturas, exceto pela normalização documentada dos caminhos de imagem.
 
-Em títulos excepcionalmente longos, `headingSize: 'compact'` preserva a composição tipográfica em telas pequenas sem reduzir a escala das demais páginas.
-
-A navegacao lateral, o item ativo, o total de paginas e o progresso sao gerados automaticamente a partir desse array.
-Somente módulos com `status: 'published'` exibem suas páginas; módulos em `draft` permanecem protegidos pela tela de preparação, inclusive em acesso direto.
-
-O bloco `stickyStack` cria uma pilha progressiva de conteúdos durante a rolagem. Em telas pequenas, impressão ou quando o usuário prefere movimento reduzido, os itens voltam automaticamente ao fluxo linear de leitura.
-
-### Configurar o vídeo de apresentação do curso
-
-Na propriedade `course.presentationVideo`, preencha `embedUrl` com a URL HTTPS de incorporação fornecida pelo Eduplay:
-
-```js
-presentationVideo: {
-  type: 'video',
-  embedUrl: 'https://url-de-incorporacao-do-eduplay'
-}
-```
-
-Enquanto `embedUrl` estiver vazio, a Home apresenta o pôster e informa que o conteúdo audiovisual está em preparação.
-
-### Configurar o vídeo do Eduplay
-
-No bloco `video` da página, preencha `embedUrl` com a URL HTTPS de incorporação fornecida pelo Eduplay:
-
-```js
-{
-  type: 'video',
-  embedUrl: 'https://url-de-incorporacao-do-eduplay'
-}
-```
-
-Enquanto `embedUrl` estiver vazio, a interface apresenta o pôster e informa que o conteúdo audiovisual está em preparação.
-
-## Integração no Moodle
-
-Publique todos os arquivos preservando a estrutura de diretórios. Se a SPA for incorporada em um `iframe` com `sandbox`, o ambiente do Moodle precisa permitir pop-ups (`allow-popups`) para que os módulos possam abrir em novas abas.
-
-## Acessibilidade e comportamento
-
-- um `h1` por rota e hierarquia semântica de headings;
-- skip link, foco visível e reposicionamento de foco nas trocas de rota;
-- links de módulos com aviso de nova aba;
-- carrossel por teclado e cards fora da área visível removidos da ordem de tabulação;
-- accordions nativos com estado expandido sincronizado;
-- navegacao lateral do modulo com `aria-current`, controle recolhivel e drawer mobile;
-- barra de progresso com atributos ARIA;
-- animações desativadas com `prefers-reduced-motion`;
-- layout responsivo para desktop, tablet e mobile.
+Consulte [ARCHITECTURE.md](ARCHITECTURE.md) para a separação entre conteúdo, renderização, conexões e geração de artefatos.

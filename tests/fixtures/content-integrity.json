@@ -1,0 +1,41 @@
+{
+  "course": "3ee58101ba0e658c7dec4c6f90db471e4372cbc312ccd376621c1ddb5c7e9ba9",
+  "modules": {
+    "01": {
+      "pages": 10,
+      "sha256": "7501abeed3787f65a1b694c0442b39717b9605a0a12c1aeb4af72ff6c8bf849f"
+    },
+    "02": {
+      "pages": 11,
+      "sha256": "de86a4344b50786fe9cc4deefc58168b96d92e546ce3414dd333397131e41b02"
+    },
+    "03": {
+      "pages": 9,
+      "sha256": "5804bb24d11c18617ed65262280d3a5b40e4934b187605055c33d4dedf3b7559"
+    },
+    "04": {
+      "pages": 12,
+      "sha256": "a0f049ac55d063b985b8dbe5ae92f5a17a389350e4fd4ed15123384f3a75f2d7"
+    }
+  },
+  "images": {
+    "assets/images/banner-curso-tutores.webp": "f5840c30fb2c244c1122e6a3f60e0bbd9b1f2349f12d972b150ac3ef01a248c8",
+    "assets/images/banner-modulo-01.webp": "24edf56b4157adad9a6010122a871f3518bea8c1b4e0b6a9e442ba96304d66a3",
+    "assets/images/banner-modulo-02-off.webp": "62ca17e3e26f48d348c368263f2b1ae6f6b69745577d5dd131df2053e806260e",
+    "assets/images/banner-modulo-02.webp": "28a2cc26a3115e58f2b9179e751a0e760a58fcc6c4a3b7e71b00a7b9a722e80a",
+    "assets/images/banner-modulo-03.webp": "10ddcc88f22975d6383c3ae4b799d80af64211a0b87d1bae717071b77a35aae9",
+    "assets/images/banner-modulo-04.webp": "3b36dba8dfa27a504de89f315cce60267fa8409eec0d33a2e771ba5a223280d3",
+    "assets/images/brasao-ufpe.png": "4330d8749126d70ccda83991dca5a4656d509ec9ba020543bc5919fc66480c96",
+    "assets/images/imagem-pagina02-mod01.webp": "bd75c1028fc95548b384e66e12cb8bbf1d8954592d00e358e6bd61a2dfbaf2f0",
+    "assets/images/imagem-pagina02-mod02.webp": "18ec524a6ea7a86f4d213b5bf2174a102581133201f416f5fe203e973e5f918e",
+    "assets/images/imagem-pagina02mod04.webp": "574f908b998b5e96ea475652994b641cc89dce437816df28d54cec65419ee43d",
+    "assets/images/imagem-pagina02mod3.webp": "6b1427931f038cc0d906cf4806b9331a2ba9cd0ececb1aa58fbbd472552f86bc",
+    "assets/images/imagem-pagina05mod03.webp": "d3c040d7102d29f6b6b5fa5aaf52fe24da85a9dc00df65e2ef9076d8b5cd181a",
+    "assets/images/imagem-pagina07mod04.webp": "48eff8ffc029e5c28858cf9c883f2de6d2d190a1244e49d62ed310c10b89c1c1",
+    "assets/images/imagem-pagina08-mod02.png": "5441cedd61e128cb5fa0f5be2c9cfb91a7c946eb62a242aee4bf4aa17d3f1d40",
+    "assets/images/infografico-pagina01mod02.webp": "f07ed1d4caff9ae71f440dcfb531f045aa58e8bd31fb71c6e53ef46e80e690d8",
+    "assets/images/infografico-pagina06mod02.webp": "359571be646737315daf260e0f1c577e8a244a40a65ce85e388e8145694f09e7",
+    "assets/images/infografico-pagina07.png": "ea8f1a44d4705c6502ed7ea637f7ed0d097e312cdbaed1ee3284e7be0ac1c5fb",
+    "assets/images/mulher-negra-olhando-para-com.webp": "e3c1e0f4b587e2a6cabf147457c13ba55de25bf501df734159888a9940648eed"
+  }
+}

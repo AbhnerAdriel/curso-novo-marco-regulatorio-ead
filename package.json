@@ -1,0 +1,16 @@
+{
+  "name": "novo-marco-regulatorio-ead-moodle-projects",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Quatro módulos independentes e uma Home para publicação no Moodle.",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "validate": "node scripts/validate.mjs",
+    "test": "node --test",
+    "check": "npm run validate && npm test",
+    "build": "node scripts/build-projects.mjs",
+    "smoke": "node scripts/smoke-projects.mjs"
+  }
+}

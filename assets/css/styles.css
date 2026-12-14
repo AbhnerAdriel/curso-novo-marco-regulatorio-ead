@@ -109,7 +109,7 @@ img { max-width: 100%; display: block; }
   overflow: hidden;
   color: var(--white);
   background-color: #101010;
-  background-image: url("../banner-curso-tutores.webp");
+  background-image: url("../images/banner-curso-tutores.webp");
   background-position: 64% center;
   background-repeat: no-repeat;
   background-size: cover;
