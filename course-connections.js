@@ -5,11 +5,11 @@
  * para outros projetos ficam desativados enquanto não houver uma URL.
  */
 export const connections = Object.freeze({
-  home: '',
-  'modulo-1': '',
-  'modulo-2': '',
-  'modulo-3': '',
-  'modulo-4': ''
+  home: 'https://ava.ufpe.br/extensao/mod/resource/view.php?id=1052',
+  'modulo-1': 'https://ava.ufpe.br/extensao/mod/resource/view.php?id=1079',
+  'modulo-2': 'https://ava.ufpe.br/extensao/mod/resource/view.php?id=1080',
+  'modulo-3': 'https://ava.ufpe.br/extensao/mod/resource/view.php?id=1081',
+  'modulo-4': 'https://ava.ufpe.br/extensao/mod/resource/view.php?id=1082'
 });
 
 export const projectIds = Object.freeze(Object.keys(connections));
