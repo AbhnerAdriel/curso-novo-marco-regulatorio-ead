@@ -1,0 +1,11 @@
+{
+  "title": "Quem corrige a prova?",
+  "panels": [
+    {"caption":"No polo, uma mensagem chega à tutora.","text":["Uma estudante pediu nova correção de uma questão discursiva. Posso corrigir?", "Boa pergunta. Vamos conferir o decreto."]},
+    {"caption":"Cada função no seu lugar.","text":["Art. 21: tutor tem atribuições administrativas. Avaliar é com o professor regente.", "Então eu registro e encaminho!", "Tutor: apoio", "Mediador: mediação", "Regente: avaliação"]},
+    {"caption":"Acompanhamento contínuo.","text":["Também quero chamar a estudante que sumiu das atividades.", "Acompanhar é com você: contate cedo e oriente."]},
+    {"caption":"Frequência e turmas síncronas.","text":["Nos encontros ao vivo: até 70 por docente ou mediador, com frequência individual.", "Já testamos o registro no AVA.", "Até 70", "+ frequência", "+ tempo real"]},
+    {"caption":"Apoio às avaliações presenciais.","text":["Na prova presencial confiro sala, lista e identificação.", "E comunica ocorrências à coordenação.", "Prova no polo", "≥ 1/3 discursivas"]},
+    {"caption":"Fim do curso · checklist em mãos.","text":["Prazo do art. 41: dois anos desde 20/05/2025.", "Equipe afinada, curso em dia!"]}
+  ]
+}

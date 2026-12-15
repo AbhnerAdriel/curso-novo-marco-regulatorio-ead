@@ -60,7 +60,7 @@ function renderModuleSidebar(module, currentIndex) {
   `;
 }
 
-function renderMobilePageNavigation(module, currentIndex) {
+function renderPageNavigation(module, currentIndex) {
   const previousPage = module.pages[currentIndex - 1];
   const nextPage = module.pages[currentIndex + 1];
   const renderControl = (page, direction) => {
@@ -68,7 +68,7 @@ function renderMobilePageNavigation(module, currentIndex) {
     const label = isNext ? 'Avan&ccedil;ar' : 'Retornar';
     const iconName = isNext ? 'arrowRight' : 'arrowLeft';
     const ariaLabel = isNext ? 'Ir para a pr&oacute;xima p&aacute;gina' : 'Retornar para a p&aacute;gina anterior';
-    const className = `module-mobile-pagination__control${isNext ? ' module-mobile-pagination__control--next' : ''}`;
+    const className = `module-page-pagination__control${isNext ? ' module-page-pagination__control--next' : ''}`;
 
     if (!page) {
       return `
@@ -93,7 +93,7 @@ function renderMobilePageNavigation(module, currentIndex) {
   };
 
   return `
-    <nav class="module-mobile-pagination" aria-label="Navega&ccedil;&atilde;o entre p&aacute;ginas do m&oacute;dulo">
+    <nav class="module-page-pagination" aria-label="Navega&ccedil;&atilde;o entre p&aacute;ginas do m&oacute;dulo">
       ${renderControl(previousPage, 'previous')}
       ${renderControl(nextPage, 'next')}
     </nav>
@@ -164,12 +164,13 @@ export function modulePageTemplate(module, page, currentIndex) {
               <div class="lesson-heading__copy">
                 <p class="lesson-unit">${escapeHTML(page.unit)}</p>
                 <h2 id="lesson-title">${escapeHTML(page.title)}</h2>
+                  ${page.topic ? `<p class="learning-topic">${escapeHTML(page.topic)}</p>` : ''}
                 <span class="lesson-accent-line" aria-hidden="true"></span>
               </div>
             </header>
 
             ${contentBlocks.map(({ block, index }) => renderContentBlock(block, module.id, page.id, index)).join('')}
-            ${renderMobilePageNavigation(module, currentIndex)}
+            ${renderPageNavigation(module, currentIndex)}
           </article>
         </main>
       </div>

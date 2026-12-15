@@ -19,9 +19,9 @@ export const modules = deepFreeze([
     "id": "01",
     "status": "published",
     "cardTitle": "Fundamentos e evolução histórica da EaD",
-    "title": "Fundamentos e Evolução Histórica da Educação a Distância",
+    "title": "Fundamentos e Evolução Histórica da EaD",
     "firstPageId": "01",
-    "pageCount": 10
+    "pageCount": 18
   },
   {
     "id": "02",
@@ -29,7 +29,7 @@ export const modules = deepFreeze([
     "cardTitle": "Regulação da EaD e o Novo Marco Regulatório",
     "title": "Regulação da EaD e o Novo Marco Regulatório",
     "firstPageId": "01",
-    "pageCount": 11
+    "pageCount": 18
   },
   {
     "id": "03",
@@ -37,15 +37,15 @@ export const modules = deepFreeze([
     "cardTitle": "Licenciaturas e a Atuação do Tutor no Novo Marco Regulatório",
     "title": "Licenciaturas e a Atuação do Tutor no Novo Marco Regulatório",
     "firstPageId": "01",
-    "pageCount": 9
+    "pageCount": 15
   },
   {
     "id": "04",
     "status": "published",
     "cardTitle": "O Tutor da UAB diante do Novo Cenário",
-    "title": "O Tutor da UAB diante do Novo Cenário: comunicação, acompanhamento e boas práticas",
+    "title": "A tutoria na prática: papéis, acompanhamento e conformidade",
     "firstPageId": "01",
-    "pageCount": 12
+    "pageCount": 11
   }
 ]);
 

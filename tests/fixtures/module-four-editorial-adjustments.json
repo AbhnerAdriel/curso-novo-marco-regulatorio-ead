@@ -1,0 +1,13 @@
+{
+  "p01-b18": {"text":null, "reason":"Menção editorial à origem da elaboração removida das aulas a pedido do solicitante; as obras constam nas referências."},
+  "p01-b19": {"text":null, "reason":"Continuação da nota editorial sobre a origem e a publicação."},
+  "p01-b20": {"text":null, "reason":"Continuação da instrução editorial de publicação."},
+  "p01-b24": {"text":"SPREAD/UFPE", "reason":"Removida a nota de gravação; o vídeo foi fornecido pelo solicitante."},
+  "p05-b12": {"text":null, "reason":"Instrução editorial de seleção do vídeo; os vídeos fornecidos foram mantidos."},
+  "p05-b18": {"text":null, "reason":"Nota editorial de repetição do vídeo, removida da apresentação."},
+  "p12-b00": {"text":null, "reason":"Instrução de ampliação substituída pelo controle e pelo texto alternativo da HQ."},
+  "p12-b01": {"text":null, "reason":"Continuação da descrição editorial; o conteúdo permanece no atributo alt da imagem."},
+  "p13-b00": {"text":"Referências", "reason":"Título ajustado após a retirada da sugestão de avaliação inexistente."},
+  "p13-b01": {"text":null, "reason":"Sugestão de questionário final sem questões nem atividade configurada, retirada conforme o padrão solicitado para o curso."},
+  "p13-b02": {"text":null, "reason":"Continuação da sugestão de questionário final não configurado."}
+}

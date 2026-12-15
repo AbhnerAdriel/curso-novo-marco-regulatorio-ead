@@ -1,4 +1,5 @@
 import {readModuleSidebarPreference, writeModuleSidebarPreference} from '../core/store.js';
+import {initLearningResources} from './learning-resources.js';
 
 function visibleCards() {
   if (window.innerWidth <= 900) return 1;
@@ -631,6 +632,6 @@ function initNewTabLinks() {
 
 
 export function initInteractions() {
-  const cleanup = [initCarousel(), initReveal(), initAccordions(), initStickyStacks(), initHorizontalAccordions(), initTrueFalseActivities(), initMultipleChoiceActivities(), initModuleSidebar(), initGuideNavigation(), initNewTabLinks()];
+  const cleanup = [initCarousel(), initReveal(), initAccordions(), initStickyStacks(), initHorizontalAccordions(), initTrueFalseActivities(), initMultipleChoiceActivities(), initModuleSidebar(), initGuideNavigation(), initNewTabLinks(), initLearningResources()];
   return () => cleanup.forEach(destroy => destroy());
 }

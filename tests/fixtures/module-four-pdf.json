@@ -1,0 +1,1322 @@
+{
+  "file": "assets/documents/modulo-4/tutoria-na-pratica.pdf",
+  "sha256": "27a3767c7d825af9c285df76d22617c4cee7ab583d82411b450e342e54828f8b",
+  "pageCount": 13,
+  "imagePages": [
+    11
+  ],
+  "blocks": [
+    {
+      "id": "p01-b00",
+      "page": 1,
+      "text": "A tutoria na prática: papéis, acompanhamento e"
+    },
+    {
+      "id": "p01-b01",
+      "page": 1,
+      "text": "conformidade"
+    },
+    {
+      "id": "p01-b02",
+      "page": 1,
+      "text": "💬 Conversa de equipe"
+    },
+    {
+      "id": "p01-b03",
+      "page": 1,
+      "text": "MARINA · TUTORA"
+    },
+    {
+      "id": "p01-b04",
+      "page": 1,
+      "text": "Entendi a norma. Mas amanhã, no polo, o que eu faço de diferente?"
+    },
+    {
+      "id": "p01-b05",
+      "page": 1,
+      "text": "PROF.ª HELENA · PROFESSORA REGENTE"
+    },
+    {
+      "id": "p01-b06",
+      "page": 1,
+      "text": "É o que vamos responder: quem faz o quê, como acompanhar o"
+    },
+    {
+      "id": "p01-b07",
+      "page": 1,
+      "text": "estudante e como apoiar avaliações e frequência dentro da regra."
+    },
+    {
+      "id": "p01-b08",
+      "page": 1,
+      "text": "DAVI · COORDENADOR DE CURSO"
+    },
+    {
+      "id": "p01-b09",
+      "page": 1,
+      "text": "E como a equipe fecha a adequação até o prazo do art. 41."
+    },
+    {
+      "id": "p01-b10",
+      "page": 1,
+      "text": "Objetivos de aprendizagem"
+    },
+    {
+      "id": "p01-b11",
+      "page": 1,
+      "text": "distinguir, em casos concretos, as funções de professor regente, conteudista, mediador"
+    },
+    {
+      "id": "p01-b12",
+      "page": 1,
+      "text": "pedagógico e tutor (arts. 17 a 21);"
+    },
+    {
+      "id": "p01-b13",
+      "page": 1,
+      "text": "organizar o acompanhamento contínuo do estudante sem assumir a mediação"
+    },
+    {
+      "id": "p01-b14",
+      "page": 1,
+      "text": "pedagógica;"
+    },
+    {
+      "id": "p01-b15",
+      "page": 1,
+      "text": "apoiar avaliações presenciais, identificação do estudante e controle de frequência"
+    },
+    {
+      "id": "p01-b16",
+      "page": 1,
+      "text": "conforme a norma;"
+    },
+    {
+      "id": "p01-b17",
+      "page": 1,
+      "text": "aplicar o checklist de conformidade na rotina do polo e da coordenação."
+    },
+    {
+      "id": "p01-b18",
+      "page": 1,
+      "text": "Origem do conteúdo. Conteúdo deste módulo montado a partir do Volume 2 do e-book"
+    },
+    {
+      "id": "p01-b19",
+      "page": 1,
+      "text": "(cap. 11), do Guia de Bolso do Decreto 12.456/2025 e dos Módulos 2 e 3. Revise com a"
+    },
+    {
+      "id": "p01-b20",
+      "page": 1,
+      "text": "coordenação antes de publicar."
+    },
+    {
+      "id": "p01-b21",
+      "page": 1,
+      "text": "▶"
+    },
+    {
+      "id": "p01-b22",
+      "page": 1,
+      "text": "VÍDEO · ABERTURA DO MÓDULO"
+    },
+    {
+      "id": "p01-b23",
+      "page": 1,
+      "text": "Vídeo de boas-vindas do Módulo 4"
+    },
+    {
+      "id": "p01-b24",
+      "page": 1,
+      "text": "SPREAD/UFPE · a gravar"
+    },
+    {
+      "id": "p01-b25",
+      "page": 1,
+      "text": "M Ó D U L O 4"
+    },
+    {
+      "id": "p01-b26",
+      "page": 1,
+      "text": "Aplicando o Decreto nº 12.456/2025 no dia a dia do polo"
+    },
+    {
+      "id": "p02-b00",
+      "page": 2,
+      "text": "Quem faz o quê na equipe do curso"
+    },
+    {
+      "id": "p02-b01",
+      "page": 2,
+      "text": "O novo marco deixa mais claro o papel de cada pessoa: professor regente e conteudista"
+    },
+    {
+      "id": "p02-b02",
+      "page": 2,
+      "text": "planejam, executam, acompanham e avaliam (BRASIL, 2025, arts. 17 e 18); o mediador"
+    },
+    {
+      "id": "p02-b03",
+      "page": 2,
+      "text": "pedagógico exerce a mediação pedagógica (art. 19); e o tutor tem atribuições"
+    },
+    {
+      "id": "p02-b04",
+      "page": 2,
+      "text": "administrativas, distintas da mediação (art. 21) (UFPE/SPREAD, 2026b, cap. 11)."
+    },
+    {
+      "id": "p02-b05",
+      "page": 2,
+      "text": "Função"
+    },
+    {
+      "id": "p02-b06",
+      "page": 2,
+      "text": "Responde por"
+    },
+    {
+      "id": "p02-b07",
+      "page": 2,
+      "text": "Pode conduzir"
+    },
+    {
+      "id": "p02-b08",
+      "page": 2,
+      "text": "síncrona mediada?"
+    },
+    {
+      "id": "p02-b09",
+      "page": 2,
+      "text": "Coordenador de"
+    },
+    {
+      "id": "p02-b10",
+      "page": 2,
+      "text": "curso"
+    },
+    {
+      "id": "p02-b11",
+      "page": 2,
+      "text": "Organização pedagógica e administrativa do"
+    },
+    {
+      "id": "p02-b12",
+      "page": 2,
+      "text": "curso (art. 18)"
+    },
+    {
+      "id": "p02-b13",
+      "page": 2,
+      "text": "Não é a função típica"
+    },
+    {
+      "id": "p02-b14",
+      "page": 2,
+      "text": "Professor"
+    },
+    {
+      "id": "p02-b15",
+      "page": 2,
+      "text": "regente"
+    },
+    {
+      "id": "p02-b16",
+      "page": 2,
+      "text": "Condução da unidade curricular; mínimo de"
+    },
+    {
+      "id": "p02-b17",
+      "page": 2,
+      "text": "um por unidade em EaD"
+    },
+    {
+      "id": "p02-b18",
+      "page": 2,
+      "text": "Sim"
+    },
+    {
+      "id": "p02-b19",
+      "page": 2,
+      "text": "Professor"
+    },
+    {
+      "id": "p02-b20",
+      "page": 2,
+      "text": "conteudista"
+    },
+    {
+      "id": "p02-b21",
+      "page": 2,
+      "text": "Elaboração dos materiais didáticos"
+    },
+    {
+      "id": "p02-b22",
+      "page": 2,
+      "text": "Não é a função típica"
+    },
+    {
+      "id": "p02-b23",
+      "page": 2,
+      "text": "Mediador"
+    },
+    {
+      "id": "p02-b24",
+      "page": 2,
+      "text": "pedagógico"
+    },
+    {
+      "id": "p02-b25",
+      "page": 2,
+      "text": "Mediação do conteúdo, com formação"
+    },
+    {
+      "id": "p02-b26",
+      "page": 2,
+      "text": "compatível; até 70 estudantes (art. 19)"
+    },
+    {
+      "id": "p02-b27",
+      "page": 2,
+      "text": "Sim"
+    },
+    {
+      "id": "p02-b28",
+      "page": 2,
+      "text": "Tutor"
+    },
+    {
+      "id": "p02-b29",
+      "page": 2,
+      "text": "Atribuições administrativas e de apoio (art. 21)"
+    },
+    {
+      "id": "p02-b30",
+      "page": 2,
+      "text": "Não"
+    },
+    {
+      "id": "p02-b31",
+      "page": 2,
+      "text": "Quadro 1 – Funções da equipe. Fonte: Brasil (2025) e Brasil (2025) e UFPE/SPREAD (2026b)."
+    },
+    {
+      "id": "p02-b32",
+      "page": 2,
+      "text": "Essa distinção organiza, na prática, a divisão de responsabilidades nos polos de apoio"
+    },
+    {
+      "id": "p02-b33",
+      "page": 2,
+      "text": "presencial e nas atividades síncronas mediadas. Quando a instituição define quem faz o"
+    },
+    {
+      "id": "p02-b34",
+      "page": 2,
+      "text": "quê, o estudante sabe a quem recorrer, o professor concentra energia no planejamento e na"
+    },
+    {
+      "id": "p02-b35",
+      "page": 2,
+      "text": "avaliação, e o tutor deixa de ser cobrado por decisões que não lhe cabem."
+    },
+    {
+      "id": "p02-b36",
+      "page": 2,
+      "text": "Vale notar que a clareza de papéis também protege o tutor. Se uma estudante pede revisão"
+    },
+    {
+      "id": "p02-b37",
+      "page": 2,
+      "text": "de nota, por exemplo, o caminho institucional é o encaminhamento ao professor regente;"
+    },
+    {
+      "id": "p02-b38",
+      "page": 2,
+      "text": "assumir a correção, ainda que por boa vontade, fragiliza o processo avaliativo e expõe o"
+    },
+    {
+      "id": "p02-b39",
+      "page": 2,
+      "text": "profissional."
+    },
+    {
+      "id": "p02-b40",
+      "page": 2,
+      "text": "Conexão com a tutoria. No cotidiano, cabe ao tutor organizar prazos, orientar sobre o"
+    },
+    {
+      "id": "p02-b41",
+      "page": 2,
+      "text": "funcionamento do curso, dar suporte administrativo, acompanhar a participação e"
+    },
+    {
+      "id": "p02-b42",
+      "page": 2,
+      "text": "encaminhar demandas à equipe responsável."
+    },
+    {
+      "id": "p02-b43",
+      "page": 2,
+      "text": "M Ó D U L O 4 · U N I D A D E 1"
+    },
+    {
+      "id": "p03-b00",
+      "page": 3,
+      "text": "⚠️ Atenção"
+    },
+    {
+      "id": "p03-b01",
+      "page": 3,
+      "text": "O Guia de Bolso registra a vedação expressa: tutor administrativo não realiza"
+    },
+    {
+      "id": "p03-b02",
+      "page": 3,
+      "text": "mediação pedagógica nem conduz atividades síncronas mediadas (UFPE/SPREAD,"
+    },
+    {
+      "id": "p03-b03",
+      "page": 3,
+      "text": "2026a)."
+    },
+    {
+      "id": "p04-b00",
+      "page": 4,
+      "text": "Casos para decidir"
+    },
+    {
+      "id": "p04-b01",
+      "page": 4,
+      "text": "Nada ajuda mais a fixar os papéis do que decidir em situações reais. Abra cada caso, pense"
+    },
+    {
+      "id": "p04-b02",
+      "page": 4,
+      "text": "na sua resposta e só então confira a orientação."
+    },
+    {
+      "id": "p04-b03",
+      "page": 4,
+      "text": "Caso 1 · A estudante pede nova correção de questão discursiva"
+    },
+    {
+      "id": "p04-b04",
+      "page": 4,
+      "text": "A estudante escreve à tutora pedindo revisão da nota de uma questão discursiva da"
+    },
+    {
+      "id": "p04-b05",
+      "page": 4,
+      "text": "prova presencial."
+    },
+    {
+      "id": "p04-b06",
+      "page": 4,
+      "text": "O que fazer? Registrar o pedido e encaminhá-lo ao professor regente. Correção e"
+    },
+    {
+      "id": "p04-b07",
+      "page": 4,
+      "text": "avaliação são funções docentes (arts. 17 e 23); o tutor não corrige nem altera notas."
+    },
+    {
+      "id": "p04-b08",
+      "page": 4,
+      "text": "Caso 2 · Encontro ao vivo com 150 estudantes"
+    },
+    {
+      "id": "p04-b09",
+      "page": 4,
+      "text": "A coordenação quer registrar o encontro como síncrona mediada."
+    },
+    {
+      "id": "p04-b10",
+      "page": 4,
+      "text": "O que fazer? Dividir em grupos de até 70 por docente ou mediador, com controle de"
+    },
+    {
+      "id": "p04-b11",
+      "page": 4,
+      "text": "frequência individual; caso contrário o encontro é síncrono, mas não síncrono"
+    },
+    {
+      "id": "p04-b12",
+      "page": 4,
+      "text": "mediado (art. 3º, IV)."
+    },
+    {
+      "id": "p04-b13",
+      "page": 4,
+      "text": "Caso 3 · O tutor foi convidado a conduzir um seminário ao vivo"
+    },
+    {
+      "id": "p04-b14",
+      "page": 4,
+      "text": "O que fazer? Apoiar a logística (convite, link, lista de presença) e deixar a condução"
+    },
+    {
+      "id": "p04-b15",
+      "page": 4,
+      "text": "com o regente ou mediador (art. 21)."
+    },
+    {
+      "id": "p04-b16",
+      "page": 4,
+      "text": "✅ Atividade rápida · Verdadeiro ou falso"
+    },
+    {
+      "id": "p04-b17",
+      "page": 4,
+      "text": "O tutor pode conduzir atividade síncrona mediada se a turma tiver menos de 70"
+    },
+    {
+      "id": "p04-b18",
+      "page": 4,
+      "text": "estudantes."
+    },
+    {
+      "id": "p04-b19",
+      "page": 4,
+      "text": "M Ó D U L O 4 · U N I D A D E 1"
+    },
+    {
+      "id": "p04-b20",
+      "page": 4,
+      "text": "Quem faz o quê na equipe do curso"
+    },
+    {
+      "id": "p05-b00",
+      "page": 5,
+      "text": "Ver resposta e feedback"
+    },
+    {
+      "id": "p05-b01",
+      "page": 5,
+      "text": "Resposta: Falso. O limite de 70 não muda quem pode mediar: a condução é do"
+    },
+    {
+      "id": "p05-b02",
+      "page": 5,
+      "text": "professor regente ou do mediador pedagógico."
+    },
+    {
+      "id": "p05-b03",
+      "page": 5,
+      "text": "✅ Atividade rápida · Verdadeiro ou falso"
+    },
+    {
+      "id": "p05-b04",
+      "page": 5,
+      "text": "Mediadores pedagógicos e docentes devem constar no Censo da Educação Superior."
+    },
+    {
+      "id": "p05-b05",
+      "page": 5,
+      "text": "Ver resposta e feedback"
+    },
+    {
+      "id": "p05-b06",
+      "page": 5,
+      "text": "Resposta: Verdadeiro. O art. 22 exige o registro do corpo docente e da mediação no"
+    },
+    {
+      "id": "p05-b07",
+      "page": 5,
+      "text": "Censo."
+    },
+    {
+      "id": "p05-b08",
+      "page": 5,
+      "text": "▶"
+    },
+    {
+      "id": "p05-b09",
+      "page": 5,
+      "text": "VÍDEO · RETOMADA · MEDIAÇÃO"
+    },
+    {
+      "id": "p05-b10",
+      "page": 5,
+      "text": "O que é um mediador pedagógico?"
+    },
+    {
+      "id": "p05-b11",
+      "page": 5,
+      "text": "Caminhos da Linguagem · YouTube"
+    },
+    {
+      "id": "p05-b12",
+      "page": 5,
+      "text": "Também aparece no Módulo 3; use aqui como revisão ou deixe só em um dos módulos."
+    },
+    {
+      "id": "p05-b13",
+      "page": 5,
+      "text": "▶"
+    },
+    {
+      "id": "p05-b14",
+      "page": 5,
+      "text": "VÍDEO · RETOMADA · PAPÉIS"
+    },
+    {
+      "id": "p05-b15",
+      "page": 5,
+      "text": "Tutor, Mediador ou Docente? Veja o que muda com o novo decreto da"
+    },
+    {
+      "id": "p05-b16",
+      "page": 5,
+      "text": "EAD"
+    },
+    {
+      "id": "p05-b17",
+      "page": 5,
+      "text": "Ceadrus · YouTube"
+    },
+    {
+      "id": "p05-b18",
+      "page": 5,
+      "text": "Também aparece no Módulo 3."
+    },
+    {
+      "id": "p05-b19",
+      "page": 5,
+      "text": "Em resumo. Funções distintas e complementares: docentes e mediadores conduzem a"
+    },
+    {
+      "id": "p05-b20",
+      "page": 5,
+      "text": "dimensão pedagógica; o tutor sustenta a organização e o acompanhamento, sem assumir a"
+    },
+    {
+      "id": "p05-b21",
+      "page": 5,
+      "text": "mediação."
+    },
+    {
+      "id": "p06-b00",
+      "page": 6,
+      "text": "Acompanhamento, avaliações presenciais e frequência"
+    },
+    {
+      "id": "p06-b01",
+      "page": 6,
+      "text": "Acompanhar o estudante"
+    },
+    {
+      "id": "p06-b02",
+      "page": 6,
+      "text": "Para Moore (1993), diálogo, estrutura e autonomia equilibram a distância transacional. É"
+    },
+    {
+      "id": "p06-b03",
+      "page": 6,
+      "text": "muitas vezes na conversa cotidiana com o tutor, e não só nas avaliações, que o licenciando"
+    },
+    {
+      "id": "p06-b04",
+      "page": 6,
+      "text": "desenvolve a autonomia de gerir o próprio percurso (UFPE/SPREAD, 2026b, cap. 11)."
+    },
+    {
+      "id": "p06-b05",
+      "page": 6,
+      "text": "1"
+    },
+    {
+      "id": "p06-b06",
+      "page": 6,
+      "text": "Observe a participação"
+    },
+    {
+      "id": "p06-b07",
+      "page": 6,
+      "text": "Acompanhe acessos, entregas e presença nas atividades."
+    },
+    {
+      "id": "p06-b08",
+      "page": 6,
+      "text": "2"
+    },
+    {
+      "id": "p06-b09",
+      "page": 6,
+      "text": "Contate cedo"
+    },
+    {
+      "id": "p06-b10",
+      "page": 6,
+      "text": "Escreva ao estudante que some, com tom acolhedor e prazo claro."
+    },
+    {
+      "id": "p06-b11",
+      "page": 6,
+      "text": "3"
+    },
+    {
+      "id": "p06-b12",
+      "page": 6,
+      "text": "Oriente sobre o curso"
+    },
+    {
+      "id": "p06-b13",
+      "page": 6,
+      "text": "Explique prazos, locais de prova e uso do AVA."
+    },
+    {
+      "id": "p06-b14",
+      "page": 6,
+      "text": "4"
+    },
+    {
+      "id": "p06-b15",
+      "page": 6,
+      "text": "Encaminhe"
+    },
+    {
+      "id": "p06-b16",
+      "page": 6,
+      "text": "Leve dúvidas de conteúdo ao regente ou mediador e questões administrativas à"
+    },
+    {
+      "id": "p06-b17",
+      "page": 6,
+      "text": "secretaria."
+    },
+    {
+      "id": "p06-b18",
+      "page": 6,
+      "text": "5"
+    },
+    {
+      "id": "p06-b19",
+      "page": 6,
+      "text": "Registre"
+    },
+    {
+      "id": "p06-b20",
+      "page": 6,
+      "text": "Anote contatos e encaminhamentos para a coordenação."
+    },
+    {
+      "id": "p06-b21",
+      "page": 6,
+      "text": "Conexão com a tutoria. Acompanhar não é mediar o conteúdo: é cuidar para que o"
+    },
+    {
+      "id": "p06-b22",
+      "page": 6,
+      "text": "estudante chegue às atividades, aos prazos e à equipe certa."
+    },
+    {
+      "id": "p06-b23",
+      "page": 6,
+      "text": "O acompanhamento ganha peso porque a avaliação passa a incluir, em pelo menos um"
+    },
+    {
+      "id": "p06-b24",
+      "page": 6,
+      "text": "terço, elementos discursivos de análise e síntese. Isso exige do estudante hábito de leitura"
+    },
+    {
+      "id": "p06-b25",
+      "page": 6,
+      "text": "e escrita, e é no contato regular com a tutoria que ele percebe suas dificuldades antes da"
+    },
+    {
+      "id": "p06-b26",
+      "page": 6,
+      "text": "prova, não depois."
+    },
+    {
+      "id": "p06-b27",
+      "page": 6,
+      "text": "M Ó D U L O 4 · U N I D A D E 2"
+    },
+    {
+      "id": "p07-b00",
+      "page": 7,
+      "text": "Avaliações presenciais e frequência"
+    },
+    {
+      "id": "p07-b01",
+      "page": 7,
+      "text": "Avaliações presenciais"
+    },
+    {
+      "id": "p07-b02",
+      "page": 7,
+      "text": "OLHO NA NORMA · ARTS. 23 E 24 (UFPE/SPREAD, 2026A)"
+    },
+    {
+      "id": "p07-b03",
+      "page": 7,
+      "text": "Provas físicas periódicas na sede, em campi autorizados ou nos polos, nas"
+    },
+    {
+      "id": "p07-b04",
+      "page": 7,
+      "text": "disciplinas EaD."
+    },
+    {
+      "id": "p07-b05",
+      "page": 7,
+      "text": "Peso majoritário na nota final."
+    },
+    {
+      "id": "p07-b06",
+      "page": 7,
+      "text": "Questões discursivas de análise e síntese com no mínimo 1/3 do peso (exceto"
+    },
+    {
+      "id": "p07-b07",
+      "page": 7,
+      "text": "avaliações eminentemente práticas)."
+    },
+    {
+      "id": "p07-b08",
+      "page": 7,
+      "text": "Identificação inequívoca do estudante: responsabilidade da IES."
+    },
+    {
+      "id": "p07-b09",
+      "page": 7,
+      "text": "Na prática. Como tutor, apoie a organização da aplicação: confirmar sala e horário, conferir"
+    },
+    {
+      "id": "p07-b10",
+      "page": 7,
+      "text": "a lista de presença e a identificação segundo o protocolo da instituição, e comunicar"
+    },
+    {
+      "id": "p07-b11",
+      "page": 7,
+      "text": "ocorrências à coordenação."
+    },
+    {
+      "id": "p07-b12",
+      "page": 7,
+      "text": "A experiência mostra que a avaliação presencial só funciona bem quando é planejada com"
+    },
+    {
+      "id": "p07-b13",
+      "page": 7,
+      "text": "antecedência: calendário divulgado, locais confirmados, orientações claras sobre"
+    },
+    {
+      "id": "p07-b14",
+      "page": 7,
+      "text": "documento de identificação e procedimentos de aplicação. Quanto mais cedo o estudante"
+    },
+    {
+      "id": "p07-b15",
+      "page": 7,
+      "text": "sabe o que esperar, menos intercorrências chegam ao polo."
+    },
+    {
+      "id": "p07-b16",
+      "page": 7,
+      "text": "Controle de frequência e atividades síncronas mediadas"
+    },
+    {
+      "id": "p07-b17",
+      "page": 7,
+      "text": "O art. 3º, IV, define a atividade síncrona mediada por três elementos, e o Guia de Bolso os"
+    },
+    {
+      "id": "p07-b18",
+      "page": 7,
+      "text": "organiza em quatro condições cumulativas: recursos de áudio e vídeo; realização ao vivo,"
+    },
+    {
+      "id": "p07-b19",
+      "page": 7,
+      "text": "com estudante e docente em lugares diversos e tempo coincidente; grupo de, no máximo,"
+    },
+    {
+      "id": "p07-b20",
+      "page": 7,
+      "text": "70 estudantes por mediador; e controle de frequência obrigatório (UFPE/SPREAD, 2026a)."
+    },
+    {
+      "id": "p07-b21",
+      "page": 7,
+      "text": "Faltando uma delas, a atividade deixa de ser síncrona mediada."
+    },
+    {
+      "id": "p07-b22",
+      "page": 7,
+      "text": "Isso tem consequências práticas para o tutor. Ele pode ajudar a testar a ferramenta de"
+    },
+    {
+      "id": "p07-b23",
+      "page": 7,
+      "text": "videoconferência, conferir se o registro de presença é individual, divulgar o link e os"
+    },
+    {
+      "id": "p07-b24",
+      "page": 7,
+      "text": "horários e orientar estudantes com dificuldades de acesso. Não lhe cabe, porém, conduzir a"
+    },
+    {
+      "id": "p07-b25",
+      "page": 7,
+      "text": "discussão nem decidir sobre a validade acadêmica da participação."
+    },
+    {
+      "id": "p07-b26",
+      "page": 7,
+      "text": "M Ó D U L O 4 · U N I D A D E 2"
+    },
+    {
+      "id": "p07-b27",
+      "page": 7,
+      "text": "Acompanhamento, avaliações e conformidade"
+    },
+    {
+      "id": "p08-b00",
+      "page": 8,
+      "text": "A frequência é obrigatória nas atividades presenciais e síncronas mediadas. Em encontros"
+    },
+    {
+      "id": "p08-b01",
+      "page": 8,
+      "text": "on-line, o ambiente deve registrar entrada, permanência e saída de cada estudante,"
+    },
+    {
+      "id": "p08-b02",
+      "page": 8,
+      "text": "garantindo rastreabilidade (UFPE/SPREAD, 2026b, cap. 11)."
+    },
+    {
+      "id": "p08-b03",
+      "page": 8,
+      "text": "✅ Atividade rápida · Verdadeiro ou falso"
+    },
+    {
+      "id": "p08-b04",
+      "page": 8,
+      "text": "Uma prova composta somente por questões objetivas atende ao decreto em uma"
+    },
+    {
+      "id": "p08-b05",
+      "page": 8,
+      "text": "unidade curricular a distância."
+    },
+    {
+      "id": "p08-b06",
+      "page": 8,
+      "text": "Ver resposta e feedback"
+    },
+    {
+      "id": "p08-b07",
+      "page": 8,
+      "text": "Resposta: Falso. É exigido mínimo de 1/3 de questões discursivas de análise e"
+    },
+    {
+      "id": "p08-b08",
+      "page": 8,
+      "text": "síntese, salvo avaliações eminentemente práticas."
+    },
+    {
+      "id": "p08-b09",
+      "page": 8,
+      "text": "▶"
+    },
+    {
+      "id": "p08-b10",
+      "page": 8,
+      "text": "VÍDEO · COMPLEMENTAR · ACOMPANHAMENTO"
+    },
+    {
+      "id": "p08-b11",
+      "page": 8,
+      "text": "Mediação Pedagógica Online e Sistemas de Tutoria · Aula 1"
+    },
+    {
+      "id": "p08-b12",
+      "page": 8,
+      "text": "IFRO Campus Porto Velho Zona Norte · YouTube"
+    },
+    {
+      "id": "p08-b13",
+      "page": 8,
+      "text": "Vídeo de outra instituição, anterior ao novo decreto; use para a parte pedagógica, não para"
+    },
+    {
+      "id": "p08-b14",
+      "page": 8,
+      "text": "as regras."
+    },
+    {
+      "id": "p09-b00",
+      "page": 9,
+      "text": "Checklist de conformidade e retomada"
+    },
+    {
+      "id": "p09-b01",
+      "page": 9,
+      "text": "O Guia de Bolso do decreto resume as ações imediatas de conformidade que as equipes"
+    },
+    {
+      "id": "p09-b02",
+      "page": 9,
+      "text": "acadêmicas devem acompanhar. Algumas dependem da gestão do curso; outras tocam"
+    },
+    {
+      "id": "p09-b03",
+      "page": 9,
+      "text": "diretamente o trabalho do polo. A lista a seguir aponta onde a tutoria pode contribuir"
+    },
+    {
+      "id": "p09-b04",
+      "page": 9,
+      "text": "(UFPE/SPREAD, 2026a)."
+    },
+    {
+      "id": "p09-b05",
+      "page": 9,
+      "text": "1"
+    },
+    {
+      "id": "p09-b06",
+      "page": 9,
+      "text": "Mapeie os cursos"
+    },
+    {
+      "id": "p09-b07",
+      "page": 9,
+      "text": "Identifique licenciaturas e cursos de saúde e confirme os formatos permitidos. Papel"
+    },
+    {
+      "id": "p09-b08",
+      "page": 9,
+      "text": "da tutoria: informar à coordenação o que observa no polo."
+    },
+    {
+      "id": "p09-b09",
+      "page": 9,
+      "text": "2"
+    },
+    {
+      "id": "p09-b10",
+      "page": 9,
+      "text": "Revise os PPCs"
+    },
+    {
+      "id": "p09-b11",
+      "page": 9,
+      "text": "Use as nomenclaturas oficiais (presencial, semipresencial, EaD) e confira a carga"
+    },
+    {
+      "id": "p09-b12",
+      "page": 9,
+      "text": "horária. Papel da tutoria: apontar divergências entre o PPC e a prática."
+    },
+    {
+      "id": "p09-b13",
+      "page": 9,
+      "text": "3"
+    },
+    {
+      "id": "p09-b14",
+      "page": 9,
+      "text": "Implemente o registro de frequência"
+    },
+    {
+      "id": "p09-b15",
+      "page": 9,
+      "text": "Teste o registro individual nas chamadas ao vivo. Papel da tutoria: ajudar a testar e"
+    },
+    {
+      "id": "p09-b16",
+      "page": 9,
+      "text": "acompanhar falhas."
+    },
+    {
+      "id": "p09-b17",
+      "page": 9,
+      "text": "4"
+    },
+    {
+      "id": "p09-b18",
+      "page": 9,
+      "text": "Limite as turmas síncronas"
+    },
+    {
+      "id": "p09-b19",
+      "page": 9,
+      "text": "Até 70 estudantes por docente ou mediador. Papel da tutoria: apoiar a organização"
+    },
+    {
+      "id": "p09-b20",
+      "page": 9,
+      "text": "dos grupos."
+    },
+    {
+      "id": "p09-b21",
+      "page": 9,
+      "text": "5"
+    },
+    {
+      "id": "p09-b22",
+      "page": 9,
+      "text": "Revise parcerias de polos"
+    },
+    {
+      "id": "p09-b23",
+      "page": 9,
+      "text": "As atividades acadêmicas, financeiras e pedagógicas não são terceirizadas; o"
+    },
+    {
+      "id": "p09-b24",
+      "page": 9,
+      "text": "vínculo é entre estudante e mantenedora. Papel da tutoria: relatar situações que"
+    },
+    {
+      "id": "p09-b25",
+      "page": 9,
+      "text": "fujam disso."
+    },
+    {
+      "id": "p09-b26",
+      "page": 9,
+      "text": "Dados em foco. Prazo do art. 41: dois anos a partir de 20 de maio de 2025 (BRASIL,"
+    },
+    {
+      "id": "p09-b27",
+      "page": 9,
+      "text": "2025)."
+    },
+    {
+      "id": "p09-b28",
+      "page": 9,
+      "text": "✅ Retomada da situação-problema"
+    },
+    {
+      "id": "p09-b29",
+      "page": 9,
+      "text": "Qual atuação do tutor está de acordo com o marco?"
+    },
+    {
+      "id": "p09-b30",
+      "page": 9,
+      "text": "A. Corrigir a prova discursiva por conhecer bem a turma."
+    },
+    {
+      "id": "p09-b31",
+      "page": 9,
+      "text": "B. Registrar o pedido de revisão de nota e encaminhá-lo ao professor regente."
+    },
+    {
+      "id": "p09-b32",
+      "page": 9,
+      "text": "C. Conduzir o seminário síncrono de 60 estudantes, pois está abaixo de 70."
+    },
+    {
+      "id": "p09-b33",
+      "page": 9,
+      "text": "M Ó D U L O 4 · U N I D A D E 2"
+    },
+    {
+      "id": "p09-b34",
+      "page": 9,
+      "text": "Acompanhamento, avaliações e conformidade"
+    },
+    {
+      "id": "p10-b00",
+      "page": 10,
+      "text": "D. Dispensar a frequência em videoconferências."
+    },
+    {
+      "id": "p10-b01",
+      "page": 10,
+      "text": "Ver resposta e feedback"
+    },
+    {
+      "id": "p10-b02",
+      "page": 10,
+      "text": "Resposta correta: B. Revisão de nota é função docente; o tutor registra e encaminha,"
+    },
+    {
+      "id": "p10-b03",
+      "page": 10,
+      "text": "mantendo-se nas atribuições do art. 21."
+    },
+    {
+      "id": "p10-b04",
+      "page": 10,
+      "text": "Se errou: As opções A e C invadem a mediação; D contraria a exigência de"
+    },
+    {
+      "id": "p10-b05",
+      "page": 10,
+      "text": "frequência."
+    },
+    {
+      "id": "p10-b06",
+      "page": 10,
+      "text": "Em resumo. Acompanhar, apoiar a aplicação das provas, garantir registros e encaminhar:"
+    },
+    {
+      "id": "p10-b07",
+      "page": 10,
+      "text": "eis o escopo seguro da tutoria sob o Decreto 12.456/2025."
+    },
+    {
+      "id": "p10-b08",
+      "page": 10,
+      "text": "📖 HQ do módulo"
+    },
+    {
+      "id": "p12-b00",
+      "page": 12,
+      "text": "Clique com o botão direito para ampliar a imagem. Texto alternativo: HQ do Módulo 4: Marina aplica o"
+    },
+    {
+      "id": "p12-b01",
+      "page": 12,
+      "text": "decreto no polo ao receber um pedido de revisão de nota."
+    },
+    {
+      "id": "p13-b00",
+      "page": 13,
+      "text": "Avaliação final e referências"
+    },
+    {
+      "id": "p13-b01",
+      "page": 13,
+      "text": "Avaliação final. Questionário final do curso (sugestão: 10 questões reunindo os Módulos 1"
+    },
+    {
+      "id": "p13-b02",
+      "page": 13,
+      "text": "a 4, nota mínima 60%, certificação conforme regra do curso)."
+    },
+    {
+      "id": "p13-b03",
+      "page": 13,
+      "text": "Referências"
+    },
+    {
+      "id": "p13-b04",
+      "page": 13,
+      "text": "BRASIL. Decreto nº 12.456, de 19 de maio de 2025. Dispõe sobre a oferta de educação a"
+    },
+    {
+      "id": "p13-b05",
+      "page": 13,
+      "text": "distância por instituições de educação superior em cursos de graduação. Brasília, DF: Presidência"
+    },
+    {
+      "id": "p13-b06",
+      "page": 13,
+      "text": "da República, 2025."
+    },
+    {
+      "id": "p13-b07",
+      "page": 13,
+      "text": "CAMINHOS DA LINGUAGEM. O que é um mediador pedagógico? YouTube. Disponível em:"
+    },
+    {
+      "id": "p13-b08",
+      "page": 13,
+      "text": "https://www.youtube.com/watch?v=6Lfijnipwfw. Acesso em: 9 dez. 2026."
+    },
+    {
+      "id": "p13-b09",
+      "page": 13,
+      "text": "CEADRUS. Tutor, mediador ou docente? Veja o que muda com o novo decreto da EAD."
+    },
+    {
+      "id": "p13-b10",
+      "page": 13,
+      "text": "YouTube, 2025. Disponível em: https://www.youtube.com/watch?v=UV8BoJVlXNk. Acesso em: 9"
+    },
+    {
+      "id": "p13-b11",
+      "page": 13,
+      "text": "dez. 2026."
+    },
+    {
+      "id": "p13-b12",
+      "page": 13,
+      "text": "IFRO CAMPUS PORTO VELHO ZONA NORTE. Mediação pedagógica online e sistemas de"
+    },
+    {
+      "id": "p13-b13",
+      "page": 13,
+      "text": "tutoria: aula 1. YouTube. Disponível em: https://www.youtube.com/watch?v=Y2QJXXUbil8."
+    },
+    {
+      "id": "p13-b14",
+      "page": 13,
+      "text": "Acesso em: 9 dez. 2026."
+    },
+    {
+      "id": "p13-b15",
+      "page": 13,
+      "text": "MOORE, Michael G. Theory of transactional distance. In: KEEGAN, Desmond (ed.). Theoretical"
+    },
+    {
+      "id": "p13-b16",
+      "page": 13,
+      "text": "principles of distance education. London: Routledge, 1993. p. 22-38."
+    },
+    {
+      "id": "p13-b17",
+      "page": 13,
+      "text": "UNIVERSIDADE FEDERAL DE PERNAMBUCO. Secretaria de Programas de Educação Aberta e"
+    },
+    {
+      "id": "p13-b18",
+      "page": 13,
+      "text": "Digital. Guia de bolso: Decreto nº 12.456/2025. Recife: UFPE/SPREAD, 2026a."
+    },
+    {
+      "id": "p13-b19",
+      "page": 13,
+      "text": "UNIVERSIDADE FEDERAL DE PERNAMBUCO. Secretaria de Programas de Educação Aberta e"
+    },
+    {
+      "id": "p13-b20",
+      "page": 13,
+      "text": "Digital. Guia orientador para adequação dos cursos de licenciatura ao novo marco legal da"
+    },
+    {
+      "id": "p13-b21",
+      "page": 13,
+      "text": "EaD. Recife: UFPE/SPREAD/UAB, 2025."
+    },
+    {
+      "id": "p13-b22",
+      "page": 13,
+      "text": "UNIVERSIDADE FEDERAL DE PERNAMBUCO. Secretaria de Programas de Educação Aberta e"
+    },
+    {
+      "id": "p13-b23",
+      "page": 13,
+      "text": "Digital. Regulação da Educação a Distância no Brasil: trajetória normativa, qualidade e o novo"
+    },
+    {
+      "id": "p13-b24",
+      "page": 13,
+      "text": "marco regulatório. Recife: UFPE/SPREAD, 2026b. v. 2."
+    },
+    {
+      "id": "p13-b25",
+      "page": 13,
+      "text": "M Ó D U L O 4"
+    }
+  ],
+  "images": [
+    {
+      "page": 11,
+      "file": "assets/images/modulo-4/imagem-pagina-11.png",
+      "sha256": "9e5963646b7a402e43f2fe630f9cd1c32b89a1086d86dcd1d445ce72d885e03e"
+    }
+  ]
+}

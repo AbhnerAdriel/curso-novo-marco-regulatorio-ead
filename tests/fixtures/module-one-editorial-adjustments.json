@@ -1,0 +1,38 @@
+{
+  "p02-b06": {
+    "text": null,
+    "reason": "Nota de produção do vídeo removida a pedido do solicitante."
+  },
+  "p02-b07": {
+    "text": null,
+    "reason": "Instrução de gravação e substituição do link removida; o vídeo já foi publicado."
+  },
+  "p17-b00": {
+    "text": null,
+    "reason": "Instrução de diagramação removida; a HQ tem controle de ampliação e texto alternativo próprios."
+  },
+  "p17-b01": {
+    "text": null,
+    "reason": "Continuação da nota de diagramação; seu texto alternativo permanece no atributo alt da HQ."
+  },
+  "p29-b11": {
+    "text": "sua equipe.",
+    "reason": "Mantida a orientação de estudo, retirando apenas a instrução editorial de substituir a URL."
+  },
+  "p30-b00": {
+    "text": "Referências",
+    "reason": "Título atualizado após a remoção da avaliação formativa inexistente."
+  },
+  "p30-b01": {
+    "text": null,
+    "reason": "Referência ao questionário final inexistente removida a pedido do solicitante."
+  },
+  "p30-b02": {
+    "text": null,
+    "reason": "Configuração do questionário final inexistente removida a pedido do solicitante."
+  },
+  "p30-b03": {
+    "text": null,
+    "reason": "Configuração de nota do questionário final inexistente removida a pedido do solicitante."
+  }
+}

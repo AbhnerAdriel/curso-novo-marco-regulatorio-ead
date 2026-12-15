@@ -1,6 +1,6 @@
 # Novo Marco Regulatório da EaD — projetos para Moodle
 
-O curso usa entradas independentes e componentes compartilhados, seguindo a organização do projeto PICS fornecido como referência. O build gera **cinco ZIPs em `dist/packages/`: a Home e os quatro módulos**, além das respectivas pastas independentes. Textos, atividades, referências, vídeos, imagens e apresentação visual foram preservados.
+O curso usa entradas independentes e componentes compartilhados, seguindo a organização do projeto PICS fornecido como referência. O build gera **cinco ZIPs em `dist/packages/`: a Home e os quatro módulos**, além das respectivas pastas independentes. Os quatro módulos foram atualizados a partir das novas fontes fornecidas, mantendo o sistema visual.
 
 | Parte | Entrada para desenvolvimento | Saída para publicação |
 | --- | --- | --- |
@@ -28,7 +28,7 @@ npm run smoke
 
 - `check`: verifica sintaxe, dependências locais, conteúdo preservado, conexões e empacotamento.
 - `build`: gera `dist/home/`, as quatro pastas `dist/modulo-01/` a `dist/modulo-04/` e os cinco ZIPs correspondentes em `dist/packages/`.
-- `smoke`: confere as 47 telas no Chrome ou Edge, os pacotes servidos isoladamente, a navegação local e conexões entre recursos Moodle simulados. Salva relatório e capturas em `dist/qa/`. As mídias externas são bloqueadas somente nesse teste; sua disponibilidade não é avaliada por ele. Defina `BROWSER_BIN` para escolher o navegador.
+- `smoke`: confere as 67 telas no Chrome ou Edge, os pacotes servidos isoladamente, a navegação local e conexões entre recursos Moodle simulados. Verifica também as interações dos quatro módulos, suas páginas em largura de celular e as dimensões dos 18 players. Salva relatório e capturas em `dist/qa/`. As mídias externas são bloqueadas somente nesse teste; sua disponibilidade não é avaliada por ele. Defina `BROWSER_BIN` para escolher o navegador.
 
 Para gerar ou abrir somente um módulo:
 
@@ -84,12 +84,16 @@ dist/                        artefatos gerados; não editar
 
 Edite o conteúdo de cada módulo em `projects/modulo-N/content.js`. A Home e suas páginas auxiliares são renderizadas em `assets/js/views/home-view.js`. `assets/js/data/catalog.js` guarda os dados do curso e os metadados dos cards, sem carregar as aulas completas dos quatro módulos. `assets/js/data/course.js` agrega todo o conteúdo para ferramentas e testes; não acompanha os pacotes publicados.
 
+Os Módulos 01 a 04 têm, respectivamente, 18, 18, 15 e 11 páginas. Todos encerram nas referências. Em cada projeto, `source-content.js` conserva o texto extraído para a composição em `content.js` e `comic.js` contém a transcrição da HQ. Os arquivos `styles.css` importam `assets/css/learning-resources.css`, mantendo o mesmo design. Conversas, dicas, quadros, questões com feedback, HQ e listas de conferência são renderizados por `assets/js/components/learning-resources.js`. As imagens das HQs acompanham os pacotes. Os PDFs permanecem apenas no repositório para conferência interna, sem links nas aulas nem inclusão nos ZIPs. Os mapas dos Módulos [01](docs/modulo-1-conteudo.md), [02](docs/modulo-2-conteudo.md), [03](docs/modulo-3-conteudo.md) e [04](docs/modulo-4-conteudo.md) documentam a correspondência com as fontes e os ajustes editoriais.
+
+Os cinco vídeos do Módulo 01, seis do Módulo 02, três do Módulo 03 e quatro do Módulo 04 têm incorporação responsiva em 16:9, sem barras de rolagem, e link de abertura direta. Os módulos não anunciam questionário final; as questões de prática continuam nas aulas.
+
 Cada página mantém `id`, `label`, `unit`, `title` e `blocks`. A navegação, o total de páginas e o progresso são derivados desse conteúdo. Preserve IDs com dois dígitos e `status: 'published'` para módulos disponíveis. `draft` mantém a tela de preparação em acessos diretos.
 
 Os blocos didáticos e interações existentes continuam em `assets/js/components/unit-content.js` e `interactions.js`. `slot: 'lead'`, `layout: 'section'` e `headingSize` mantêm seus comportamentos anteriores. Para configurar um vídeo, use `embedUrl` HTTPS no bloco correspondente; o vídeo de apresentação fica em `course.presentationVideo` no catálogo. Um endereço vazio mantém o pôster e a indicação de preparação.
 
-A navegação conserva teclado, foco, anúncios acessíveis, menu responsivo, progresso, accordions e preferência de movimento reduzido. A primeira página abre no banner; as demais começam na barra de localização do módulo.
+A navegação conserva teclado, foco, anúncios acessíveis, menu responsivo, progresso, accordions e preferência de movimento reduzido. Ao final de cada página, os botões Retornar e Avançar aparecem em todos os tamanhos de tela; nas extremidades do módulo, o botão sem destino fica desativado. A primeira página abre no banner; as demais começam na barra de localização do módulo.
 
-As assinaturas em `tests/fixtures/` registram os dados, imagens, textos apresentados e links externos anteriores à reorganização. Ao fazer uma futura alteração didática intencional, revise essas referências junto com o conteúdo. Uma simples reorganização de arquivos não deve alterar essas assinaturas, exceto pela normalização documentada dos caminhos de imagem.
+As assinaturas históricas em `tests/fixtures/` continuam verificando a Home e as imagens originais. Os quatro módulos são conferidos contra a camada textual das respectivas fontes e as transcrições visuais das HQs; os PDFs e as imagens extraídas também têm suas assinaturas verificadas. Os ajustes editoriais estão registrados nos arquivos `module-*-editorial-adjustments.json`. Uma futura atualização de conteúdo deve revisar a fonte e essas referências em conjunto.
 
 Consulte [ARCHITECTURE.md](ARCHITECTURE.md) para a separação entre conteúdo, renderização, conexões e geração de artefatos.

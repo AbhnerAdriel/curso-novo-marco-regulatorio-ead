@@ -1,0 +1,3605 @@
+{
+  "file": "assets/documents/modulo-2/regulacao-e-novo-marco.pdf",
+  "sha256": "f895a81f346f5831b867f419dc5d17333bc5323298e7a46bbff3bfa6d3fb1cff",
+  "pageCount": 33,
+  "blankPages": [],
+  "imagePages": [
+    15
+  ],
+  "blocks": [
+    {
+      "id": "p01-b00",
+      "page": 1,
+      "text": "Regulação da EaD e o Novo Marco Regulatório"
+    },
+    {
+      "id": "p01-b01",
+      "page": 1,
+      "text": "💬 Conversa de equipe"
+    },
+    {
+      "id": "p01-b02",
+      "page": 1,
+      "text": "DAVI · COORDENADOR DE CURSO"
+    },
+    {
+      "id": "p01-b03",
+      "page": 1,
+      "text": "Marina, o PPC da licenciatura precisa ser revisado. Quanto de carga"
+    },
+    {
+      "id": "p01-b04",
+      "page": 1,
+      "text": "horária pode ir para o ambiente virtual?"
+    },
+    {
+      "id": "p01-b05",
+      "page": 1,
+      "text": "MARINA · TUTORA"
+    },
+    {
+      "id": "p01-b06",
+      "page": 1,
+      "text": "Não sei ao certo. E quem pode conduzir o encontro ao vivo?"
+    },
+    {
+      "id": "p01-b07",
+      "page": 1,
+      "text": "PROF.ª HELENA · PROFESSORA REGENTE"
+    },
+    {
+      "id": "p01-b08",
+      "page": 1,
+      "text": "Boas perguntas. Neste módulo vamos aos artigos do decreto para"
+    },
+    {
+      "id": "p01-b09",
+      "page": 1,
+      "text": "responder com segurança."
+    },
+    {
+      "id": "p01-b10",
+      "page": 1,
+      "text": "Como ler os ícones. Ícones: 🔑 conceito-chave · 📜 olho na norma · 🛠️ na prática · 👥"
+    },
+    {
+      "id": "p01-b11",
+      "page": 1,
+      "text": "conexão com a tutoria · ↔️ compare · 📊 dados em foco · ⚠️ atenção · 📝 em resumo."
+    },
+    {
+      "id": "p01-b12",
+      "page": 1,
+      "text": "▶"
+    },
+    {
+      "id": "p01-b13",
+      "page": 1,
+      "text": "VÍDEO · ABERTURA DO MÓDULO"
+    },
+    {
+      "id": "p01-b14",
+      "page": 1,
+      "text": "Vídeo de boas-vindas do Módulo 2"
+    },
+    {
+      "id": "p01-b15",
+      "page": 1,
+      "text": "EduPlay RNP · —"
+    },
+    {
+      "id": "p01-b16",
+      "page": 1,
+      "text": "M Ó D U L O 2"
+    },
+    {
+      "id": "p01-b17",
+      "page": 1,
+      "text": "Formatos de oferta, equipe, avaliação e infraestrutura"
+    },
+    {
+      "id": "p02-b00",
+      "page": 2,
+      "text": "Apresentação e situação-problema"
+    },
+    {
+      "id": "p02-b01",
+      "page": 2,
+      "text": "Apresentação"
+    },
+    {
+      "id": "p02-b02",
+      "page": 2,
+      "text": "No eixo anterior (Módulo 1 deste curso), você conheceu os conceitos fundamentais que"
+    },
+    {
+      "id": "p02-b03",
+      "page": 2,
+      "text": "estruturam o Decreto nº 12.456/2025 - atividade presencial, atividade síncrona, atividade"
+    },
+    {
+      "id": "p02-b04",
+      "page": 2,
+      "text": "síncrona mediada e atividade assíncrona - além das noções de tutor, mediador pedagógico"
+    },
+    {
+      "id": "p02-b05",
+      "page": 2,
+      "text": "e Polo de Educação a Distância. Neste eixo, esses conceitos passam a ser aplicados à"
+    },
+    {
+      "id": "p02-b06",
+      "page": 2,
+      "text": "organização concreta dos cursos de graduação, a partir dos formatos de oferta previstos na"
+    },
+    {
+      "id": "p02-b07",
+      "page": 2,
+      "text": "nova legislação."
+    },
+    {
+      "id": "p02-b08",
+      "page": 2,
+      "text": "O art. 4º do Decreto nº 12.456/2025 estabelece que os cursos de graduação podem ser"
+    },
+    {
+      "id": "p02-b09",
+      "page": 2,
+      "text": "ofertados em três formatos: presencial, semipresencial e a distância. Cada formato"
+    },
+    {
+      "id": "p02-b10",
+      "page": 2,
+      "text": "corresponde a uma combinação específica de atividades presenciais, síncronas, síncronas"
+    },
+    {
+      "id": "p02-b11",
+      "page": 2,
+      "text": "mediadas e assíncronas, com percentuais mínimos de presencialidade definidos nos arts."
+    },
+    {
+      "id": "p02-b12",
+      "page": 2,
+      "text": "10, 11 e 12."
+    },
+    {
+      "id": "p02-b13",
+      "page": 2,
+      "text": "OLHO NA NORMA"
+    },
+    {
+      "id": "p02-b14",
+      "page": 2,
+      "text": "Art. 4º do Decreto nº 12.456/2025: cursos de graduação podem ser ofertados em três"
+    },
+    {
+      "id": "p02-b15",
+      "page": 2,
+      "text": "formatos — presencial, semipresencial e a distância —, com percentuais mínimos de"
+    },
+    {
+      "id": "p02-b16",
+      "page": 2,
+      "text": "presencialidade definidos nos arts. 10, 11 e 12."
+    },
+    {
+      "id": "p02-b17",
+      "page": 2,
+      "text": "A legislação também reconhece que nem toda área do conhecimento comporta os três"
+    },
+    {
+      "id": "p02-b18",
+      "page": 2,
+      "text": "formatos da mesma maneira. Cursos como Direito, Medicina, Enfermagem, Odontologia e"
+    },
+    {
+      "id": "p02-b19",
+      "page": 2,
+      "text": "Psicologia têm exigência de oferta exclusivamente presencial (art. 8º), e é vedada a oferta a"
+    },
+    {
+      "id": "p02-b20",
+      "page": 2,
+      "text": "distância para a área de saúde em geral, para as licenciaturas e para diversas outras áreas"
+    },
+    {
+      "id": "p02-b21",
+      "page": 2,
+      "text": "(art. 9º). Essas escolhas normativas se apoiam na especificidade formativa de cada"
+    },
+    {
+      "id": "p02-b22",
+      "page": 2,
+      "text": "profissão, que demanda prática, supervisão e presença física em graus distintos."
+    },
+    {
+      "id": "p02-b23",
+      "page": 2,
+      "text": "OLHO NA NORMA"
+    },
+    {
+      "id": "p02-b24",
+      "page": 2,
+      "text": "Art. 8º: Direito, Medicina, Enfermagem, Odontologia e Psicologia têm oferta"
+    },
+    {
+      "id": "p02-b25",
+      "page": 2,
+      "text": "exclusivamente presencial. Art. 9º: vedada a oferta a distância para a área de saúde em"
+    },
+    {
+      "id": "p02-b26",
+      "page": 2,
+      "text": "geral, para as licenciaturas e para diversas outras áreas."
+    },
+    {
+      "id": "p02-b27",
+      "page": 2,
+      "text": "M Ó D U L O 2 · U N I D A D E 1"
+    },
+    {
+      "id": "p02-b28",
+      "page": 2,
+      "text": "Formatos de oferta, vedações e infraestrutura"
+    },
+    {
+      "id": "p03-b00",
+      "page": 3,
+      "text": "Por fim, o eixo aborda a infraestrutura mínima exigida na sede da instituição e no Polo EaD"
+    },
+    {
+      "id": "p03-b01",
+      "page": 3,
+      "text": "(arts. 27 e 29), condição necessária para que as atividades presenciais e as avaliações"
+    },
+    {
+      "id": "p03-b02",
+      "page": 3,
+      "text": "previstas em cada formato de oferta possam efetivamente ocorrer."
+    },
+    {
+      "id": "p03-b03",
+      "page": 3,
+      "text": "Na prática."
+    },
+    {
+      "id": "p03-b04",
+      "page": 3,
+      "text": "A presencialidade exigida em cada formato só se sustenta se a sede da instituição e o Polo"
+    },
+    {
+      "id": "p03-b05",
+      "page": 3,
+      "text": "EaD tiverem a infraestrutura mínima prevista nos arts. 27 e 29 do Decreto."
+    },
+    {
+      "id": "p03-b06",
+      "page": 3,
+      "text": "Objetivo geral"
+    },
+    {
+      "id": "p03-b07",
+      "page": 3,
+      "text": "Compreender os três formatos de oferta de cursos de graduação previstos no Decreto nº"
+    },
+    {
+      "id": "p03-b08",
+      "page": 3,
+      "text": "12.456/2025, os percentuais mínimos de presencialidade exigidos em cada formato, as"
+    },
+    {
+      "id": "p03-b09",
+      "page": 3,
+      "text": "vedações estabelecidas por área do conhecimento e os requisitos mínimos de infraestrutura"
+    },
+    {
+      "id": "p03-b10",
+      "page": 3,
+      "text": "da sede e do Polo EaD."
+    },
+    {
+      "id": "p03-b11",
+      "page": 3,
+      "text": "Objetivos de aprendizagem"
+    },
+    {
+      "id": "p03-b12",
+      "page": 3,
+      "text": "Ao concluir este eixo, espera-se que o participante consiga:"
+    },
+    {
+      "id": "p03-b13",
+      "page": 3,
+      "text": "distinguir os três formatos de oferta previstos no art. 4º do Decreto nº 12.456/2025:"
+    },
+    {
+      "id": "p03-b14",
+      "page": 3,
+      "text": "presencial, semipresencial e a distância;"
+    },
+    {
+      "id": "p03-b15",
+      "page": 3,
+      "text": "reconhecer os percentuais mínimos de presencialidade exigidos para cada formato,"
+    },
+    {
+      "id": "p03-b16",
+      "page": 3,
+      "text": "conforme os arts. 10, 11 e 12;"
+    },
+    {
+      "id": "p03-b17",
+      "page": 3,
+      "text": "identificar os cursos que devem ser ofertados exclusivamente de forma presencial e"
+    },
+    {
+      "id": "p03-b18",
+      "page": 3,
+      "text": "aqueles cuja oferta a distância é vedada, conforme os arts. 8º e 9º;"
+    },
+    {
+      "id": "p03-b19",
+      "page": 3,
+      "text": "relacionar as vedações por área do conhecimento à especificidade formativa de cada"
+    },
+    {
+      "id": "p03-b20",
+      "page": 3,
+      "text": "curso;"
+    },
+    {
+      "id": "p03-b21",
+      "page": 3,
+      "text": "reconhecer os requisitos mínimos de infraestrutura da sede e do Polo EaD, conforme os"
+    },
+    {
+      "id": "p03-b22",
+      "page": 3,
+      "text": "arts. 27 e 29."
+    },
+    {
+      "id": "p03-b23",
+      "page": 3,
+      "text": "Situação-problema · Qual é o formato certo para este curso?"
+    },
+    {
+      "id": "p03-b24",
+      "page": 3,
+      "text": "A coordenação de curso da UAB/UFPE está revisando o Projeto Pedagógico de Curso"
+    },
+    {
+      "id": "p03-b25",
+      "page": 3,
+      "text": "(PPC) de uma licenciatura ofertada no formato semipresencial. Durante o levantamento de"
+    },
+    {
+      "id": "p03-b26",
+      "page": 3,
+      "text": "melhorias, a equipe recebe a sugestão de ampliar a carga horária de atividades a distância,"
+    },
+    {
+      "id": "p03-b27",
+      "page": 3,
+      "text": "como forma de reduzir os custos de deslocamento dos estudantes até o polo."
+    },
+    {
+      "id": "p04-b00",
+      "page": 4,
+      "text": "Na mesma reunião, surgem dúvidas sobre até que ponto a carga horária presencial pode"
+    },
+    {
+      "id": "p04-b01",
+      "page": 4,
+      "text": "ser reduzida, se o curso poderia migrar para o formato integralmente a distância e quais"
+    },
+    {
+      "id": "p04-b02",
+      "page": 4,
+      "text": "estruturas o Polo EaD precisa oferecer para sustentar as atividades presenciais já previstas"
+    },
+    {
+      "id": "p04-b03",
+      "page": 4,
+      "text": "na matriz curricular."
+    },
+    {
+      "id": "p04-b04",
+      "page": 4,
+      "text": "Um integrante da equipe afirma: \"Se ampliarmos a carga a distância, conseguimos reduzir"
+    },
+    {
+      "id": "p04-b05",
+      "page": 4,
+      "text": "custos. Talvez até possamos oferecer o curso totalmente a distância, já que isso é só uma"
+    },
+    {
+      "id": "p04-b06",
+      "page": 4,
+      "text": "questão de organização interna do PPC.\" Outro integrante responde: \"Isso não é possível."
+    },
+    {
+      "id": "p04-b07",
+      "page": 4,
+      "text": "As licenciaturas estão entre os cursos vedados à oferta a distância pelo Decreto nº"
+    },
+    {
+      "id": "p04-b08",
+      "page": 4,
+      "text": "12.456/2025. Precisamos verificar os percentuais mínimos de presencialidade do formato"
+    },
+    {
+      "id": "p04-b09",
+      "page": 4,
+      "text": "semipresencial e os requisitos de infraestrutura do polo antes de propor qualquer mudança.\""
+    },
+    {
+      "id": "p04-b10",
+      "page": 4,
+      "text": "⚠️ Atenção"
+    },
+    {
+      "id": "p04-b11",
+      "page": 4,
+      "text": "\"É só uma questão de organização interna do PPC\" é um equívoco: as licenciaturas"
+    },
+    {
+      "id": "p04-b12",
+      "page": 4,
+      "text": "estão entre os cursos vedados à oferta a distância pelo Decreto nº 12.456/2025 —"
+    },
+    {
+      "id": "p04-b13",
+      "page": 4,
+      "text": "não é possível migrar livremente para esse formato."
+    },
+    {
+      "id": "p04-b14",
+      "page": 4,
+      "text": "🤔 Para refletir · clique para ver a dica"
+    },
+    {
+      "id": "p04-b15",
+      "page": 4,
+      "text": "1. Qual das duas falas está correta?"
+    },
+    {
+      "id": "p04-b16",
+      "page": 4,
+      "text": "💡 Anote sua resposta e leve a discussão para o fórum da turma antes de seguir."
+    },
+    {
+      "id": "p04-b17",
+      "page": 4,
+      "text": "2. Quais são os três formatos de oferta previstos no Decreto nº 12.456/2025?"
+    },
+    {
+      "id": "p04-b18",
+      "page": 4,
+      "text": "💡 Anote sua resposta e leve a discussão para o fórum da turma antes de seguir."
+    },
+    {
+      "id": "p04-b19",
+      "page": 4,
+      "text": "3. Por que algumas áreas do conhecimento têm restrições específicas quanto à"
+    },
+    {
+      "id": "p04-b20",
+      "page": 4,
+      "text": "oferta a distância?"
+    },
+    {
+      "id": "p04-b21",
+      "page": 4,
+      "text": "💡 Anote sua resposta e leve a discussão para o fórum da turma antes de seguir."
+    },
+    {
+      "id": "p04-b22",
+      "page": 4,
+      "text": "4. Que percentual mínimo de presencialidade cada formato de oferta exige?"
+    },
+    {
+      "id": "p04-b23",
+      "page": 4,
+      "text": "💡 Anote sua resposta e leve a discussão para o fórum da turma antes de seguir."
+    },
+    {
+      "id": "p05-b00",
+      "page": 5,
+      "text": "5. Que estrutura mínima a sede e o Polo EaD devem oferecer para sustentar as"
+    },
+    {
+      "id": "p05-b01",
+      "page": 5,
+      "text": "atividades presenciais previstas em cada formato?"
+    },
+    {
+      "id": "p05-b02",
+      "page": 5,
+      "text": "💡 Anote sua resposta e leve a discussão para o fórum da turma antes de seguir."
+    },
+    {
+      "id": "p06-b00",
+      "page": 6,
+      "text": "Capítulo 1 - Os três formatos de oferta e seus"
+    },
+    {
+      "id": "p06-b01",
+      "page": 6,
+      "text": "percentuais de presencialidade"
+    },
+    {
+      "id": "p06-b02",
+      "page": 6,
+      "text": "Capítulo 1 - Os três formatos de oferta e seus percentuais de"
+    },
+    {
+      "id": "p06-b03",
+      "page": 6,
+      "text": "presencialidade"
+    },
+    {
+      "id": "p06-b04",
+      "page": 6,
+      "text": "▶"
+    },
+    {
+      "id": "p06-b05",
+      "page": 6,
+      "text": "VÍDEO · VISÃO GERAL · FORMATOS"
+    },
+    {
+      "id": "p06-b06",
+      "page": 6,
+      "text": "O que muda na EAD com o Decreto 12.456 e as Portarias 378, 381 e"
+    },
+    {
+      "id": "p06-b07",
+      "page": 6,
+      "text": "506?"
+    },
+    {
+      "id": "p06-b08",
+      "page": 6,
+      "text": "Ceadrus · YouTube"
+    },
+    {
+      "id": "p06-b09",
+      "page": 6,
+      "text": "▶"
+    },
+    {
+      "id": "p06-b10",
+      "page": 6,
+      "text": "VÍDEO · COMPLEMENTAR"
+    },
+    {
+      "id": "p06-b11",
+      "page": 6,
+      "text": "Novo marco regulatório da EAD. O que muda?"
+    },
+    {
+      "id": "p06-b12",
+      "page": 6,
+      "text": "Faculdade Metropolitana · YouTube"
+    },
+    {
+      "id": "p06-b13",
+      "page": 6,
+      "text": "Antes de olhar os percentuais, vale lembrar o que o próprio decreto entende por educação a"
+    },
+    {
+      "id": "p06-b14",
+      "page": 6,
+      "text": "distância. O art. 3º a define como o processo de ensino e aprendizagem, síncrono ou"
+    },
+    {
+      "id": "p06-b15",
+      "page": 6,
+      "text": "assíncrono, realizado com tecnologias de informação e comunicação, em que estudante e"
+    },
+    {
+      "id": "p06-b16",
+      "page": 6,
+      "text": "docente (ou outro responsável pela atividade formativa) estão em lugares ou tempos"
+    },
+    {
+      "id": "p06-b17",
+      "page": 6,
+      "text": "diversos (BRASIL, 2025a, art. 3º, I). O mesmo artigo define o Polo EaD como a unidade"
+    },
+    {
+      "id": "p06-b18",
+      "page": 6,
+      "text": "descentralizada da instituição de educação superior para o desenvolvimento de atividades"
+    },
+    {
+      "id": "p06-b19",
+      "page": 6,
+      "text": "formativas (art. 3º, VI)."
+    },
+    {
+      "id": "p06-b20",
+      "page": 6,
+      "text": "Essa definição ajuda a entender a lógica dos três formatos: eles não dizem apenas “quanto”"
+    },
+    {
+      "id": "p06-b21",
+      "page": 6,
+      "text": "de aula é presencial, mas como a instituição combina atividades presenciais, síncronas,"
+    },
+    {
+      "id": "p06-b22",
+      "page": 6,
+      "text": "síncronas mediadas e assíncronas. Por isso, a mesma disciplina pode ser pensada de"
+    },
+    {
+      "id": "p06-b23",
+      "page": 6,
+      "text": "formas diferentes conforme o formato do curso, e o PPC precisa deixar essa combinação"
+    },
+    {
+      "id": "p06-b24",
+      "page": 6,
+      "text": "explícita."
+    },
+    {
+      "id": "p06-b25",
+      "page": 6,
+      "text": "Há ainda um tratamento próprio para a Medicina: o art. 10, § 3º, permite que o percentual"
+    },
+    {
+      "id": "p06-b26",
+      "page": 6,
+      "text": "mínimo de presencialidade seja superior a 70%, por ato do Ministro da Educação (BRASIL,"
+    },
+    {
+      "id": "p06-b27",
+      "page": 6,
+      "text": "2025a, art. 10, § 3º) (UFPE/SPREAD, 2026, cap. 8)."
+    },
+    {
+      "id": "p06-b28",
+      "page": 6,
+      "text": "M Ó D U L O 2 · U N I D A D E 1"
+    },
+    {
+      "id": "p06-b29",
+      "page": 6,
+      "text": "Formatos de oferta, vedações e infraestrutura"
+    },
+    {
+      "id": "p07-b00",
+      "page": 7,
+      "text": "O Decreto nº 12.456/2025 (art. 4º) estabelece três formatos de oferta para cursos de"
+    },
+    {
+      "id": "p07-b01",
+      "page": 7,
+      "text": "graduação. Mais do que etiquetas administrativas, essas modalidades definem a"
+    },
+    {
+      "id": "p07-b02",
+      "page": 7,
+      "text": "distribuição da carga horária entre atividades presenciais e a distância:"
+    },
+    {
+      "id": "p07-b03",
+      "page": 7,
+      "text": "🔑 Conceito-chave"
+    },
+    {
+      "id": "p07-b04",
+      "page": 7,
+      "text": "Os três formatos de oferta (art. 4º) não são apenas etiquetas administrativas: cada um"
+    },
+    {
+      "id": "p07-b05",
+      "page": 7,
+      "text": "define uma combinação específica de atividades presenciais, síncronas, síncronas"
+    },
+    {
+      "id": "p07-b06",
+      "page": 7,
+      "text": "mediadas e assíncronas."
+    },
+    {
+      "id": "p07-b07",
+      "page": 7,
+      "text": "Presencial (art. 10): Exige, no mínimo, 70% de atividades presenciais. Até 30% da"
+    },
+    {
+      "id": "p07-b08",
+      "page": 7,
+      "text": "carga horária pode ser realizada a distância (atividades síncronas ou assíncronas)."
+    },
+    {
+      "id": "p07-b09",
+      "page": 7,
+      "text": "Semipresencial (art. 11): Exige, no mínimo, 30% de atividades presenciais, acrescidos"
+    },
+    {
+      "id": "p07-b10",
+      "page": 7,
+      "text": "de pelo menos 20% em atividades presenciais ou síncronas mediadas."
+    },
+    {
+      "id": "p07-b11",
+      "page": 7,
+      "text": "A distância (art. 12): Exige, no mínimo, 10% de atividades presenciais, acrescidos de"
+    },
+    {
+      "id": "p07-b12",
+      "page": 7,
+      "text": "pelo menos 10% em atividades presenciais ou síncronas mediadas."
+    },
+    {
+      "id": "p07-b13",
+      "page": 7,
+      "text": "Dados em foco."
+    },
+    {
+      "id": "p07-b14",
+      "page": 7,
+      "text": "Presencial (art. 10): mínimo 70% presencial. Semipresencial (art. 11): mínimo 30%"
+    },
+    {
+      "id": "p07-b15",
+      "page": 7,
+      "text": "presencial + 20% presencial/síncrono mediado. A distância (art. 12): mínimo 10% presencial"
+    },
+    {
+      "id": "p07-b16",
+      "page": 7,
+      "text": "+ 10% presencial/síncrono mediado."
+    },
+    {
+      "id": "p07-b17",
+      "page": 7,
+      "text": "Mesmo no formato a distância, a legislação assegura um núcleo essencial de"
+    },
+    {
+      "id": "p07-b18",
+      "page": 7,
+      "text": "presencialidade e de mediação em tempo real."
+    },
+    {
+      "id": "p07-b19",
+      "page": 7,
+      "text": "Compare."
+    },
+    {
+      "id": "p07-b20",
+      "page": 7,
+      "text": "O infográfico a seguir compara os três formatos de oferta quanto ao percentual mínimo"
+    },
+    {
+      "id": "p07-b21",
+      "page": 7,
+      "text": "presencial e ao percentual complementar exigido."
+    },
+    {
+      "id": "p07-b22",
+      "page": 7,
+      "text": "Infográfico comparativo"
+    },
+    {
+      "id": "p08-b00",
+      "page": 8,
+      "text": "Formato de oferta"
+    },
+    {
+      "id": "p08-b01",
+      "page": 8,
+      "text": "Percentual mínimo"
+    },
+    {
+      "id": "p08-b02",
+      "page": 8,
+      "text": "presencial"
+    },
+    {
+      "id": "p08-b03",
+      "page": 8,
+      "text": "Percentual complementar exigido"
+    },
+    {
+      "id": "p08-b04",
+      "page": 8,
+      "text": "Presencial (art. 10)"
+    },
+    {
+      "id": "p08-b05",
+      "page": 8,
+      "text": "Mínimo de 70%"
+    },
+    {
+      "id": "p08-b06",
+      "page": 8,
+      "text": "Até 30% pode ser cumprido a distância,"
+    },
+    {
+      "id": "p08-b07",
+      "page": 8,
+      "text": "síncrono ou assíncrono"
+    },
+    {
+      "id": "p08-b08",
+      "page": 8,
+      "text": "Semipresencial (art."
+    },
+    {
+      "id": "p08-b09",
+      "page": 8,
+      "text": "11)"
+    },
+    {
+      "id": "p08-b10",
+      "page": 8,
+      "text": "Mínimo de 30%"
+    },
+    {
+      "id": "p08-b11",
+      "page": 8,
+      "text": "Mínimo adicional de 20% presencial ou"
+    },
+    {
+      "id": "p08-b12",
+      "page": 8,
+      "text": "síncrona mediada"
+    },
+    {
+      "id": "p08-b13",
+      "page": 8,
+      "text": "A distância (art. 12)"
+    },
+    {
+      "id": "p08-b14",
+      "page": 8,
+      "text": "Mínimo de 10%"
+    },
+    {
+      "id": "p08-b15",
+      "page": 8,
+      "text": "Mínimo adicional de 10% presencial ou"
+    },
+    {
+      "id": "p08-b16",
+      "page": 8,
+      "text": "síncrona mediada"
+    },
+    {
+      "id": "p09-b00",
+      "page": 9,
+      "text": "Capítulo 2 - Vedações por área do conhecimento"
+    },
+    {
+      "id": "p09-b01",
+      "page": 9,
+      "text": "Capítulo 2 - Vedações por área do conhecimento"
+    },
+    {
+      "id": "p09-b02",
+      "page": 9,
+      "text": "Nem todos os cursos podem ser ofertados livremente nos três formatos. O Decreto nº"
+    },
+    {
+      "id": "p09-b03",
+      "page": 9,
+      "text": "12.456/2025 estabelece vedações específicas por área do conhecimento, reconhecendo"
+    },
+    {
+      "id": "p09-b04",
+      "page": 9,
+      "text": "que a natureza formativa de certas profissões exige presença física, prática supervisionada"
+    },
+    {
+      "id": "p09-b05",
+      "page": 9,
+      "text": "e acompanhamento direto em graus distintos."
+    },
+    {
+      "id": "p09-b06",
+      "page": 9,
+      "text": "O art. 8º determina que os cursos de Direito, Medicina, Enfermagem, Odontologia e"
+    },
+    {
+      "id": "p09-b07",
+      "page": 9,
+      "text": "Psicologia sejam ofertados exclusivamente no formato presencial, vedada a oferta desses"
+    },
+    {
+      "id": "p09-b08",
+      "page": 9,
+      "text": "cursos nos formatos semipresencial ou a distância. O Guia Orientador detalha: Medicina"
+    },
+    {
+      "id": "p09-b09",
+      "page": 9,
+      "text": "deve ser ofertado com 100% de atividades presenciais, enquanto Direito, Enfermagem,"
+    },
+    {
+      "id": "p09-b10",
+      "page": 9,
+      "text": "Odontologia e Psicologia devem observar o percentual mínimo de 70% presencial."
+    },
+    {
+      "id": "p09-b11",
+      "page": 9,
+      "text": "O art. 9º veda a oferta de curso de graduação a distância para a área de saúde em geral,"
+    },
+    {
+      "id": "p09-b12",
+      "page": 9,
+      "text": "exceto os cursos já tratados no art. 8º; as licenciaturas; e outros cursos que venham a ser"
+    },
+    {
+      "id": "p09-b13",
+      "page": 9,
+      "text": "definidos em ato do Ministro da Educação."
+    },
+    {
+      "id": "p09-b14",
+      "page": 9,
+      "text": "OLHO NA NORMA"
+    },
+    {
+      "id": "p09-b15",
+      "page": 9,
+      "text": "Art. 9º: vedada a oferta a distância para a área de saúde em geral (exceto os cursos do"
+    },
+    {
+      "id": "p09-b16",
+      "page": 9,
+      "text": "art. 8º), para as licenciaturas e para outros cursos definidos em ato do Ministro da"
+    },
+    {
+      "id": "p09-b17",
+      "page": 9,
+      "text": "Educação."
+    },
+    {
+      "id": "p09-b18",
+      "page": 9,
+      "text": "O Guia Orientador detalha essa vedação, listando as áreas em que a oferta a distância é"
+    },
+    {
+      "id": "p09-b19",
+      "page": 9,
+      "text": "totalmente vedada: Ciências Naturais, Matemática, Estatística, Saúde, Engenharia,"
+    },
+    {
+      "id": "p09-b20",
+      "page": 9,
+      "text": "Produção, Construção, Agricultura, Silvicultura, Pesca e Veterinária, além das licenciaturas."
+    },
+    {
+      "id": "p09-b21",
+      "page": 9,
+      "text": "Desde maio de 2025 fica vedada a oferta de licenciaturas 100% a distância: não são"
+    },
+    {
+      "id": "p09-b22",
+      "page": 9,
+      "text": "permitidas novas matrículas nesse formato, os estudantes já matriculados mantêm o direito"
+    },
+    {
+      "id": "p09-b23",
+      "page": 9,
+      "text": "de concluir o curso no formato de ingresso, e as instituições devem reorganizar esses"
+    },
+    {
+      "id": "p09-b24",
+      "page": 9,
+      "text": "cursos para o formato semipresencial, observando o mínimo de 30% de presencialidade."
+    },
+    {
+      "id": "p09-b25",
+      "page": 9,
+      "text": "⚠️ Atenção"
+    },
+    {
+      "id": "p09-b26",
+      "page": 9,
+      "text": "M Ó D U L O 2 · U N I D A D E 1"
+    },
+    {
+      "id": "p09-b27",
+      "page": 9,
+      "text": "Formatos de oferta, vedações e infraestrutura"
+    },
+    {
+      "id": "p10-b00",
+      "page": 10,
+      "text": "Desde maio de 2025 é vedada a oferta de licenciaturas 100% a distância: não há"
+    },
+    {
+      "id": "p10-b01",
+      "page": 10,
+      "text": "novas matrículas nesse formato, quem já estava matriculado mantém o direito de"
+    },
+    {
+      "id": "p10-b02",
+      "page": 10,
+      "text": "concluir no formato de ingresso, e as instituições devem reorganizar esses cursos"
+    },
+    {
+      "id": "p10-b03",
+      "page": 10,
+      "text": "para o formato semipresencial (mínimo de 30% de presencialidade)."
+    },
+    {
+      "id": "p10-b04",
+      "page": 10,
+      "text": "✅ Atividade rápida · Verdadeiro ou falso"
+    },
+    {
+      "id": "p10-b05",
+      "page": 10,
+      "text": "O formato semipresencial exige, no mínimo, 30% da carga horária total em atividades"
+    },
+    {
+      "id": "p10-b06",
+      "page": 10,
+      "text": "presenciais, somados a, no mínimo, mais 20% em atividades presenciais ou síncronas"
+    },
+    {
+      "id": "p10-b07",
+      "page": 10,
+      "text": "mediadas."
+    },
+    {
+      "id": "p10-b08",
+      "page": 10,
+      "text": "Ver resposta e feedback"
+    },
+    {
+      "id": "p10-b09",
+      "page": 10,
+      "text": "Resposta: Verdadeiro. Correto. O art. 11 do Decreto nº 12.456/2025 estabelece"
+    },
+    {
+      "id": "p10-b10",
+      "page": 10,
+      "text": "essas duas exigências mínimas e cumulativas para o formato semipresencial."
+    },
+    {
+      "id": "p10-b11",
+      "page": 10,
+      "text": "✅ Atividade rápida · Verdadeiro ou falso"
+    },
+    {
+      "id": "p10-b12",
+      "page": 10,
+      "text": "É permitido oferecer um curso de Enfermagem no formato a distância, desde que a"
+    },
+    {
+      "id": "p10-b13",
+      "page": 10,
+      "text": "instituição garanta acompanhamento pedagógico adequado."
+    },
+    {
+      "id": "p10-b14",
+      "page": 10,
+      "text": "Ver resposta e feedback"
+    },
+    {
+      "id": "p10-b15",
+      "page": 10,
+      "text": "Resposta: Falso. O art. 8º do Decreto nº 12.456/2025 determina que o curso de"
+    },
+    {
+      "id": "p10-b16",
+      "page": 10,
+      "text": "Enfermagem seja ofertado exclusivamente no formato presencial, com o percentual"
+    },
+    {
+      "id": "p10-b17",
+      "page": 10,
+      "text": "mínimo de 70% de atividades presenciais."
+    },
+    {
+      "id": "p11-b00",
+      "page": 11,
+      "text": "Capítulo 3 - Infraestrutura da sede e do Polo EaD"
+    },
+    {
+      "id": "p11-b01",
+      "page": 11,
+      "text": "Capítulo 3 - Infraestrutura da sede e do Polo EaD"
+    },
+    {
+      "id": "p11-b02",
+      "page": 11,
+      "text": "▶"
+    },
+    {
+      "id": "p11-b03",
+      "page": 11,
+      "text": "VÍDEO · COMPLEMENTAR · POLOS"
+    },
+    {
+      "id": "p11-b04",
+      "page": 11,
+      "text": "O que MUDA nos Polos e Cursos a DISTÂNCIA com o NOVO MARCO"
+    },
+    {
+      "id": "p11-b05",
+      "page": 11,
+      "text": "REGULATÓRIO DA EAD"
+    },
+    {
+      "id": "p11-b06",
+      "page": 11,
+      "text": "David Stephen · YouTube"
+    },
+    {
+      "id": "p11-b07",
+      "page": 11,
+      "text": "Vídeo de opinião; assista com olhar crítico e confronte com os arts. 27 e 29."
+    },
+    {
+      "id": "p11-b08",
+      "page": 11,
+      "text": "Os polos de apoio presencial costumam ser lembrados apenas como o lugar da prova. Mas,"
+    },
+    {
+      "id": "p11-b09",
+      "page": 11,
+      "text": "desde os Referenciais de Qualidade de 2007, eles vêm ganhando papel estrutural:"
+    },
+    {
+      "id": "p11-b10",
+      "page": 11,
+      "text": "concentram atividades laboratoriais, práticas profissionais supervisionadas, orientações"
+    },
+    {
+      "id": "p11-b11",
+      "page": 11,
+      "text": "acadêmicas, encontros presenciais, atendimento aos estudantes e atividades de extensão,"
+    },
+    {
+      "id": "p11-b12",
+      "page": 11,
+      "text": "conectando a instituição aos territórios onde os estudantes vivem (BRASIL, 2007;"
+    },
+    {
+      "id": "p11-b13",
+      "page": 11,
+      "text": "UFPE/SPREAD, 2026, cap. 6)."
+    },
+    {
+      "id": "p11-b14",
+      "page": 11,
+      "text": "O novo decreto traduz essa importância em exigências de infraestrutura. Sem recepção,"
+    },
+    {
+      "id": "p11-b15",
+      "page": 11,
+      "text": "salas de estudo, laboratórios (quando aplicável) e conectividade, a presencialidade prevista"
+    },
+    {
+      "id": "p11-b16",
+      "page": 11,
+      "text": "no PPC não se sustenta. E a vedação do § 5º do art. 29, que impede dois polos de"
+    },
+    {
+      "id": "p11-b17",
+      "page": 11,
+      "text": "instituições distintas de funcionarem como o mesmo polo, reforça a ideia de que o Polo EaD"
+    },
+    {
+      "id": "p11-b18",
+      "page": 11,
+      "text": "é uma extensão acadêmica da instituição, e não um espaço compartilhável."
+    },
+    {
+      "id": "p11-b19",
+      "page": 11,
+      "text": "A presencialidade exigida nos formatos apresentados nas unidades anteriores só se"
+    },
+    {
+      "id": "p11-b20",
+      "page": 11,
+      "text": "concretiza se a sede da instituição e o Polo EaD tiverem infraestrutura adequada para"
+    },
+    {
+      "id": "p11-b21",
+      "page": 11,
+      "text": "receber estudantes, professores, mediadores pedagógicos e tutores."
+    },
+    {
+      "id": "p11-b22",
+      "page": 11,
+      "text": "O art. 27 estabelece que a sede da instituição deve dispor de: recepção; secretaria"
+    },
+    {
+      "id": "p11-b23",
+      "page": 11,
+      "text": "acadêmica; salas de professores e coordenadores; espaço para a Comissão Própria de"
+    },
+    {
+      "id": "p11-b24",
+      "page": 11,
+      "text": "Avaliação (CPA); laboratórios; salas ou ambientes de estudo; e conectividade adequada."
+    },
+    {
+      "id": "p11-b25",
+      "page": 11,
+      "text": "OLHO NA NORMA"
+    },
+    {
+      "id": "p11-b26",
+      "page": 11,
+      "text": "Art. 27: a sede da instituição deve dispor de recepção, secretaria acadêmica, salas de"
+    },
+    {
+      "id": "p11-b27",
+      "page": 11,
+      "text": "professores e coordenadores, espaço para a CPA, laboratórios, salas de estudo e"
+    },
+    {
+      "id": "p11-b28",
+      "page": 11,
+      "text": "conectividade adequada."
+    },
+    {
+      "id": "p11-b29",
+      "page": 11,
+      "text": "M Ó D U L O 2 · U N I D A D E 1"
+    },
+    {
+      "id": "p11-b30",
+      "page": 11,
+      "text": "Formatos de oferta, vedações e infraestrutura"
+    },
+    {
+      "id": "p12-b00",
+      "page": 12,
+      "text": "O art. 29 estabelece que o Polo EaD deve dispor de: recepção; sala de coordenação; salas"
+    },
+    {
+      "id": "p12-b01",
+      "page": 12,
+      "text": "ou ambientes de estudo; laboratórios, quando aplicável; e conectividade. O Polo funciona"
+    },
+    {
+      "id": "p12-b02",
+      "page": 12,
+      "text": "também como ponto de conexão entre a instituição e os campos de prática e estágio dos"
+    },
+    {
+      "id": "p12-b03",
+      "page": 12,
+      "text": "estudantes, e como espaço de interação com a comunidade para atividades de extensão."
+    },
+    {
+      "id": "p12-b04",
+      "page": 12,
+      "text": "OLHO NA NORMA"
+    },
+    {
+      "id": "p12-b05",
+      "page": 12,
+      "text": "Art. 29: o Polo EaD deve dispor de recepção, sala de coordenação, salas de estudo,"
+    },
+    {
+      "id": "p12-b06",
+      "page": 12,
+      "text": "laboratórios (quando aplicável) e conectividade."
+    },
+    {
+      "id": "p12-b07",
+      "page": 12,
+      "text": "O § 5º do art. 29 veda expressamente o compartilhamento de um mesmo Polo EaD entre"
+    },
+    {
+      "id": "p12-b08",
+      "page": 12,
+      "text": "instituições de educação superior diferentes."
+    },
+    {
+      "id": "p12-b09",
+      "page": 12,
+      "text": "⚠️ Atenção"
+    },
+    {
+      "id": "p12-b10",
+      "page": 12,
+      "text": "O § 5º do art. 29 veda expressamente o compartilhamento de um mesmo Polo EaD"
+    },
+    {
+      "id": "p12-b11",
+      "page": 12,
+      "text": "entre instituições de educação superior diferentes - uma prática que poderia parecer"
+    },
+    {
+      "id": "p12-b12",
+      "page": 12,
+      "text": "uma forma válida de reduzir custos, mas não é permitida."
+    },
+    {
+      "id": "p12-b13",
+      "page": 12,
+      "text": "✅ Atividade rápida · Verdadeiro ou falso"
+    },
+    {
+      "id": "p12-b14",
+      "page": 12,
+      "text": "É permitido que duas instituições de educação superior compartilhem o mesmo Polo"
+    },
+    {
+      "id": "p12-b15",
+      "page": 12,
+      "text": "EaD para reduzir custos operacionais."
+    },
+    {
+      "id": "p12-b16",
+      "page": 12,
+      "text": "Ver resposta e feedback"
+    },
+    {
+      "id": "p12-b17",
+      "page": 12,
+      "text": "Resposta: Falso. O § 5º do art. 29 do Decreto nº 12.456/2025 veda expressamente o"
+    },
+    {
+      "id": "p12-b18",
+      "page": 12,
+      "text": "compartilhamento de Polo EaD entre instituições de educação superior diferentes."
+    },
+    {
+      "id": "p13-b00",
+      "page": 13,
+      "text": "Retomada da situação-problema"
+    },
+    {
+      "id": "p13-b01",
+      "page": 13,
+      "text": "Retomada da situação-problema"
+    },
+    {
+      "id": "p13-b02",
+      "page": 13,
+      "text": "Em resumo."
+    },
+    {
+      "id": "p13-b03",
+      "page": 13,
+      "text": "A Unidade 1 apresentou os três formatos de oferta do art. 4º e seus percentuais mínimos de"
+    },
+    {
+      "id": "p13-b04",
+      "page": 13,
+      "text": "presencialidade (arts. 10 a 12), as vedações por área do conhecimento (arts. 8º e 9º) e os"
+    },
+    {
+      "id": "p13-b05",
+      "page": 13,
+      "text": "requisitos mínimos de infraestrutura da sede e do Polo EaD (arts. 27 e 29)."
+    },
+    {
+      "id": "p13-b06",
+      "page": 13,
+      "text": "✅ Retomada da situação-problema"
+    },
+    {
+      "id": "p13-b07",
+      "page": 13,
+      "text": "Na reunião de planejamento do PPC descrita na situação-problema, qual"
+    },
+    {
+      "id": "p13-b08",
+      "page": 13,
+      "text": "afirmação está de acordo com o Decreto nº 12.456/2025?"
+    },
+    {
+      "id": "p13-b09",
+      "page": 13,
+      "text": "A. O curso pode ser ofertado 100% a distância, pois isso reduz os custos de"
+    },
+    {
+      "id": "p13-b10",
+      "page": 13,
+      "text": "deslocamento dos estudantes até o polo."
+    },
+    {
+      "id": "p13-b11",
+      "page": 13,
+      "text": "B. O curso pode ampliar livremente a carga horária a distância, desde que mantenha"
+    },
+    {
+      "id": "p13-b12",
+      "page": 13,
+      "text": "ao menos 10% de atividades presenciais."
+    },
+    {
+      "id": "p13-b13",
+      "page": 13,
+      "text": "C. Por se tratar de licenciatura, a oferta a distância é vedada; o curso deve observar"
+    },
+    {
+      "id": "p13-b14",
+      "page": 13,
+      "text": "os percentuais mínimos do formato semipresencial (mínimo de 30% presencial,"
+    },
+    {
+      "id": "p13-b15",
+      "page": 13,
+      "text": "somado a mínimo de 20% presencial ou síncrona mediada) ou migrar para o"
+    },
+    {
+      "id": "p13-b16",
+      "page": 13,
+      "text": "formato presencial."
+    },
+    {
+      "id": "p13-b17",
+      "page": 13,
+      "text": "D. A decisão sobre o formato de oferta cabe exclusivamente à equipe do polo, sem"
+    },
+    {
+      "id": "p13-b18",
+      "page": 13,
+      "text": "relação com a legislação vigente."
+    },
+    {
+      "id": "p13-b19",
+      "page": 13,
+      "text": "Ver resposta e feedback"
+    },
+    {
+      "id": "p13-b20",
+      "page": 13,
+      "text": "Resposta correta: C. Correto. O art. 9º do Decreto nº 12.456/2025 veda a oferta a"
+    },
+    {
+      "id": "p13-b21",
+      "page": 13,
+      "text": "distância para as licenciaturas. Como o curso já é ofertado no formato semipresencial,"
+    },
+    {
+      "id": "p13-b22",
+      "page": 13,
+      "text": "a equipe deve observar os percentuais mínimos exigidos pelo art. 11."
+    },
+    {
+      "id": "p13-b23",
+      "page": 13,
+      "text": "Se errou: Revise as Unidades 1 e 2 deste eixo. As licenciaturas estão entre os cursos"
+    },
+    {
+      "id": "p13-b24",
+      "page": 13,
+      "text": "vedados à oferta a distância, e os percentuais mínimos de presencialidade de cada"
+    },
+    {
+      "id": "p13-b25",
+      "page": 13,
+      "text": "formato são definidos pelos arts. 10, 11 e 12."
+    },
+    {
+      "id": "p13-b26",
+      "page": 13,
+      "text": "M Ó D U L O 2 · U N I D A D E 1"
+    },
+    {
+      "id": "p13-b27",
+      "page": 13,
+      "text": "Formatos de oferta, vedações e infraestrutura"
+    },
+    {
+      "id": "p14-b00",
+      "page": 14,
+      "text": "Em síntese"
+    },
+    {
+      "id": "p14-b01",
+      "page": 14,
+      "text": "o Decreto nº 12.456/2025 estabelece três formatos de oferta para os cursos de"
+    },
+    {
+      "id": "p14-b02",
+      "page": 14,
+      "text": "graduação: presencial, semipresencial e a distância (art. 4º);"
+    },
+    {
+      "id": "p14-b03",
+      "page": 14,
+      "text": "cada formato exige percentuais mínimos distintos de atividades presenciais: 70% no"
+    },
+    {
+      "id": "p14-b04",
+      "page": 14,
+      "text": "presencial (art. 10); 30% + 20% presencial ou síncrona mediada no semipresencial (art."
+    },
+    {
+      "id": "p14-b05",
+      "page": 14,
+      "text": "11); e 10% + 10% presencial ou síncrona mediada no a distância (art. 12);"
+    },
+    {
+      "id": "p14-b06",
+      "page": 14,
+      "text": "Direito, Medicina, Enfermagem, Odontologia e Psicologia devem ser ofertados"
+    },
+    {
+      "id": "p14-b07",
+      "page": 14,
+      "text": "exclusivamente no formato presencial (art. 8º);"
+    },
+    {
+      "id": "p14-b08",
+      "page": 14,
+      "text": "é vedada a oferta a distância para a área de saúde em geral, para as licenciaturas e"
+    },
+    {
+      "id": "p14-b09",
+      "page": 14,
+      "text": "para diversas outras áreas (art. 9º);"
+    },
+    {
+      "id": "p14-b10",
+      "page": 14,
+      "text": "a sede deve dispor de recepção, secretaria acadêmica, salas de professores e"
+    },
+    {
+      "id": "p14-b11",
+      "page": 14,
+      "text": "coordenadores, espaço para a CPA, laboratórios, salas de estudo e conectividade (art."
+    },
+    {
+      "id": "p14-b12",
+      "page": 14,
+      "text": "27);"
+    },
+    {
+      "id": "p14-b13",
+      "page": 14,
+      "text": "o Polo EaD deve oferecer recepção, sala de coordenação, salas de estudo, laboratórios"
+    },
+    {
+      "id": "p14-b14",
+      "page": 14,
+      "text": "quando aplicável e conectividade, sendo vedado o compartilhamento entre instituições"
+    },
+    {
+      "id": "p14-b15",
+      "page": 14,
+      "text": "diferentes (art. 29)."
+    },
+    {
+      "id": "p14-b16",
+      "page": 14,
+      "text": "📖 HQ do módulo"
+    },
+    {
+      "id": "p16-b00",
+      "page": 16,
+      "text": "Clique com o botão direito para ampliar a imagem. Texto alternativo: HQ do Módulo 2: a equipe descobre"
+    },
+    {
+      "id": "p16-b01",
+      "page": 16,
+      "text": "que a licenciatura não pode migrar para 100% EaD."
+    },
+    {
+      "id": "p17-b00",
+      "page": 17,
+      "text": "Apresentação e situação-problema"
+    },
+    {
+      "id": "p17-b01",
+      "page": 17,
+      "text": "Docência, Mediação Pedagógica, Tutoria e Avaliação da"
+    },
+    {
+      "id": "p17-b02",
+      "page": 17,
+      "text": "Aprendizagem"
+    },
+    {
+      "id": "p17-b03",
+      "page": 17,
+      "text": "Apresentação"
+    },
+    {
+      "id": "p17-b04",
+      "page": 17,
+      "text": "Todo curso ofertado pela Universidade Aberta do Brasil conta com uma equipe de"
+    },
+    {
+      "id": "p17-b05",
+      "page": 17,
+      "text": "profissionais que exercem funções distintas, mas complementares. Coordenador de curso,"
+    },
+    {
+      "id": "p17-b06",
+      "page": 17,
+      "text": "professor regente, professor conteudista, mediador pedagógico e tutor não são termos"
+    },
+    {
+      "id": "p17-b07",
+      "page": 17,
+      "text": "intercambiáveis: cada um corresponde a uma atribuição específica, prevista no Decreto nº"
+    },
+    {
+      "id": "p17-b08",
+      "page": 17,
+      "text": "12.456/2025, que organiza o corpo docente e a mediação pedagógica no Capítulo III da"
+    },
+    {
+      "id": "p17-b09",
+      "page": 17,
+      "text": "norma."
+    },
+    {
+      "id": "p17-b10",
+      "page": 17,
+      "text": "🔑 Conceito-chave"
+    },
+    {
+      "id": "p17-b11",
+      "page": 17,
+      "text": "Coordenador de curso, professor regente, professor conteudista, mediador"
+    },
+    {
+      "id": "p17-b12",
+      "page": 17,
+      "text": "pedagógico e tutor não são termos intercambiáveis: cada um corresponde a uma"
+    },
+    {
+      "id": "p17-b13",
+      "page": 17,
+      "text": "atribuição específica prevista no Decreto nº 12.456/2025."
+    },
+    {
+      "id": "p17-b14",
+      "page": 17,
+      "text": "Essa organização não é apenas formal. Ela define quem responde pelo planejamento e"
+    },
+    {
+      "id": "p17-b15",
+      "page": 17,
+      "text": "pela regência de cada unidade curricular, quem elabora os materiais didáticos, quem realiza"
+    },
+    {
+      "id": "p17-b16",
+      "page": 17,
+      "text": "a mediação pedagógica do conteúdo junto aos estudantes e quem presta apoio"
+    },
+    {
+      "id": "p17-b17",
+      "page": 17,
+      "text": "administrativo ao longo do curso."
+    },
+    {
+      "id": "p17-b18",
+      "page": 17,
+      "text": "O Decreto também estabelece regras específicas para a avaliação da aprendizagem: exige"
+    },
+    {
+      "id": "p17-b19",
+      "page": 17,
+      "text": "a presencialidade das avaliações em todas as unidades curriculares ofertadas parcial ou"
+    },
+    {
+      "id": "p17-b20",
+      "page": 17,
+      "text": "integralmente a distância, determina peso majoritário das avaliações presenciais na nota"
+    },
+    {
+      "id": "p17-b21",
+      "page": 17,
+      "text": "final, fixa o mínimo de um terço de questões discursivas e reforça a obrigatoriedade do"
+    },
+    {
+      "id": "p17-b22",
+      "page": 17,
+      "text": "controle de frequência."
+    },
+    {
+      "id": "p17-b23",
+      "page": 17,
+      "text": "OLHO NA NORMA"
+    },
+    {
+      "id": "p17-b24",
+      "page": 17,
+      "text": "M Ó D U L O 2 · U N I D A D E 2"
+    },
+    {
+      "id": "p17-b25",
+      "page": 17,
+      "text": "Docência, mediação, tutoria e avaliação"
+    },
+    {
+      "id": "p18-b00",
+      "page": 18,
+      "text": "O Decreto exige presencialidade das avaliações em unidades curriculares ofertadas"
+    },
+    {
+      "id": "p18-b01",
+      "page": 18,
+      "text": "parcial ou integralmente a distância, peso majoritário das avaliações presenciais na nota"
+    },
+    {
+      "id": "p18-b02",
+      "page": 18,
+      "text": "final, mínimo de um terço de questões discursivas e controle de frequência obrigatório."
+    },
+    {
+      "id": "p18-b03",
+      "page": 18,
+      "text": "Neste eixo, você vai conhecer os integrantes do corpo docente previstos na legislação,"
+    },
+    {
+      "id": "p18-b04",
+      "page": 18,
+      "text": "entender a função da mediação pedagógica, diferenciar com precisão as atribuições do"
+    },
+    {
+      "id": "p18-b05",
+      "page": 18,
+      "text": "tutor das atribuições do mediador e compreender as exigências normativas para a avaliação"
+    },
+    {
+      "id": "p18-b06",
+      "page": 18,
+      "text": "da aprendizagem e para o controle de frequência."
+    },
+    {
+      "id": "p18-b07",
+      "page": 18,
+      "text": "Objetivo geral"
+    },
+    {
+      "id": "p18-b08",
+      "page": 18,
+      "text": "Compreender a organização do corpo docente e da mediação pedagógica prevista no"
+    },
+    {
+      "id": "p18-b09",
+      "page": 18,
+      "text": "Decreto nº 12.456/2025, bem como as regras de avaliação da aprendizagem e de controle"
+    },
+    {
+      "id": "p18-b10",
+      "page": 18,
+      "text": "de frequência, distinguindo com precisão as atribuições do tutor das atribuições do"
+    },
+    {
+      "id": "p18-b11",
+      "page": 18,
+      "text": "mediador pedagógico."
+    },
+    {
+      "id": "p18-b12",
+      "page": 18,
+      "text": "Objetivos de aprendizagem"
+    },
+    {
+      "id": "p18-b13",
+      "page": 18,
+      "text": "Ao concluir este eixo, espera-se que o participante consiga:"
+    },
+    {
+      "id": "p18-b14",
+      "page": 18,
+      "text": "identificar os integrantes do corpo docente previstos no Decreto nº 12.456/2025:"
+    },
+    {
+      "id": "p18-b15",
+      "page": 18,
+      "text": "coordenador de curso, professor regente e professor conteudista;"
+    },
+    {
+      "id": "p18-b16",
+      "page": 18,
+      "text": "caracterizar a função do mediador pedagógico, sua formação acadêmica compatível e o"
+    },
+    {
+      "id": "p18-b17",
+      "page": 18,
+      "text": "limite de 70 estudantes por mediador nas atividades síncronas mediadas;"
+    },
+    {
+      "id": "p18-b18",
+      "page": 18,
+      "text": "diferenciar as atribuições administrativas do tutor das atribuições de mediação"
+    },
+    {
+      "id": "p18-b19",
+      "page": 18,
+      "text": "pedagógica exercidas pelo mediador e pelo corpo docente;"
+    },
+    {
+      "id": "p18-b20",
+      "page": 18,
+      "text": "reconhecer as regras de avaliação da aprendizagem estabelecidas pela legislação:"
+    },
+    {
+      "id": "p18-b21",
+      "page": 18,
+      "text": "presencialidade, peso majoritário na nota final e mínimo de um terço de questões"
+    },
+    {
+      "id": "p18-b22",
+      "page": 18,
+      "text": "discursivas;"
+    },
+    {
+      "id": "p18-b23",
+      "page": 18,
+      "text": "reconhecer a obrigatoriedade do controle de frequência nas atividades presenciais e"
+    },
+    {
+      "id": "p18-b24",
+      "page": 18,
+      "text": "síncronas mediadas."
+    },
+    {
+      "id": "p18-b25",
+      "page": 18,
+      "text": "inserir imagem de abertura para Situação-problema"
+    },
+    {
+      "id": "p18-b26",
+      "page": 18,
+      "text": "Situação-problema · Quem responde pelo quê na equipe do curso?"
+    },
+    {
+      "id": "p18-b27",
+      "page": 18,
+      "text": "Em uma turma de licenciatura ofertada pela UAB/UFPE, uma estudante envia uma"
+    },
+    {
+      "id": "p18-b28",
+      "page": 18,
+      "text": "mensagem à tutora do curso pedindo que ela corrija novamente uma questão discursiva da"
+    },
+    {
+      "id": "p18-b29",
+      "page": 18,
+      "text": "avaliação presencial, alegando que a nota não refletiu o conteúdo estudado nas videoaulas."
+    },
+    {
+      "id": "p19-b00",
+      "page": 19,
+      "text": "No mesmo período, a coordenação do curso percebe que há divergências na equipe sobre"
+    },
+    {
+      "id": "p19-b01",
+      "page": 19,
+      "text": "quem deve conduzir as atividades síncronas mediadas, quem pode formular e corrigir"
+    },
+    {
+      "id": "p19-b02",
+      "page": 19,
+      "text": "questões discursivas e se a avaliação de uma unidade curricular ofertada a distância pode"
+    },
+    {
+      "id": "p19-b03",
+      "page": 19,
+      "text": "ser composta somente por questões objetivas."
+    },
+    {
+      "id": "p19-b04",
+      "page": 19,
+      "text": "Durante uma reunião de equipe, um integrante afirma: \"Como tutor, posso conduzir a"
+    },
+    {
+      "id": "p19-b05",
+      "page": 19,
+      "text": "mediação pedagógica do conteúdo e corrigir as provas discursivas, já que atuo lado a lado"
+    },
+    {
+      "id": "p19-b06",
+      "page": 19,
+      "text": "com o professor e conheço bem a turma.\" Outro integrante responde: \"Não é bem assim. As"
+    },
+    {
+      "id": "p19-b07",
+      "page": 19,
+      "text": "atribuições do tutor são administrativas, distintas das funções de mediação pedagógica, que"
+    },
+    {
+      "id": "p19-b08",
+      "page": 19,
+      "text": "cabe ao mediador pedagógico e ao corpo docente. E, quanto à avaliação, a legislação exige"
+    },
+    {
+      "id": "p19-b09",
+      "page": 19,
+      "text": "presencialidade, peso majoritário na nota final e no mínimo um terço de questões"
+    },
+    {
+      "id": "p19-b10",
+      "page": 19,
+      "text": "discursivas: não é possível avaliar uma unidade curricular a distância somente com"
+    },
+    {
+      "id": "p19-b11",
+      "page": 19,
+      "text": "questões objetivas.\""
+    },
+    {
+      "id": "p19-b12",
+      "page": 19,
+      "text": "⚠️ Atenção"
+    },
+    {
+      "id": "p19-b13",
+      "page": 19,
+      "text": "\"Como tutor, posso conduzir a mediação pedagógica e corrigir provas discursivas\" é"
+    },
+    {
+      "id": "p19-b14",
+      "page": 19,
+      "text": "um equívoco comum: as atribuições do tutor são administrativas, distintas das funções"
+    },
+    {
+      "id": "p19-b15",
+      "page": 19,
+      "text": "de mediação pedagógica, que cabem ao mediador pedagógico e ao corpo docente."
+    },
+    {
+      "id": "p19-b16",
+      "page": 19,
+      "text": "🤔 Para refletir · clique para ver a dica"
+    },
+    {
+      "id": "p19-b17",
+      "page": 19,
+      "text": "1. Qual das duas afirmações está mais alinhada ao Decreto nº 12.456/2025?"
+    },
+    {
+      "id": "p19-b18",
+      "page": 19,
+      "text": "💡 Anote sua resposta e leve a discussão para o fórum da turma antes de seguir."
+    },
+    {
+      "id": "p19-b19",
+      "page": 19,
+      "text": "2. Quais são as diferenças entre as atribuições do professor regente, do"
+    },
+    {
+      "id": "p19-b20",
+      "page": 19,
+      "text": "professor conteudista e do coordenador de curso?"
+    },
+    {
+      "id": "p19-b21",
+      "page": 19,
+      "text": "💡 Anote sua resposta e leve a discussão para o fórum da turma antes de seguir."
+    },
+    {
+      "id": "p19-b22",
+      "page": 19,
+      "text": "3. Em que a mediação pedagógica se diferencia da tutoria administrativa?"
+    },
+    {
+      "id": "p19-b23",
+      "page": 19,
+      "text": "💡 Anote sua resposta e leve a discussão para o fórum da turma antes de seguir."
+    },
+    {
+      "id": "p19-b24",
+      "page": 19,
+      "text": "4. Por que o mediador pedagógico atende, no máximo, 70 estudantes nas"
+    },
+    {
+      "id": "p19-b25",
+      "page": 19,
+      "text": "atividades síncronas mediadas?"
+    },
+    {
+      "id": "p19-b26",
+      "page": 19,
+      "text": "💡 Anote sua resposta e leve a discussão para o fórum da turma antes de seguir."
+    },
+    {
+      "id": "p20-b00",
+      "page": 20,
+      "text": "5. Que exigências a legislação estabelece para a avaliação da aprendizagem e"
+    },
+    {
+      "id": "p20-b01",
+      "page": 20,
+      "text": "para o controle de frequência?"
+    },
+    {
+      "id": "p20-b02",
+      "page": 20,
+      "text": "💡 Anote sua resposta e leve a discussão para o fórum da turma antes de seguir."
+    },
+    {
+      "id": "p21-b00",
+      "page": 21,
+      "text": "Capítulo 1 - O corpo docente no novo marco"
+    },
+    {
+      "id": "p21-b01",
+      "page": 21,
+      "text": "regulatório"
+    },
+    {
+      "id": "p21-b02",
+      "page": 21,
+      "text": "Capítulo 1 - O corpo docente no novo marco regulatório"
+    },
+    {
+      "id": "p21-b03",
+      "page": 21,
+      "text": "O decreto organiza, em seu Capítulo III, quem compõe o corpo docente de cursos ofertados"
+    },
+    {
+      "id": "p21-b04",
+      "page": 21,
+      "text": "parcial ou integralmente a distância: coordenador de curso, professor regente e professor"
+    },
+    {
+      "id": "p21-b05",
+      "page": 21,
+      "text": "conteudista (BRASIL, 2025a, art. 18). Com eles trabalham os mediadores pedagógicos, que"
+    },
+    {
+      "id": "p21-b06",
+      "page": 21,
+      "text": "devem ter formação acadêmica compatível e exercem a mediação em processos de ensino"
+    },
+    {
+      "id": "p21-b07",
+      "page": 21,
+      "text": "e aprendizagem (art. 19), e os tutores, cujas atribuições são administrativas, distintas das"
+    },
+    {
+      "id": "p21-b08",
+      "page": 21,
+      "text": "funções de mediação (art. 21) (UFPE/SPREAD, 2026, cap. 8)."
+    },
+    {
+      "id": "p21-b09",
+      "page": 21,
+      "text": "Na prática, isso desenha uma divisão de responsabilidades: o regente responde pelo"
+    },
+    {
+      "id": "p21-b10",
+      "page": 21,
+      "text": "planejamento, pela condução e pela avaliação da unidade; o conteudista, pelos materiais; o"
+    },
+    {
+      "id": "p21-b11",
+      "page": 21,
+      "text": "mediador, pela interação pedagógica com o grupo; e o tutor, pelo suporte que mantém o"
+    },
+    {
+      "id": "p21-b12",
+      "page": 21,
+      "text": "curso funcionando. Essa clareza evita sobreposição de papéis e protege cada profissional."
+    },
+    {
+      "id": "p21-b13",
+      "page": 21,
+      "text": "O Guia Orientador da UFPE acrescenta que cada unidade curricular em EaD deve ter, no"
+    },
+    {
+      "id": "p21-b14",
+      "page": 21,
+      "text": "mínimo, um docente regente e que a instituição deve garantir mediadores em proporção ao"
+    },
+    {
+      "id": "p21-b15",
+      "page": 21,
+      "text": "número de estudantes, todos registrados no Censo da Educação Superior (BARBOSA,"
+    },
+    {
+      "id": "p21-b16",
+      "page": 21,
+      "text": "2025)."
+    },
+    {
+      "id": "p21-b17",
+      "page": 21,
+      "text": "O Decreto nº 12.456/2025 organiza, no Capítulo III, a composição do corpo docente dos"
+    },
+    {
+      "id": "p21-b18",
+      "page": 21,
+      "text": "cursos ofertados nos formatos presencial, semipresencial e a distância. O art. 18 estabelece"
+    },
+    {
+      "id": "p21-b19",
+      "page": 21,
+      "text": "que o corpo docente é formado pelo coordenador de curso, pelo professor regente e pelo"
+    },
+    {
+      "id": "p21-b20",
+      "page": 21,
+      "text": "professor conteudista."
+    },
+    {
+      "id": "p21-b21",
+      "page": 21,
+      "text": "OLHO NA NORMA"
+    },
+    {
+      "id": "p21-b22",
+      "page": 21,
+      "text": "Art. 18: o corpo docente é formado pelo coordenador de curso, pelo professor regente e"
+    },
+    {
+      "id": "p21-b23",
+      "page": 21,
+      "text": "pelo professor conteudista."
+    },
+    {
+      "id": "p21-b24",
+      "page": 21,
+      "text": "O coordenador de curso responde pela organização pedagógica e administrativa do curso"
+    },
+    {
+      "id": "p21-b25",
+      "page": 21,
+      "text": "como um todo, articulando as ações do corpo docente, da mediação pedagógica e da"
+    },
+    {
+      "id": "p21-b26",
+      "page": 21,
+      "text": "tutoria, de acordo com o Projeto Pedagógico de Curso."
+    },
+    {
+      "id": "p21-b27",
+      "page": 21,
+      "text": "M Ó D U L O 2 · U N I D A D E 2"
+    },
+    {
+      "id": "p21-b28",
+      "page": 21,
+      "text": "Docência, mediação, tutoria e avaliação"
+    },
+    {
+      "id": "p22-b00",
+      "page": 22,
+      "text": "O professor regente é responsável pela condução da unidade curricular. O Guia Orientador"
+    },
+    {
+      "id": "p22-b01",
+      "page": 22,
+      "text": "SPREAD/UAB-UFPE esclarece que as atividades síncronas mediadas - realizadas em"
+    },
+    {
+      "id": "p22-b02",
+      "page": 22,
+      "text": "tempo real com grupos de até 70 estudantes e controle de frequência obrigatório - podem"
+    },
+    {
+      "id": "p22-b03",
+      "page": 22,
+      "text": "ser conduzidas pelo professor regente ou pelo mediador pedagógico."
+    },
+    {
+      "id": "p22-b04",
+      "page": 22,
+      "text": "Dados em foco."
+    },
+    {
+      "id": "p22-b05",
+      "page": 22,
+      "text": "As atividades síncronas mediadas são realizadas em tempo real, com grupos de até 70"
+    },
+    {
+      "id": "p22-b06",
+      "page": 22,
+      "text": "estudantes e controle de frequência obrigatório, podendo ser conduzidas pelo professor"
+    },
+    {
+      "id": "p22-b07",
+      "page": 22,
+      "text": "regente ou pelo mediador pedagógico."
+    },
+    {
+      "id": "p22-b08",
+      "page": 22,
+      "text": "Já o professor conteudista integra o corpo docente como responsável pela dimensão de"
+    },
+    {
+      "id": "p22-b09",
+      "page": 22,
+      "text": "produção do curso, relacionada à elaboração dos materiais didáticos que sustentam as"
+    },
+    {
+      "id": "p22-b10",
+      "page": 22,
+      "text": "unidades curriculares. O art. 22 do Decreto determina que todos os integrantes do corpo"
+    },
+    {
+      "id": "p22-b11",
+      "page": 22,
+      "text": "docente devem constar no Censo da Educação Superior."
+    },
+    {
+      "id": "p22-b12",
+      "page": 22,
+      "text": "✅ Atividade rápida · Verdadeiro ou falso"
+    },
+    {
+      "id": "p22-b13",
+      "page": 22,
+      "text": "O professor conteudista integra o corpo docente previsto no Decreto nº 12.456/2025,"
+    },
+    {
+      "id": "p22-b14",
+      "page": 22,
+      "text": "ao lado do coordenador de curso e do professor regente."
+    },
+    {
+      "id": "p22-b15",
+      "page": 22,
+      "text": "Ver resposta e feedback"
+    },
+    {
+      "id": "p22-b16",
+      "page": 22,
+      "text": "Resposta: Verdadeiro. O art. 18 do Decreto nº 12.456/2025 define o corpo docente"
+    },
+    {
+      "id": "p22-b17",
+      "page": 22,
+      "text": "como o conjunto formado por coordenador de curso, professor regente e professor"
+    },
+    {
+      "id": "p22-b18",
+      "page": 22,
+      "text": "conteudista, todos com atribuições próprias no curso."
+    },
+    {
+      "id": "p23-b00",
+      "page": 23,
+      "text": "Capítulo 2 - Mediação pedagógica e tutoria: funções"
+    },
+    {
+      "id": "p23-b01",
+      "page": 23,
+      "text": "distintas"
+    },
+    {
+      "id": "p23-b02",
+      "page": 23,
+      "text": "Capítulo 2 - Mediação pedagógica e tutoria: funções distintas"
+    },
+    {
+      "id": "p23-b03",
+      "page": 23,
+      "text": "A distinção entre mediador e tutor não é apenas terminológica: ela organiza, na prática, a"
+    },
+    {
+      "id": "p23-b04",
+      "page": 23,
+      "text": "divisão de responsabilidades nos polos de apoio presencial e nas atividades síncronas"
+    },
+    {
+      "id": "p23-b05",
+      "page": 23,
+      "text": "mediadas. O limite de 70 estudantes por docente ou mediador, com controle obrigatório de"
+    },
+    {
+      "id": "p23-b06",
+      "page": 23,
+      "text": "frequência, exige ambientes virtuais capazes de registrar entrada, permanência e saída do"
+    },
+    {
+      "id": "p23-b07",
+      "page": 23,
+      "text": "estudante em cada sessão, garantindo a rastreabilidade que a nova regulação pede"
+    },
+    {
+      "id": "p23-b08",
+      "page": 23,
+      "text": "(UFPE/SPREAD, 2026, cap. 11)."
+    },
+    {
+      "id": "p23-b09",
+      "page": 23,
+      "text": "Isso não diminui a importância da tutoria. Pelo contrário: é muitas vezes na conversa"
+    },
+    {
+      "id": "p23-b10",
+      "page": 23,
+      "text": "cotidiana com o tutor, e não só nos momentos formais de avaliação, que o estudante"
+    },
+    {
+      "id": "p23-b11",
+      "page": 23,
+      "text": "desenvolve a autonomia e a capacidade de gerir o próprio percurso formativo descritas por"
+    },
+    {
+      "id": "p23-b12",
+      "page": 23,
+      "text": "Moore (1993)."
+    },
+    {
+      "id": "p23-b13",
+      "page": 23,
+      "text": "O art. 19 do Decreto nº 12.456/2025 prevê que mediadores pedagógicos auxiliam o corpo"
+    },
+    {
+      "id": "p23-b14",
+      "page": 23,
+      "text": "docente e devem possuir formação acadêmica compatível com a área do curso. Nas"
+    },
+    {
+      "id": "p23-b15",
+      "page": 23,
+      "text": "atividades síncronas mediadas, cada mediador pedagógico atende, no máximo, 70"
+    },
+    {
+      "id": "p23-b16",
+      "page": 23,
+      "text": "estudantes, sempre com controle de frequência."
+    },
+    {
+      "id": "p23-b17",
+      "page": 23,
+      "text": "OLHO NA NORMA"
+    },
+    {
+      "id": "p23-b18",
+      "page": 23,
+      "text": "Art. 19: os mediadores pedagógicos auxiliam o corpo docente, devem possuir formação"
+    },
+    {
+      "id": "p23-b19",
+      "page": 23,
+      "text": "acadêmica compatível com a área do curso e atendem, no máximo, 70 estudantes por"
+    },
+    {
+      "id": "p23-b20",
+      "page": 23,
+      "text": "atividade síncrona mediada."
+    },
+    {
+      "id": "p23-b21",
+      "page": 23,
+      "text": "O mediador pedagógico atua na mediação do conteúdo: participa de discussões críticas,"
+    },
+    {
+      "id": "p23-b22",
+      "page": 23,
+      "text": "seminários colaborativos, resolução de problemas em grupo, mentorias em tempo real e"
+    },
+    {
+      "id": "p23-b23",
+      "page": 23,
+      "text": "debates sobre práticas, sempre em articulação com o corpo docente."
+    },
+    {
+      "id": "p23-b24",
+      "page": 23,
+      "text": "Já o art. 21 do Decreto estabelece que os tutores podem auxiliar a equipe do curso com"
+    },
+    {
+      "id": "p23-b25",
+      "page": 23,
+      "text": "atribuições administrativas, distintas das funções de mediação pedagógica. O Guia"
+    },
+    {
+      "id": "p23-b26",
+      "page": 23,
+      "text": "Orientador complementa essa definição ao situar o tutor como profissional com atribuições"
+    },
+    {
+      "id": "p23-b27",
+      "page": 23,
+      "text": "pedagógicas e administrativas exercidas sob supervisão docente, sem se confundir com a"
+    },
+    {
+      "id": "p23-b28",
+      "page": 23,
+      "text": "mediação pedagógica do conteúdo."
+    },
+    {
+      "id": "p23-b29",
+      "page": 23,
+      "text": "M Ó D U L O 2 · U N I D A D E 2"
+    },
+    {
+      "id": "p23-b30",
+      "page": 23,
+      "text": "Docência, mediação, tutoria e avaliação"
+    },
+    {
+      "id": "p24-b00",
+      "page": 24,
+      "text": "OLHO NA NORMA"
+    },
+    {
+      "id": "p24-b01",
+      "page": 24,
+      "text": "Art. 21: os tutores podem auxiliar a equipe do curso com atribuições administrativas,"
+    },
+    {
+      "id": "p24-b02",
+      "page": 24,
+      "text": "distintas das funções de mediação pedagógica."
+    },
+    {
+      "id": "p24-b03",
+      "page": 24,
+      "text": "Essa distinção é central para a atuação do tutor: cabe a ele organizar prazos, orientar sobre"
+    },
+    {
+      "id": "p24-b04",
+      "page": 24,
+      "text": "o funcionamento do curso, dar suporte administrativo, acompanhar a participação dos"
+    },
+    {
+      "id": "p24-b05",
+      "page": 24,
+      "text": "estudantes e encaminhar demandas à equipe responsável. A mediação pedagógica do"
+    },
+    {
+      "id": "p24-b06",
+      "page": 24,
+      "text": "conteúdo, quando não realizada pelo próprio professor regente, é atribuição do mediador"
+    },
+    {
+      "id": "p24-b07",
+      "page": 24,
+      "text": "pedagógico."
+    },
+    {
+      "id": "p24-b08",
+      "page": 24,
+      "text": "Conexão com a tutoria."
+    },
+    {
+      "id": "p24-b09",
+      "page": 24,
+      "text": "Cabe ao tutor organizar prazos, orientar sobre o funcionamento do curso, dar suporte"
+    },
+    {
+      "id": "p24-b10",
+      "page": 24,
+      "text": "administrativo, acompanhar a participação dos estudantes e encaminhar demandas à"
+    },
+    {
+      "id": "p24-b11",
+      "page": 24,
+      "text": "equipe responsável sem assumir a mediação pedagógica do conteúdo."
+    },
+    {
+      "id": "p24-b12",
+      "page": 24,
+      "text": "Compare."
+    },
+    {
+      "id": "p24-b13",
+      "page": 24,
+      "text": "O quadro a seguir compara diretamente as atribuições do mediador pedagógico e do tutor."
+    },
+    {
+      "id": "p25-b00",
+      "page": 25,
+      "text": "O que faz o mediador pedagógico?"
+    },
+    {
+      "id": "p25-b01",
+      "page": 25,
+      "text": "O que faz o tutor?"
+    },
+    {
+      "id": "p25-b02",
+      "page": 25,
+      "text": "Atua diretamente no processo de"
+    },
+    {
+      "id": "p25-b03",
+      "page": 25,
+      "text": "aprendizagem, sob supervisão do professor"
+    },
+    {
+      "id": "p25-b04",
+      "page": 25,
+      "text": "regente."
+    },
+    {
+      "id": "p25-b05",
+      "page": 25,
+      "text": "Atua no apoio administrativo ao corpo"
+    },
+    {
+      "id": "p25-b06",
+      "page": 25,
+      "text": "docente e à organização do curso."
+    },
+    {
+      "id": "p25-b07",
+      "page": 25,
+      "text": "Esclarece dúvidas acadêmicas sobre PPC,"
+    },
+    {
+      "id": "p25-b08",
+      "page": 25,
+      "text": "ementa, metodologias e conteúdos das"
+    },
+    {
+      "id": "p25-b09",
+      "page": 25,
+      "text": "unidades curriculares."
+    },
+    {
+      "id": "p25-b10",
+      "page": 25,
+      "text": "Apoia rotinas e procedimentos"
+    },
+    {
+      "id": "p25-b11",
+      "page": 25,
+      "text": "administrativos, conforme a organização"
+    },
+    {
+      "id": "p25-b12",
+      "page": 25,
+      "text": "definida pela instituição."
+    },
+    {
+      "id": "p25-b13",
+      "page": 25,
+      "text": "Interage pedagogicamente com os"
+    },
+    {
+      "id": "p25-b14",
+      "page": 25,
+      "text": "estudantes nas atividades síncronas e"
+    },
+    {
+      "id": "p25-b15",
+      "page": 25,
+      "text": "síncronas mediadas."
+    },
+    {
+      "id": "p25-b16",
+      "page": 25,
+      "text": "Apoia a comunicação e a organização"
+    },
+    {
+      "id": "p25-b17",
+      "page": 25,
+      "text": "das atividades, sem assumir a condução"
+    },
+    {
+      "id": "p25-b18",
+      "page": 25,
+      "text": "pedagógica."
+    },
+    {
+      "id": "p25-b19",
+      "page": 25,
+      "text": "Contribui com o planejamento e a avaliação"
+    },
+    {
+      "id": "p25-b20",
+      "page": 25,
+      "text": "da aprendizagem das unidades curriculares."
+    },
+    {
+      "id": "p25-b21",
+      "page": 25,
+      "text": "Auxilia registros, organização e"
+    },
+    {
+      "id": "p25-b22",
+      "page": 25,
+      "text": "acompanhamento administrativo"
+    },
+    {
+      "id": "p25-b23",
+      "page": 25,
+      "text": "relacionados à oferta do curso."
+    },
+    {
+      "id": "p25-b24",
+      "page": 25,
+      "text": "Acompanha atividades presenciais e a"
+    },
+    {
+      "id": "p25-b25",
+      "page": 25,
+      "text": "distância, inclusive práticas profissionais,"
+    },
+    {
+      "id": "p25-b26",
+      "page": 25,
+      "text": "pesquisa e extensão, quando aplicável."
+    },
+    {
+      "id": "p25-b27",
+      "page": 25,
+      "text": "Presta suporte operacional aos"
+    },
+    {
+      "id": "p25-b28",
+      "page": 25,
+      "text": "estudantes e à equipe, dentro das"
+    },
+    {
+      "id": "p25-b29",
+      "page": 25,
+      "text": "atribuições estabelecidas pela IES."
+    },
+    {
+      "id": "p25-b30",
+      "page": 25,
+      "text": "Pode realizar atendimento presencial aos"
+    },
+    {
+      "id": "p25-b31",
+      "page": 25,
+      "text": "estudantes na sede e nos Polos EaD, de"
+    },
+    {
+      "id": "p25-b32",
+      "page": 25,
+      "text": "acordo com o planejamento da IES e do"
+    },
+    {
+      "id": "p25-b33",
+      "page": 25,
+      "text": "professor regente."
+    },
+    {
+      "id": "p25-b34",
+      "page": 25,
+      "text": "Não exerce funções de mediação"
+    },
+    {
+      "id": "p25-b35",
+      "page": 25,
+      "text": "pedagógica."
+    },
+    {
+      "id": "p25-b36",
+      "page": 25,
+      "text": "Deve possuir graduação em área correlata à"
+    },
+    {
+      "id": "p25-b37",
+      "page": 25,
+      "text": "sua atuação, sendo preferencial a formação"
+    },
+    {
+      "id": "p25-b38",
+      "page": 25,
+      "text": "em pós-graduação."
+    },
+    {
+      "id": "p25-b39",
+      "page": 25,
+      "text": "A Portaria caracteriza sua atuação pela"
+    },
+    {
+      "id": "p25-b40",
+      "page": 25,
+      "text": "natureza administrativa, distinguindo-a"
+    },
+    {
+      "id": "p25-b41",
+      "page": 25,
+      "text": "das atribuições pedagógicas do mediador."
+    },
+    {
+      "id": "p25-b42",
+      "page": 25,
+      "text": "Atenção: apoiar o estudante não significa exercer mediação pedagógica. O mediador"
+    },
+    {
+      "id": "p25-b43",
+      "page": 25,
+      "text": "pedagógico atua no processo de ensino e aprendizagem, sob supervisão do professor"
+    },
+    {
+      "id": "p25-b44",
+      "page": 25,
+      "text": "regente. O tutor exerce atribuições administrativas e não deve substituir professor ou"
+    },
+    {
+      "id": "p25-b45",
+      "page": 25,
+      "text": "mediador na condução pedagógica."
+    },
+    {
+      "id": "p25-b46",
+      "page": 25,
+      "text": "⚠️ Atenção"
+    },
+    {
+      "id": "p26-b00",
+      "page": 26,
+      "text": "Apoiar o estudante não significa exercer mediação pedagógica. O mediador"
+    },
+    {
+      "id": "p26-b01",
+      "page": 26,
+      "text": "pedagógico atua no processo de ensino e aprendizagem, sob supervisão do professor"
+    },
+    {
+      "id": "p26-b02",
+      "page": 26,
+      "text": "regente. O tutor exerce atribuições administrativas e não deve substituir professor ou"
+    },
+    {
+      "id": "p26-b03",
+      "page": 26,
+      "text": "mediador na condução pedagógica."
+    },
+    {
+      "id": "p26-b04",
+      "page": 26,
+      "text": "✅ Atividade rápida · Verdadeiro ou falso"
+    },
+    {
+      "id": "p26-b05",
+      "page": 26,
+      "text": "O tutor pode substituir o mediador pedagógico na mediação do conteúdo, desde que a"
+    },
+    {
+      "id": "p26-b06",
+      "page": 26,
+      "text": "turma tenha menos de 70 estudantes."
+    },
+    {
+      "id": "p26-b07",
+      "page": 26,
+      "text": "Ver resposta e feedback"
+    },
+    {
+      "id": "p26-b08",
+      "page": 26,
+      "text": "Resposta: Falso. O limite de 70 estudantes se refere à atuação do mediador"
+    },
+    {
+      "id": "p26-b09",
+      "page": 26,
+      "text": "pedagógico nas atividades síncronas mediadas, e não autoriza o tutor a assumir a"
+    },
+    {
+      "id": "p26-b10",
+      "page": 26,
+      "text": "mediação pedagógica. Segundo o art. 21 do Decreto nº 12.456/2025, as atribuições do"
+    },
+    {
+      "id": "p26-b11",
+      "page": 26,
+      "text": "tutor são administrativas e distintas das funções de mediação pedagógica."
+    },
+    {
+      "id": "p27-b00",
+      "page": 27,
+      "text": "Capítulo 3 - Avaliação da aprendizagem e controle de"
+    },
+    {
+      "id": "p27-b01",
+      "page": 27,
+      "text": "frequência"
+    },
+    {
+      "id": "p27-b02",
+      "page": 27,
+      "text": "Capítulo 3 - Avaliação da aprendizagem e controle de frequência"
+    },
+    {
+      "id": "p27-b03",
+      "page": 27,
+      "text": "A exigência de avaliação presencial não nasceu com o decreto atual. Já o Decreto nº"
+    },
+    {
+      "id": "p27-b04",
+      "page": 27,
+      "text": "2.494/1998 determinava que os exames de promoção, certificação ou diplomação fossem"
+    },
+    {
+      "id": "p27-b05",
+      "page": 27,
+      "text": "presenciais e sob responsabilidade da instituição credenciada, para que os resultados"
+    },
+    {
+      "id": "p27-b06",
+      "page": 27,
+      "text": "refletissem as competências efetivamente desenvolvidas (BRASIL, 1998, art. 7º). Mesmo"
+    },
+    {
+      "id": "p27-b07",
+      "page": 27,
+      "text": "nos momentos de maior flexibilização, a avaliação presencial ocupou lugar central na"
+    },
+    {
+      "id": "p27-b08",
+      "page": 27,
+      "text": "regulação da EaD (UFPE/SPREAD, 2026, cap. 4)."
+    },
+    {
+      "id": "p27-b09",
+      "page": 27,
+      "text": "O art. 23 do Decreto nº 12.456/2025 atualiza esse princípio: as avaliações presenciais"
+    },
+    {
+      "id": "p27-b10",
+      "page": 27,
+      "text": "passam a ser exigidas em todas as unidades curriculares ofertadas parcial ou integralmente"
+    },
+    {
+      "id": "p27-b11",
+      "page": 27,
+      "text": "a distância, com peso majoritário na nota final e, no mínimo, um terço de elementos que"
+    },
+    {
+      "id": "p27-b12",
+      "page": 27,
+      "text": "estimulem habilidades discursivas de análise e síntese (BRASIL, 2025a, art. 23)."
+    },
+    {
+      "id": "p27-b13",
+      "page": 27,
+      "text": "Para a equipe, isso significa planejar com antecedência calendário, locais de prova,"
+    },
+    {
+      "id": "p27-b14",
+      "page": 27,
+      "text": "identificação segura dos estudantes e instrumentos que combinem questões objetivas e"
+    },
+    {
+      "id": "p27-b15",
+      "page": 27,
+      "text": "discursivas."
+    },
+    {
+      "id": "p27-b16",
+      "page": 27,
+      "text": "O art. 23 do Decreto nº 12.456/2025 exige que as avaliações sejam presenciais em todas"
+    },
+    {
+      "id": "p27-b17",
+      "page": 27,
+      "text": "as unidades curriculares ofertadas parcial ou integralmente a distância, sejam elas"
+    },
+    {
+      "id": "p27-b18",
+      "page": 27,
+      "text": "realizadas na sede da instituição, em campi fora de sede ou nos Polos EaD."
+    },
+    {
+      "id": "p27-b19",
+      "page": 27,
+      "text": "OLHO NA NORMA"
+    },
+    {
+      "id": "p27-b20",
+      "page": 27,
+      "text": "Art. 23: as avaliações devem ser presenciais em todas as unidades curriculares"
+    },
+    {
+      "id": "p27-b21",
+      "page": 27,
+      "text": "ofertadas parcial ou integralmente a distância, realizadas na sede, em campi fora de"
+    },
+    {
+      "id": "p27-b22",
+      "page": 27,
+      "text": "sede ou nos Polos EaD."
+    },
+    {
+      "id": "p27-b23",
+      "page": 27,
+      "text": "Além da presencialidade, a legislação determina que essas avaliações tenham peso"
+    },
+    {
+      "id": "p27-b24",
+      "page": 27,
+      "text": "majoritário na composição da nota final do estudante, e que ao menos um terço das"
+    },
+    {
+      "id": "p27-b25",
+      "page": 27,
+      "text": "questões seja discursivo, exceto nas avaliações de atividades práticas. Cabe à instituição"
+    },
+    {
+      "id": "p27-b26",
+      "page": 27,
+      "text": "garantir a identificação do estudante no momento da avaliação, conforme o art. 24."
+    },
+    {
+      "id": "p27-b27",
+      "page": 27,
+      "text": "Dados em foco."
+    },
+    {
+      "id": "p27-b28",
+      "page": 27,
+      "text": "M Ó D U L O 2 · U N I D A D E 2"
+    },
+    {
+      "id": "p27-b29",
+      "page": 27,
+      "text": "Docência, mediação, tutoria e avaliação"
+    },
+    {
+      "id": "p28-b00",
+      "page": 28,
+      "text": "As avaliações presenciais devem ter peso majoritário na nota final, e ao menos um terço"
+    },
+    {
+      "id": "p28-b01",
+      "page": 28,
+      "text": "das questões deve ser discursivo - exceto nas avaliações de atividades práticas."
+    },
+    {
+      "id": "p28-b02",
+      "page": 28,
+      "text": "O Guia Orientador SPREAD/UAB-UFPE sintetiza essas exigências em cinco pontos: a"
+    },
+    {
+      "id": "p28-b03",
+      "page": 28,
+      "text": "avaliação deve ser presencial em todas as unidades curriculares; deve ocorrer"
+    },
+    {
+      "id": "p28-b04",
+      "page": 28,
+      "text": "regularmente; deve ter peso majoritário presencial na nota final; deve conter, no mínimo, um"
+    },
+    {
+      "id": "p28-b05",
+      "page": 28,
+      "text": "terço de questões discursivas, exceto em disciplinas práticas; e deve haver registro"
+    },
+    {
+      "id": "p28-b06",
+      "page": 28,
+      "text": "obrigatório das atividades presenciais e síncronas."
+    },
+    {
+      "id": "p28-b07",
+      "page": 28,
+      "text": "Na prática."
+    },
+    {
+      "id": "p28-b08",
+      "page": 28,
+      "text": "O Guia Orientador SPREAD/UAB-UFPE sintetiza a regra em cinco pontos: avaliação"
+    },
+    {
+      "id": "p28-b09",
+      "page": 28,
+      "text": "presencial em todas as unidades curriculares; ocorrência regular; peso majoritário"
+    },
+    {
+      "id": "p28-b10",
+      "page": 28,
+      "text": "presencial na nota final; mínimo de um terço de questões discursivas, exceto em disciplinas"
+    },
+    {
+      "id": "p28-b11",
+      "page": 28,
+      "text": "práticas; e registro obrigatório das atividades presenciais e síncronas."
+    },
+    {
+      "id": "p28-b12",
+      "page": 28,
+      "text": "O controle de frequência acompanha essa lógica: é obrigatório tanto nas avaliações"
+    },
+    {
+      "id": "p28-b13",
+      "page": 28,
+      "text": "presenciais quanto nas atividades síncronas mediadas, e pode ser realizado por meio de"
+    },
+    {
+      "id": "p28-b14",
+      "page": 28,
+      "text": "tecnologias digitais de rastreabilidade, identificação do estudante, plataformas de ambiente"
+    },
+    {
+      "id": "p28-b15",
+      "page": 28,
+      "text": "virtual de aprendizagem integradas e interação síncrona monitorada."
+    },
+    {
+      "id": "p28-b16",
+      "page": 28,
+      "text": "OLHO NA NORMA"
+    },
+    {
+      "id": "p28-b17",
+      "page": 28,
+      "text": "O controle de frequência é obrigatório tanto nas avaliações presenciais quanto nas"
+    },
+    {
+      "id": "p28-b18",
+      "page": 28,
+      "text": "atividades síncronas mediadas, podendo ser realizado por tecnologias digitais de"
+    },
+    {
+      "id": "p28-b19",
+      "page": 28,
+      "text": "rastreabilidade, identificação do estudante ou interação síncrona monitorada."
+    },
+    {
+      "id": "p28-b20",
+      "page": 28,
+      "text": "✅ Atividade rápida · Verdadeiro ou falso"
+    },
+    {
+      "id": "p28-b21",
+      "page": 28,
+      "text": "Uma unidade curricular ofertada a distância pode ter sua avaliação composta"
+    },
+    {
+      "id": "p28-b22",
+      "page": 28,
+      "text": "inteiramente por questões objetivas."
+    },
+    {
+      "id": "p28-b23",
+      "page": 28,
+      "text": "Ver resposta e feedback"
+    },
+    {
+      "id": "p28-b24",
+      "page": 28,
+      "text": "Resposta: Falso. O Decreto nº 12.456/2025 exige que ao menos um terço das"
+    },
+    {
+      "id": "p28-b25",
+      "page": 28,
+      "text": "questões da avaliação seja discursivo, exceto nas avaliações de atividades práticas,"
+    },
+    {
+      "id": "p28-b26",
+      "page": 28,
+      "text": "além de exigir presencialidade e peso majoritário na nota final."
+    },
+    {
+      "id": "p29-b00",
+      "page": 29,
+      "text": "Retomada da situação-problema"
+    },
+    {
+      "id": "p29-b01",
+      "page": 29,
+      "text": "Retomada da situação-problema"
+    },
+    {
+      "id": "p29-b02",
+      "page": 29,
+      "text": "Em resumo."
+    },
+    {
+      "id": "p29-b03",
+      "page": 29,
+      "text": "A Unidade 2 apresentou o corpo docente previsto no Decreto (coordenador, professor"
+    },
+    {
+      "id": "p29-b04",
+      "page": 29,
+      "text": "regente e professor conteudista — art. 18), a mediação pedagógica (art. 19) e a tutoria (art."
+    },
+    {
+      "id": "p29-b05",
+      "page": 29,
+      "text": "21), além das regras de avaliação da aprendizagem e de controle de frequência (arts. 23 e"
+    },
+    {
+      "id": "p29-b06",
+      "page": 29,
+      "text": "24)."
+    },
+    {
+      "id": "p29-b07",
+      "page": 29,
+      "text": "✅ Retomada da situação-problema"
+    },
+    {
+      "id": "p29-b08",
+      "page": 29,
+      "text": "Na situação apresentada, qual alternativa está de acordo com o Decreto nº"
+    },
+    {
+      "id": "p29-b09",
+      "page": 29,
+      "text": "12.456/2025 e com o Guia Orientador SPREAD/UAB-UFPE?"
+    },
+    {
+      "id": "p29-b10",
+      "page": 29,
+      "text": "A. O tutor pode conduzir a mediação pedagógica do conteúdo e corrigir provas"
+    },
+    {
+      "id": "p29-b11",
+      "page": 29,
+      "text": "discursivas, desde que a turma tenha menos de 70 estudantes."
+    },
+    {
+      "id": "p29-b12",
+      "page": 29,
+      "text": "B. A avaliação da aprendizagem em unidades curriculares ofertadas a distância pode"
+    },
+    {
+      "id": "p29-b13",
+      "page": 29,
+      "text": "ser inteiramente objetiva, dispensando questões discursivas."
+    },
+    {
+      "id": "p29-b14",
+      "page": 29,
+      "text": "C. As atribuições do tutor são de natureza administrativa, distintas das funções de"
+    },
+    {
+      "id": "p29-b15",
+      "page": 29,
+      "text": "mediação pedagógica exercidas pelo mediador e pelo corpo docente; a avaliação"
+    },
+    {
+      "id": "p29-b16",
+      "page": 29,
+      "text": "deve ser presencial, com peso majoritário na nota final e no mínimo um terço de"
+    },
+    {
+      "id": "p29-b17",
+      "page": 29,
+      "text": "questões discursivas."
+    },
+    {
+      "id": "p29-b18",
+      "page": 29,
+      "text": "D. O professor conteudista é responsável por todas as avaliações presenciais dos"
+    },
+    {
+      "id": "p29-b19",
+      "page": 29,
+      "text": "estudantes, independentemente da organização definida no Projeto Pedagógico de"
+    },
+    {
+      "id": "p29-b20",
+      "page": 29,
+      "text": "Curso."
+    },
+    {
+      "id": "p29-b21",
+      "page": 29,
+      "text": "M Ó D U L O 2 · U N I D A D E 2"
+    },
+    {
+      "id": "p29-b22",
+      "page": 29,
+      "text": "Docência, mediação, tutoria e avaliação"
+    },
+    {
+      "id": "p30-b00",
+      "page": 30,
+      "text": "Ver resposta e feedback"
+    },
+    {
+      "id": "p30-b01",
+      "page": 30,
+      "text": "Resposta correta: C. Correto. O art. 21 do Decreto nº 12.456/2025 estabelece que as"
+    },
+    {
+      "id": "p30-b02",
+      "page": 30,
+      "text": "atribuições do tutor são administrativas, distintas das funções de mediação"
+    },
+    {
+      "id": "p30-b03",
+      "page": 30,
+      "text": "pedagógica. Os arts. 23 e 24 exigem que a avaliação seja presencial, tenha peso"
+    },
+    {
+      "id": "p30-b04",
+      "page": 30,
+      "text": "majoritário na nota final e contenha, no mínimo, um terço de questões discursivas,"
+    },
+    {
+      "id": "p30-b05",
+      "page": 30,
+      "text": "exceto em atividades práticas."
+    },
+    {
+      "id": "p30-b06",
+      "page": 30,
+      "text": "Se errou: Revise as Unidades 2 e 3 deste eixo. Lembre-se de que a mediação"
+    },
+    {
+      "id": "p30-b07",
+      "page": 30,
+      "text": "pedagógica do conteúdo é atribuição do mediador pedagógico e do corpo docente,"
+    },
+    {
+      "id": "p30-b08",
+      "page": 30,
+      "text": "não do tutor, e que a legislação não admite avaliações compostas somente por"
+    },
+    {
+      "id": "p30-b09",
+      "page": 30,
+      "text": "questões objetivas nas unidades curriculares ofertadas a distância."
+    },
+    {
+      "id": "p30-b10",
+      "page": 30,
+      "text": "Em síntese"
+    },
+    {
+      "id": "p30-b11",
+      "page": 30,
+      "text": "o corpo docente previsto no Decreto nº 12.456/2025 é formado pelo coordenador de"
+    },
+    {
+      "id": "p30-b12",
+      "page": 30,
+      "text": "curso, pelo professor regente e pelo professor conteudista (art. 18);"
+    },
+    {
+      "id": "p30-b13",
+      "page": 30,
+      "text": "o professor regente pode conduzir atividades síncronas mediadas, assim como o"
+    },
+    {
+      "id": "p30-b14",
+      "page": 30,
+      "text": "mediador pedagógico;"
+    },
+    {
+      "id": "p30-b15",
+      "page": 30,
+      "text": "os mediadores pedagógicos auxiliam o corpo docente e devem ter formação acadêmica"
+    },
+    {
+      "id": "p30-b16",
+      "page": 30,
+      "text": "compatível com a área do curso (art. 19);"
+    },
+    {
+      "id": "p30-b17",
+      "page": 30,
+      "text": "cada mediador pedagógico atende, no máximo, 70 estudantes nas atividades síncronas"
+    },
+    {
+      "id": "p30-b18",
+      "page": 30,
+      "text": "mediadas;"
+    },
+    {
+      "id": "p30-b19",
+      "page": 30,
+      "text": "os tutores podem auxiliar a equipe com atribuições administrativas, distintas das funções"
+    },
+    {
+      "id": "p30-b20",
+      "page": 30,
+      "text": "de mediação pedagógica (art. 21);"
+    },
+    {
+      "id": "p30-b21",
+      "page": 30,
+      "text": "todos os integrantes do corpo docente e da mediação pedagógica devem constar no"
+    },
+    {
+      "id": "p30-b22",
+      "page": 30,
+      "text": "Censo da Educação Superior (art. 22);"
+    },
+    {
+      "id": "p30-b23",
+      "page": 30,
+      "text": "a avaliação da aprendizagem deve ser presencial em todas as unidades curriculares"
+    },
+    {
+      "id": "p30-b24",
+      "page": 30,
+      "text": "ofertadas parcial ou integralmente a distância, com peso majoritário na nota final e no"
+    },
+    {
+      "id": "p30-b25",
+      "page": 30,
+      "text": "mínimo um terço de questões discursivas (arts. 23 e 24);"
+    },
+    {
+      "id": "p30-b26",
+      "page": 30,
+      "text": "o controle de frequência é obrigatório nas atividades presenciais e síncronas mediadas."
+    },
+    {
+      "id": "p30-b27",
+      "page": 30,
+      "text": "Referências"
+    },
+    {
+      "id": "p30-b28",
+      "page": 30,
+      "text": "BRASIL. Decreto nº 12.456, de 19 de maio de 2025. Dispõe sobre a oferta de educação a"
+    },
+    {
+      "id": "p30-b29",
+      "page": 30,
+      "text": "distância por instituições de educação superior em cursos de graduação."
+    },
+    {
+      "id": "p31-b00",
+      "page": 31,
+      "text": "UNIVERSIDADE FEDERAL DE PERNAMBUCO. Secretaria de Programas de Educação"
+    },
+    {
+      "id": "p31-b01",
+      "page": 31,
+      "text": "Aberta e Digital. Regulação da Educação a Distância no Brasil: trajetória normativa,"
+    },
+    {
+      "id": "p31-b02",
+      "page": 31,
+      "text": "qualidade e o novo marco regulatório. Volume 2. Recife: UFPE/SPREAD, 2026."
+    },
+    {
+      "id": "p31-b03",
+      "page": 31,
+      "text": "UNIVERSIDADE FEDERAL DE PERNAMBUCO. Secretaria de Programas de Educação"
+    },
+    {
+      "id": "p31-b04",
+      "page": 31,
+      "text": "Aberta e Digital. Guia Orientador para Adequação dos Cursos de Licenciatura ao Novo"
+    },
+    {
+      "id": "p31-b05",
+      "page": 31,
+      "text": "Marco Legal da Educação a Distância. Produção de Dayse Patrícia Pereira Barbosa."
+    },
+    {
+      "id": "p31-b06",
+      "page": 31,
+      "text": "Recife: UFPE/SPREAD/UAB, 2025."
+    },
+    {
+      "id": "p31-b07",
+      "page": 31,
+      "text": "UNIVERSIDADE FEDERAL DE PERNAMBUCO. Secretaria de Programas de Educação"
+    },
+    {
+      "id": "p31-b08",
+      "page": 31,
+      "text": "Aberta e Digital. Guia Orientador para Adequação dos Cursos de Licenciatura ao Novo"
+    },
+    {
+      "id": "p31-b09",
+      "page": 31,
+      "text": "Marco Legal da Educação a Distância. Recife: UFPE/SPREAD, 2025."
+    },
+    {
+      "id": "p31-b10",
+      "page": 31,
+      "text": "Para ir além"
+    },
+    {
+      "id": "p31-b11",
+      "page": 31,
+      "text": "Para ampliar a visão sobre a regulamentação e a transição, assista aos webinars a seguir e"
+    },
+    {
+      "id": "p31-b12",
+      "page": 31,
+      "text": "anote uma mudança que afeta o seu polo e uma dúvida para levar à coordenação."
+    },
+    {
+      "id": "p31-b13",
+      "page": 31,
+      "text": "▶"
+    },
+    {
+      "id": "p31-b14",
+      "page": 31,
+      "text": "VÍDEO · COMPLEMENTAR · REGULAMENTAÇÃO"
+    },
+    {
+      "id": "p31-b15",
+      "page": 31,
+      "text": "Webinar | Portaria 506/2025: Regulamentação do Decreto 12.456/2025"
+    },
+    {
+      "id": "p31-b16",
+      "page": 31,
+      "text": "sobre EAD nas IES"
+    },
+    {
+      "id": "p31-b17",
+      "page": 31,
+      "text": "Rede ABMES · YouTube"
+    },
+    {
+      "id": "p31-b18",
+      "page": 31,
+      "text": "▶"
+    },
+    {
+      "id": "p31-b19",
+      "page": 31,
+      "text": "VÍDEO · COMPLEMENTAR · TRANSIÇÃO"
+    },
+    {
+      "id": "p31-b20",
+      "page": 31,
+      "text": "Portaria MEC nº 381/2025 | O que muda com o Novo Marco"
+    },
+    {
+      "id": "p31-b21",
+      "page": 31,
+      "text": "Regulatório do EAD?"
+    },
+    {
+      "id": "p31-b22",
+      "page": 31,
+      "text": "Rede ABMES · YouTube"
+    },
+    {
+      "id": "p32-b00",
+      "page": 32,
+      "text": "Referências"
+    },
+    {
+      "id": "p32-b01",
+      "page": 32,
+      "text": "Referências"
+    },
+    {
+      "id": "p32-b02",
+      "page": 32,
+      "text": "BARBOSA, Dayse Patrícia Pereira. Guia orientador para adequação dos cursos de"
+    },
+    {
+      "id": "p32-b03",
+      "page": 32,
+      "text": "licenciatura ao novo marco legal da Educação a Distância. Recife: UFPE/SPREAD/UAB,"
+    },
+    {
+      "id": "p32-b04",
+      "page": 32,
+      "text": "2025."
+    },
+    {
+      "id": "p32-b05",
+      "page": 32,
+      "text": "BRASIL. Decreto nº 12.456, de 19 de maio de 2025. Dispõe sobre a oferta de educação a"
+    },
+    {
+      "id": "p32-b06",
+      "page": 32,
+      "text": "distância por instituições de educação superior em cursos de graduação. Brasília, DF: Presidência"
+    },
+    {
+      "id": "p32-b07",
+      "page": 32,
+      "text": "da República, 2025a."
+    },
+    {
+      "id": "p32-b08",
+      "page": 32,
+      "text": "BRASIL. Decreto nº 2.494, de 10 de fevereiro de 1998. Regulamenta o art. 80 da Lei nº"
+    },
+    {
+      "id": "p32-b09",
+      "page": 32,
+      "text": "9.394/1996. Brasília, DF: Presidência da República, 1998."
+    },
+    {
+      "id": "p32-b10",
+      "page": 32,
+      "text": "BRASIL. Ministério da Educação. Secretaria de Educação a Distância. Referenciais de"
+    },
+    {
+      "id": "p32-b11",
+      "page": 32,
+      "text": "qualidade para educação superior a distância. Brasília, DF: MEC/SEED, 2007."
+    },
+    {
+      "id": "p32-b12",
+      "page": 32,
+      "text": "CEADRUS. O que muda na EAD com o Decreto 12.456 e as Portarias 378, 381 e 506?"
+    },
+    {
+      "id": "p32-b13",
+      "page": 32,
+      "text": "YouTube, 2025. Disponível em: https://www.youtube.com/watch?v=qWrsbm9x7sw. Acesso em: 9"
+    },
+    {
+      "id": "p32-b14",
+      "page": 32,
+      "text": "dez. 2026."
+    },
+    {
+      "id": "p32-b15",
+      "page": 32,
+      "text": "FACULDADE METROPOLITANA. Novo marco regulatório da EAD. O que muda? YouTube,"
+    },
+    {
+      "id": "p32-b16",
+      "page": 32,
+      "text": "2025. Disponível em: https://www.youtube.com/watch?v=d3NyHyuyEXc. Acesso em: 9 dez. 2026."
+    },
+    {
+      "id": "p32-b17",
+      "page": 32,
+      "text": "MOORE, Michael G. Theory of transactional distance. In: KEEGAN, Desmond (ed.). Theoretical"
+    },
+    {
+      "id": "p32-b18",
+      "page": 32,
+      "text": "principles of distance education. London: Routledge, 1993. p. 22-38."
+    },
+    {
+      "id": "p32-b19",
+      "page": 32,
+      "text": "REDE ABMES. Portaria MEC nº 381/2025: o que muda com o novo marco regulatório do EAD?"
+    },
+    {
+      "id": "p32-b20",
+      "page": 32,
+      "text": "YouTube, 2025. Disponível em: https://www.youtube.com/watch?v=9ZO07710wy4. Acesso em: 9"
+    },
+    {
+      "id": "p32-b21",
+      "page": 32,
+      "text": "dez. 2026."
+    },
+    {
+      "id": "p32-b22",
+      "page": 32,
+      "text": "REDE ABMES. Webinar | Portaria 506/2025: regulamentação do Decreto 12.456/2025 sobre"
+    },
+    {
+      "id": "p32-b23",
+      "page": 32,
+      "text": "EAD nas IES. YouTube, 2025. Disponível em: https://www.youtube.com/watch?v=BMj_MvUtxIA."
+    },
+    {
+      "id": "p32-b24",
+      "page": 32,
+      "text": "Acesso em: 9 dez. 2026."
+    },
+    {
+      "id": "p32-b25",
+      "page": 32,
+      "text": "STEPHEN, David. O que muda nos polos e cursos a distância com o novo marco regulatório"
+    },
+    {
+      "id": "p32-b26",
+      "page": 32,
+      "text": "da EaD. YouTube, 2025. Disponível em: https://www.youtube.com/watch?v=iMEWPD8DrWQ."
+    },
+    {
+      "id": "p32-b27",
+      "page": 32,
+      "text": "Acesso em: 9 dez. 2026."
+    },
+    {
+      "id": "p32-b28",
+      "page": 32,
+      "text": "M Ó D U L O 2"
+    },
+    {
+      "id": "p33-b00",
+      "page": 33,
+      "text": "UNIVERSIDADE FEDERAL DE PERNAMBUCO. Secretaria de Programas de Educação Aberta e"
+    },
+    {
+      "id": "p33-b01",
+      "page": 33,
+      "text": "Digital. Regulação da Educação a Distância no Brasil: trajetória normativa, qualidade e o novo"
+    },
+    {
+      "id": "p33-b02",
+      "page": 33,
+      "text": "marco regulatório. Recife: UFPE/SPREAD, 2026. v. 2."
+    }
+  ],
+  "comicImage": {
+    "file": "assets/images/modulo-2/hq.png",
+    "sha256": "2bc3bee6b2224f71bd7215ae1f21959ecf0642ef62dd3817a137ac41e9ef1659"
+  }
+}

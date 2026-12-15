@@ -1,5 +1,6 @@
 import {escapeHTML, padId} from '../core/html.js';
 import {icon, lessonIcon} from './icons.js';
+import {learningResourceTypes, renderLearningResource} from './learning-resources.js';
 
 function safeEmbedUrl(value) {
   if (!value) return '';
@@ -1310,6 +1311,7 @@ function renderReferencesBlock(block, moduleId, pageId, blockIndex) {
 }
 
 export function renderContentBlock(block, moduleId, pageId, blockIndex = 0) {
+  if (learningResourceTypes.has(block.type)) return renderLearningResource(block, moduleId, pageId, blockIndex);
   if (block.type === 'video') {
     const media = renderVideoBlock(block);
     if (block.layout === 'section') {

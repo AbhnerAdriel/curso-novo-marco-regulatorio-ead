@@ -1,0 +1,26 @@
+{
+  "p01-b10": {
+    "text": null,
+    "reason": "Seção Como ler os ícones removida da primeira página a pedido do solicitante."
+  },
+  "p01-b11": {
+    "text": null,
+    "reason": "Continuação da legenda de ícones removida da primeira página a pedido do solicitante."
+  },
+  "p01-b15": {
+    "text": "EduPlay RNP",
+    "reason": "Removido o traço que ocupava o campo de duração não informado; mantida a plataforma."
+  },
+  "p16-b00": {
+    "text": null,
+    "reason": "Instrução de diagramação omitida; o controle de ampliação e o atributo alt da HQ cumprem essa função."
+  },
+  "p16-b01": {
+    "text": null,
+    "reason": "Continuação da nota de diagramação; o conteúdo acessível permanece no atributo alt da imagem."
+  },
+  "p18-b25": {
+    "text": null,
+    "reason": "Instrução editorial para inserir imagem; não constitui conteúdo didático."
+  }
+}

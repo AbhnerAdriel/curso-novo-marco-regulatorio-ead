@@ -1,0 +1,3337 @@
+{
+  "file": "assets/documents/modulo-1/fundamentos-e-evolucao-historica.pdf",
+  "sha256": "a01a8cbdf2aa6a8ad0420616dd3509688aacf7e71a823eff0cf22f4a09590ddf",
+  "pageCount": 31,
+  "blankPages": [
+    7
+  ],
+  "imagePages": [
+    16
+  ],
+  "blocks": [
+    {
+      "id": "p01-b00",
+      "page": 1,
+      "text": "Fundamentos e Evolução Histórica da EaD"
+    },
+    {
+      "id": "p01-b01",
+      "page": 1,
+      "text": "💬 Conversa de equipe"
+    },
+    {
+      "id": "p01-b02",
+      "page": 1,
+      "text": "MARINA · TUTORA Oi, pessoal! Sou tutora da UAB/UFPE e ouvi que o marco regulatório da"
+    },
+    {
+      "id": "p01-b03",
+      "page": 1,
+      "text": "EaD mudou. Por onde eu começo?"
+    },
+    {
+      "id": "p01-b04",
+      "page": 1,
+      "text": "PROF.ª HELENA · PROFESSORA REGENTE"
+    },
+    {
+      "id": "p01-b05",
+      "page": 1,
+      "text": "Começamos pela origem, Marina. Para entender a norma de hoje, é"
+    },
+    {
+      "id": "p01-b06",
+      "page": 1,
+      "text": "preciso saber de onde a EaD veio e por que ela passou a ser regulada"
+    },
+    {
+      "id": "p01-b07",
+      "page": 1,
+      "text": "com mais rigor."
+    },
+    {
+      "id": "p01-b08",
+      "page": 1,
+      "text": "DAVI · COORDENADOR DE CURSO"
+    },
+    {
+      "id": "p01-b09",
+      "page": 1,
+      "text": "E eu preciso de vocês dentro do novo decreto até o fim do prazo de"
+    },
+    {
+      "id": "p01-b10",
+      "page": 1,
+      "text": "adequação. Vamos juntos!"
+    },
+    {
+      "id": "p01-b11",
+      "page": 1,
+      "text": "Este módulo reúne três movimentos. Primeiro, olhamos para trás: o que é a Educação a"
+    },
+    {
+      "id": "p01-b12",
+      "page": 1,
+      "text": "Distância, como ela nasceu no Brasil e por que sua expansão exigiu regras cada vez mais"
+    },
+    {
+      "id": "p01-b13",
+      "page": 1,
+      "text": "precisas. Depois, aprendemos o vocabulário do Decreto nº 12.456/2025, a norma que hoje"
+    },
+    {
+      "id": "p01-b14",
+      "page": 1,
+      "text": "organiza a oferta de EaD na graduação. Por fim, vemos como esse decreto se traduz em"
+    },
+    {
+      "id": "p01-b15",
+      "page": 1,
+      "text": "formatos de curso, vedações e prazos que afetam o trabalho da tutoria."
+    },
+    {
+      "id": "p01-b16",
+      "page": 1,
+      "text": "Unidade Tema Ao final você será capaz de…"
+    },
+    {
+      "id": "p01-b17",
+      "page": 1,
+      "text": "1 Panorama da EaD e transição para"
+    },
+    {
+      "id": "p01-b18",
+      "page": 1,
+      "text": "o novo marco"
+    },
+    {
+      "id": "p01-b19",
+      "page": 1,
+      "text": "reconhecer a trajetória histórica e o que"
+    },
+    {
+      "id": "p01-b20",
+      "page": 1,
+      "text": "foi revogado"
+    },
+    {
+      "id": "p01-b21",
+      "page": 1,
+      "text": "2 Conceitos fundamentais da nova"
+    },
+    {
+      "id": "p01-b22",
+      "page": 1,
+      "text": "legislação"
+    },
+    {
+      "id": "p01-b23",
+      "page": 1,
+      "text": "distinguir tipos de atividade e papéis"
+    },
+    {
+      "id": "p01-b24",
+      "page": 1,
+      "text": "(tutor × mediador)"
+    },
+    {
+      "id": "p01-b25",
+      "page": 1,
+      "text": "3 Formatos de oferta, vedações e"
+    },
+    {
+      "id": "p01-b26",
+      "page": 1,
+      "text": "transição"
+    },
+    {
+      "id": "p01-b27",
+      "page": 1,
+      "text": "aplicar percentuais, vedações e o"
+    },
+    {
+      "id": "p01-b28",
+      "page": 1,
+      "text": "checklist de adequação"
+    },
+    {
+      "id": "p01-b29",
+      "page": 1,
+      "text": "M Ó D U L O 1"
+    },
+    {
+      "id": "p01-b30",
+      "page": 1,
+      "text": "Curso Novo Marco Regulatório da EaD · UAB/UFPE"
+    },
+    {
+      "id": "p02-b00",
+      "page": 2,
+      "text": "Como estudar. Cada página tem texto de apoio, trechos da norma, exemplos e uma ou"
+    },
+    {
+      "id": "p02-b01",
+      "page": 2,
+      "text": "duas atividades rápidas. Quando aparecer o título Olho na norma, leia o trecho legal com"
+    },
+    {
+      "id": "p02-b02",
+      "page": 2,
+      "text": "atenção; Na prática traz uma aplicação ao seu dia a dia. As demais indicações do curso"
+    },
+    {
+      "id": "p02-b03",
+      "page": 2,
+      "text": "aparecem como pequenos títulos em negrito."
+    },
+    {
+      "id": "p02-b04",
+      "page": 2,
+      "text": "▶"
+    },
+    {
+      "id": "p02-b05",
+      "page": 2,
+      "text": "VÍDEO · ABERTURA DO MÓDULO Vídeo de boas-vindas do Módulo 1"
+    },
+    {
+      "id": "p02-b06",
+      "page": 2,
+      "text": "SPREAD/UFPE · a gravar"
+    },
+    {
+      "id": "p02-b07",
+      "page": 2,
+      "text": "Sugestão: gravação própria da coordenação (2–3 min). Substitua o link ao publicar."
+    },
+    {
+      "id": "p03-b00",
+      "page": 3,
+      "text": "Apresentação e situação-problema"
+    },
+    {
+      "id": "p03-b01",
+      "page": 3,
+      "text": "A Educação a Distância não surgiu com a internet nem se desenvolveu de forma linear. Sua"
+    },
+    {
+      "id": "p03-b02",
+      "page": 3,
+      "text": "trajetória acompanha as transformações sociais, tecnológicas e educacionais do país:"
+    },
+    {
+      "id": "p03-b03",
+      "page": 3,
+      "text": "ensino por correspondência, rádio, televisão educativa, ambientes virtuais de aprendizagem"
+    },
+    {
+      "id": "p03-b04",
+      "page": 3,
+      "text": "e os modelos atuais de interação digital."
+    },
+    {
+      "id": "p03-b05",
+      "page": 3,
+      "text": "Ao longo desse percurso, a EaD ampliou o acesso à educação superior, alcançou"
+    },
+    {
+      "id": "p03-b06",
+      "page": 3,
+      "text": "municípios distantes dos grandes centros universitários e se tornou estratégia de"
+    },
+    {
+      "id": "p03-b07",
+      "page": 3,
+      "text": "interiorização da educação pública. O Sistema Universidade Aberta do Brasil articula a"
+    },
+    {
+      "id": "p03-b08",
+      "page": 3,
+      "text": "União, a CAPES, estados, municípios e instituições públicas para ofertar cursos em"
+    },
+    {
+      "id": "p03-b09",
+      "page": 3,
+      "text": "diferentes territórios (BRASIL, 2006)."
+    },
+    {
+      "id": "p03-b10",
+      "page": 3,
+      "text": "A expansão trouxe também questionamentos: qual é a qualidade acadêmica? Como"
+    },
+    {
+      "id": "p03-b11",
+      "page": 3,
+      "text": "acompanhar os estudantes? Como avaliar? Que infraestrutura é necessária? Quem é"
+    },
+    {
+      "id": "p03-b12",
+      "page": 3,
+      "text": "responsável pelo quê? Essas perguntas levaram à construção progressiva de normas"
+    },
+    {
+      "id": "p03-b13",
+      "page": 3,
+      "text": "específicas, e é essa história que percorremos nesta unidade, até chegar ao Decreto nº"
+    },
+    {
+      "id": "p03-b14",
+      "page": 3,
+      "text": "12.456/2025."
+    },
+    {
+      "id": "p03-b15",
+      "page": 3,
+      "text": "OLHO NA NORMA O Decreto nº 12.456/2025 é o marco regulatório vigente da EaD na graduação. O"
+    },
+    {
+      "id": "p03-b16",
+      "page": 3,
+      "text": "Decreto nº 9.057/2017 foi revogado por ele e deve ser tratado apenas como marco"
+    },
+    {
+      "id": "p03-b17",
+      "page": 3,
+      "text": "histórico, nunca como base para decisões atuais (BRASIL, 2025a)."
+    },
+    {
+      "id": "p03-b18",
+      "page": 3,
+      "text": "Objetivos de aprendizagem"
+    },
+    {
+      "id": "p03-b19",
+      "page": 3,
+      "text": "caracterizar a EaD como forma própria de organização do ensino e da aprendizagem;"
+    },
+    {
+      "id": "p03-b20",
+      "page": 3,
+      "text": "reconhecer os principais momentos da trajetória histórica da EaD no Brasil;"
+    },
+    {
+      "id": "p03-b21",
+      "page": 3,
+      "text": "relacionar a expansão da modalidade aos desafios de qualidade, acompanhamento e"
+    },
+    {
+      "id": "p03-b22",
+      "page": 3,
+      "text": "avaliação;"
+    },
+    {
+      "id": "p03-b23",
+      "page": 3,
+      "text": "diferenciar marcos históricos de normas atualmente vigentes."
+    },
+    {
+      "id": "p03-b24",
+      "page": 3,
+      "text": "M Ó D U L O 1 · U N I D A D E 1"
+    },
+    {
+      "id": "p03-b25",
+      "page": 3,
+      "text": "Panorama da EaD e transição para o novo marco"
+    },
+    {
+      "id": "p04-b00",
+      "page": 4,
+      "text": "Situação-problema · Expandir o acesso e preservar a qualidade. Uma licenciatura da"
+    },
+    {
+      "id": "p04-b01",
+      "page": 4,
+      "text": "UAB/UFPE atende estudantes de vários municípios. Muitos moram longe do polo,"
+    },
+    {
+      "id": "p04-b02",
+      "page": 4,
+      "text": "trabalham e dependem do ambiente virtual para acompanhar as atividades. Nos últimos"
+    },
+    {
+      "id": "p04-b03",
+      "page": 4,
+      "text": "meses, a equipe notou estudantes que acessam os materiais, mas participam pouco;"
+    },
+    {
+      "id": "p04-b04",
+      "page": 4,
+      "text": "dificuldade para acompanhar quem tem baixa frequência; dúvidas sobre o papel do polo;"
+    },
+    {
+      "id": "p04-b05",
+      "page": 4,
+      "text": "necessidade de melhorar a comunicação entre estudantes e equipe; e incertezas sobre o"
+    },
+    {
+      "id": "p04-b06",
+      "page": 4,
+      "text": "novo marco regulatório."
+    },
+    {
+      "id": "p04-b07",
+      "page": 4,
+      "text": "💬 Conversa de equipe"
+    },
+    {
+      "id": "p04-b08",
+      "page": 4,
+      "text": "MARINA · TUTORA"
+    },
+    {
+      "id": "p04-b09",
+      "page": 4,
+      "text": "Muita gente só abre o material e some. Isso é falha da EaD?"
+    },
+    {
+      "id": "p04-b10",
+      "page": 4,
+      "text": "PROF.ª HELENA · PROFESSORA REGENTE"
+    },
+    {
+      "id": "p04-b11",
+      "page": 4,
+      "text": "Não necessariamente. Vamos ver o que caracteriza a modalidade e o"
+    },
+    {
+      "id": "p04-b12",
+      "page": 4,
+      "text": "que a história nos ensinou."
+    },
+    {
+      "id": "p04-b13",
+      "page": 4,
+      "text": "🤔 Para refletir · clique para ver a dica"
+    },
+    {
+      "id": "p04-b14",
+      "page": 4,
+      "text": "1. Se alguém perguntasse agora “o que é EaD”, o que você responderia?"
+    },
+    {
+      "id": "p04-b15",
+      "page": 4,
+      "text": "💡 Guarde sua resposta e compare com o que construiremos ao longo da unidade."
+    },
+    {
+      "id": "p04-b16",
+      "page": 4,
+      "text": "2. Que tipos de apoio um estudante distante do polo precisa para não se afastar"
+    },
+    {
+      "id": "p04-b17",
+      "page": 4,
+      "text": "do curso?"
+    },
+    {
+      "id": "p04-b18",
+      "page": 4,
+      "text": "💡 Pense em comunicação, prazos claros, acompanhamento e acesso a tecnologia."
+    },
+    {
+      "id": "p04-b19",
+      "page": 4,
+      "text": "3. Por que o crescimento rápido da EaD tende a gerar mais regulação?"
+    },
+    {
+      "id": "p04-b20",
+      "page": 4,
+      "text": "💡 Observe, ao longo da unidade, a relação entre expansão e qualidade."
+    },
+    {
+      "id": "p05-b00",
+      "page": 5,
+      "text": "Capítulo 1 · O que caracteriza a EaD?"
+    },
+    {
+      "id": "p05-b01",
+      "page": 5,
+      "text": "Esta parece uma pergunta simples, mas é uma das maiores dificuldades dos pesquisadores"
+    },
+    {
+      "id": "p05-b02",
+      "page": 5,
+      "text": "da área. Diferentemente de outras modalidades, cuja definição parece estável, a EaD está"
+    },
+    {
+      "id": "p05-b03",
+      "page": 5,
+      "text": "sempre em movimento: à medida que surgem novas tecnologias e novos modelos"
+    },
+    {
+      "id": "p05-b04",
+      "page": 5,
+      "text": "pedagógicos, muda a forma como a entendemos (UFPE/SPREAD, 2026a, cap. 1)."
+    },
+    {
+      "id": "p05-b05",
+      "page": 5,
+      "text": "Alguns autores dão mais peso à separação física entre professores e estudantes; outros, à"
+    },
+    {
+      "id": "p05-b06",
+      "page": 5,
+      "text": "mediação tecnológica; outros, à autonomia do estudante. Apesar das diferenças, alguns"
+    },
+    {
+      "id": "p05-b07",
+      "page": 5,
+      "text": "elementos aparecem em quase todas as propostas:"
+    },
+    {
+      "id": "p05-b08",
+      "page": 5,
+      "text": "a separação espacial entre docentes e estudantes;"
+    },
+    {
+      "id": "p05-b09",
+      "page": 5,
+      "text": "o uso de tecnologias de informação e comunicação;"
+    },
+    {
+      "id": "p05-b10",
+      "page": 5,
+      "text": "a flexibilização dos tempos e espaços educativos;"
+    },
+    {
+      "id": "p05-b11",
+      "page": 5,
+      "text": "a autonomia do estudante;"
+    },
+    {
+      "id": "p05-b12",
+      "page": 5,
+      "text": "a existência de processos próprios de mediação pedagógica;"
+    },
+    {
+      "id": "p05-b13",
+      "page": 5,
+      "text": "a reorganização das práticas de ensino e aprendizagem;"
+    },
+    {
+      "id": "p05-b14",
+      "page": 5,
+      "text": "a presença, em maior ou menor grau, de momentos presenciais."
+    },
+    {
+      "id": "p05-b15",
+      "page": 5,
+      "text": "Nenhum desses elementos define a modalidade isoladamente. A EaD não é simplesmente"
+    },
+    {
+      "id": "p05-b16",
+      "page": 5,
+      "text": "“educação mediada por computador”, nem se resume à ausência da sala de aula. É uma"
+    },
+    {
+      "id": "p05-b17",
+      "page": 5,
+      "text": "forma própria de organizar os processos educativos, construída para promover"
+    },
+    {
+      "id": "p05-b18",
+      "page": 5,
+      "text": "aprendizagem mesmo quando professores e estudantes estão fisicamente separados."
+    },
+    {
+      "id": "p05-b19",
+      "page": 5,
+      "text": "Isso desmonta a ideia de que a EaD seria apenas “transferir” para o ambiente virtual o que"
+    },
+    {
+      "id": "p05-b20",
+      "page": 5,
+      "text": "acontecia na sala presencial. Na prática, mudam os fluxos de comunicação, os mecanismos"
+    },
+    {
+      "id": "p05-b21",
+      "page": 5,
+      "text": "de acompanhamento, as formas de interação, os instrumentos de avaliação e as"
+    },
+    {
+      "id": "p05-b22",
+      "page": 5,
+      "text": "responsabilidades de cada pessoa envolvida, inclusive as do tutor."
+    },
+    {
+      "id": "p05-b23",
+      "page": 5,
+      "text": "Moore: diálogo, estrutura e autonomia"
+    },
+    {
+      "id": "p05-b24",
+      "page": 5,
+      "text": "Michael Moore defendia, ainda na década de 1990, que a EaD é um modelo pedagógico"
+    },
+    {
+      "id": "p05-b25",
+      "page": 5,
+      "text": "com características próprias, construído a partir de três elementos: o diálogo (a"
+    },
+    {
+      "id": "p05-b26",
+      "page": 5,
+      "text": "comunicação entre professores e estudantes), a estrutura (o modo como o curso é"
+    },
+    {
+      "id": "p05-b27",
+      "page": 5,
+      "text": "organizado e planejado) e a autonomia (a capacidade do estudante de gerir o próprio"
+    },
+    {
+      "id": "p05-b28",
+      "page": 5,
+      "text": "percurso)."
+    },
+    {
+      "id": "p05-b29",
+      "page": 5,
+      "text": "M Ó D U L O 1 · U N I D A D E 1"
+    },
+    {
+      "id": "p05-b30",
+      "page": 5,
+      "text": "Panorama da EaD e transição para o novo marco"
+    },
+    {
+      "id": "p06-b00",
+      "page": 6,
+      "text": "Quanto maior a distância transacional entre estudantes e professores, maior a necessidade"
+    },
+    {
+      "id": "p06-b01",
+      "page": 6,
+      "text": "de planejamento, rotinas de aprendizagem bem definidas e acompanhamento adequado. A"
+    },
+    {
+      "id": "p06-b02",
+      "page": 6,
+      "text": "EaD, portanto, não diminui a importância da interação pedagógica: ela a torna ainda mais"
+    },
+    {
+      "id": "p06-b03",
+      "page": 6,
+      "text": "importante, só que a comunicação deixa de ser espontânea e passa a depender de"
+    },
+    {
+      "id": "p06-b04",
+      "page": 6,
+      "text": "dispositivos planejados. Para o autor, a educação a distância não é simplesmente uma"
+    },
+    {
+      "id": "p06-b05",
+      "page": 6,
+      "text": "separação geográfica entre estudantes e professores, mas, sobretudo, um conceito"
+    },
+    {
+      "id": "p06-b06",
+      "page": 6,
+      "text": "pedagógico (MOORE, 1993, p. 22, tradução nossa)."
+    },
+    {
+      "id": "p06-b07",
+      "page": 6,
+      "text": "Chaves: a comunicação pedagógica"
+    },
+    {
+      "id": "p06-b08",
+      "page": 6,
+      "text": "Chaves (1999) lembra que a EaD nasce da necessidade de superar a separação espacial"
+    },
+    {
+      "id": "p06-b09",
+      "page": 6,
+      "text": "entre quem ensina e quem aprende. Ao longo da história, materiais impressos,"
+    },
+    {
+      "id": "p06-b10",
+      "page": 6,
+      "text": "correspondência, rádio, televisão, telefonia, computadores, internet, ambientes virtuais e"
+    },
+    {
+      "id": "p06-b11",
+      "page": 6,
+      "text": "videoconferências procuraram viabilizar essa comunicação. A tecnologia, porém, não é um"
+    },
+    {
+      "id": "p06-b12",
+      "page": 6,
+      "text": "fim em si mesma: é instrumento de mediação, e a qualidade da experiência depende de"
+    },
+    {
+      "id": "p06-b13",
+      "page": 6,
+      "text": "como ela entra no desenho pedagógico do curso."
+    },
+    {
+      "id": "p06-b14",
+      "page": 6,
+      "text": "🔑 Conceito-chave · distância transacional"
+    },
+    {
+      "id": "p06-b15",
+      "page": 6,
+      "text": "“Distância” em Educação a Distância nunca se referiu apenas a quilômetros. A"
+    },
+    {
+      "id": "p06-b16",
+      "page": 6,
+      "text": "distância mais importante é a transacional, um espaço pedagógico e psicológico que"
+    },
+    {
+      "id": "p06-b17",
+      "page": 6,
+      "text": "precisa ser preenchido com diálogo, estrutura e autonomia, e não só com tecnologia."
+    },
+    {
+      "id": "p06-b18",
+      "page": 6,
+      "text": "Conexão com a tutoria. Autonomia não significa estudar sozinho. Professores, tutores e"
+    },
+    {
+      "id": "p06-b19",
+      "page": 6,
+      "text": "demais profissionais seguem orientando, esclarecendo dúvidas e acompanhando"
+    },
+    {
+      "id": "p06-b20",
+      "page": 6,
+      "text": "sistematicamente os estudantes. É por isso que, na EaD, o acompanhamento precisa ser"
+    },
+    {
+      "id": "p06-b21",
+      "page": 6,
+      "text": "planejado, e não deixado ao acaso."
+    },
+    {
+      "id": "p06-b22",
+      "page": 6,
+      "text": "Na prática. A EaD pode incluir atividades presenciais previstas no curso e na legislação,"
+    },
+    {
+      "id": "p06-b23",
+      "page": 6,
+      "text": "realizadas na instituição ou nos polos de apoio, sempre que a proposta exigir interação"
+    },
+    {
+      "id": "p06-b24",
+      "page": 6,
+      "text": "presencial, infraestrutura específica ou acompanhamento direto."
+    },
+    {
+      "id": "p06-b25",
+      "page": 6,
+      "text": "✅ Atividade rápida · Verdadeiro ou falso"
+    },
+    {
+      "id": "p06-b26",
+      "page": 6,
+      "text": "A EaD consiste em transferir para a internet as mesmas práticas de uma sala de aula"
+    },
+    {
+      "id": "p06-b27",
+      "page": 6,
+      "text": "presencial."
+    },
+    {
+      "id": "p06-b28",
+      "page": 6,
+      "text": "Ver resposta e feedback"
+    },
+    {
+      "id": "p06-b29",
+      "page": 6,
+      "text": "Resposta: Falso. A EaD exige reorganizar comunicação, interação, acompanhamento,"
+    },
+    {
+      "id": "p06-b30",
+      "page": 6,
+      "text": "avaliação e responsabilidades da equipe."
+    },
+    {
+      "id": "p08-b00",
+      "page": 8,
+      "text": "Capítulo 2 · Da correspondência à Universidade Aberta"
+    },
+    {
+      "id": "p08-b01",
+      "page": 8,
+      "text": "do Brasil"
+    },
+    {
+      "id": "p08-b02",
+      "page": 8,
+      "text": "As primeiras experiências"
+    },
+    {
+      "id": "p08-b03",
+      "page": 8,
+      "text": "As primeiras experiências brasileiras de EaD remontam ao início do século XX, muito antes"
+    },
+    {
+      "id": "p08-b04",
+      "page": 8,
+      "text": "de existir qualquer computador. Estavam ligadas à formação profissional e usavam,"
+    },
+    {
+      "id": "p08-b05",
+      "page": 8,
+      "text": "sobretudo, materiais impressos enviados pelo correio. Em um país com profundas"
+    },
+    {
+      "id": "p08-b06",
+      "page": 8,
+      "text": "desigualdades educacionais e limitações de infraestrutura, a correspondência era uma"
+    },
+    {
+      "id": "p08-b07",
+      "page": 8,
+      "text": "solução criativa: os cursos não exigiam escolarização prévia e eram voltados a ocupações"
+    },
+    {
+      "id": "p08-b08",
+      "page": 8,
+      "text": "específicas do mercado de trabalho. Tinham limites, mas inauguraram uma lógica que"
+    },
+    {
+      "id": "p08-b09",
+      "page": 8,
+      "text": "segue viva: usar os meios disponíveis para ampliar oportunidades educacionais"
+    },
+    {
+      "id": "p08-b10",
+      "page": 8,
+      "text": "(UFPE/SPREAD, 2026a, cap. 3)."
+    },
+    {
+      "id": "p08-b11",
+      "page": 8,
+      "text": "Rádio, televisão e Movimento de Educação de Base"
+    },
+    {
+      "id": "p08-b12",
+      "page": 8,
+      "text": "A trajetória da EaD acompanha as tecnologias de comunicação de cada período. Na"
+    },
+    {
+      "id": "p08-b13",
+      "page": 8,
+      "text": "década de 1930, o rádio passou a ser usado também como instrumento educacional, com"
+    },
+    {
+      "id": "p08-b14",
+      "page": 8,
+      "text": "destaque para a Rádio Sociedade do Rio de Janeiro, depois incorporada ao Ministério da"
+    },
+    {
+      "id": "p08-b15",
+      "page": 8,
+      "text": "Educação. Nos anos 1940 surgiram o Instituto Radiotécnico Monitor e o Instituto Universal"
+    },
+    {
+      "id": "p08-b16",
+      "page": 8,
+      "text": "Brasileiro, que combinavam materiais impressos e comunicação a distância (ALVES, 2006)."
+    },
+    {
+      "id": "p08-b17",
+      "page": 8,
+      "text": "Em 1959, foi criado o Movimento de Educação de Base (MEB), vinculado à Igreja Católica,"
+    },
+    {
+      "id": "p08-b18",
+      "page": 8,
+      "text": "que usava meios populares de comunicação para educar jovens e adultos de regiões rurais"
+    },
+    {
+      "id": "p08-b19",
+      "page": 8,
+      "text": "e periferias urbanas, pessoas historicamente excluídas dos sistemas formais de ensino. Na"
+    },
+    {
+      "id": "p08-b20",
+      "page": 8,
+      "text": "década de 1970, a teleducação ficou mais sofisticada, com materiais impressos, videoaulas,"
+    },
+    {
+      "id": "p08-b21",
+      "page": 8,
+      "text": "áudio-cassetes, telefonia e transmissões televisivas; os telecursos e a educação supletiva"
+    },
+    {
+      "id": "p08-b22",
+      "page": 8,
+      "text": "culminaram na criação do Sistema Nacional de Teleducação, em 1976 (DIAS; LEITE, 2014)."
+    },
+    {
+      "id": "p08-b23",
+      "page": 8,
+      "text": "Você sabia? O MEB mostra que a história da EaD não se conta só pela evolução das"
+    },
+    {
+      "id": "p08-b24",
+      "page": 8,
+      "text": "tecnologias: ela está ligada às tentativas de democratizar o acesso à educação,"
+    },
+    {
+      "id": "p08-b25",
+      "page": 8,
+      "text": "compromisso que segue vivo na tutoria e no trabalho da UAB."
+    },
+    {
+      "id": "p08-b26",
+      "page": 8,
+      "text": "A LDB e o nascimento jurídico da EaD"
+    },
+    {
+      "id": "p08-b27",
+      "page": 8,
+      "text": "M Ó D U L O 1 · U N I D A D E 1"
+    },
+    {
+      "id": "p08-b28",
+      "page": 8,
+      "text": "Panorama da EaD e transição para o novo marco"
+    },
+    {
+      "id": "p09-b00",
+      "page": 9,
+      "text": "Na década de 1990, a modalidade deixa a posição periférica e passa a integrar"
+    },
+    {
+      "id": "p09-b01",
+      "page": 9,
+      "text": "formalmente o sistema educacional. A Lei de Diretrizes e Bases da Educação Nacional"
+    },
+    {
+      "id": "p09-b02",
+      "page": 9,
+      "text": "(LDB), de 1996, reconheceu a EaD em seu art. 80:"
+    },
+    {
+      "id": "p09-b03",
+      "page": 9,
+      "text": "O Poder Público incentivará o desenvolvimento e a veiculação de programas de ensino"
+    },
+    {
+      "id": "p09-b04",
+      "page": 9,
+      "text": "a distância, em todos os níveis e modalidades de ensino, e de educação continuada."
+    },
+    {
+      "id": "p09-b05",
+      "page": 9,
+      "text": "(BRASIL, 1996, art. 80, caput)"
+    },
+    {
+      "id": "p09-b06",
+      "page": 9,
+      "text": "A redação é simples, mas tem implicações profundas. O artigo não limita a EaD a"
+    },
+    {
+      "id": "p09-b07",
+      "page": 9,
+      "text": "determinados segmentos: reconhece seu uso em todos os níveis e modalidades. E o"
+    },
+    {
+      "id": "p09-b08",
+      "page": 9,
+      "text": "reconhecimento já vem com regras: a oferta depende de instituições credenciadas pela"
+    },
+    {
+      "id": "p09-b09",
+      "page": 9,
+      "text": "União (§ 1º), cabe ao poder público regulamentar exames e diplomas (§ 2º), os sistemas de"
+    },
+    {
+      "id": "p09-b10",
+      "page": 9,
+      "text": "ensino controlam, avaliam e autorizam os programas (§ 3º) e a EaD recebe tratamento"
+    },
+    {
+      "id": "p09-b11",
+      "page": 9,
+      "text": "diferenciado, inclusive com reserva de tempo em canais de radiodifusão (§ 4º) (BRASIL,"
+    },
+    {
+      "id": "p09-b12",
+      "page": 9,
+      "text": "1996, art. 80, §§ 1º-4º)."
+    },
+    {
+      "id": "p09-b13",
+      "page": 9,
+      "text": "Em paralelo, o campo amadurecia: em 1995 foi criada a Associação Brasileira de Educação"
+    },
+    {
+      "id": "p09-b14",
+      "page": 9,
+      "text": "a Distância (ABED), antes mesmo da LDB; a Universidade de Brasília divulgava cursos por"
+    },
+    {
+      "id": "p09-b15",
+      "page": 9,
+      "text": "jornais e revistas desde 1979 e, em 1989, estruturou seu Centro de Educação Aberta,"
+    },
+    {
+      "id": "p09-b16",
+      "page": 9,
+      "text": "Continuada e a Distância (KIPNIS, 2009)."
+    },
+    {
+      "id": "p09-b17",
+      "page": 9,
+      "text": "OLHO NA NORMA · LDB, ART. 80 Repare que, desde o início, expansão e regulação caminham juntas. A LDB reconhece a"
+    },
+    {
+      "id": "p09-b18",
+      "page": 9,
+      "text": "EaD, mas já diz que ela não seria uma modalidade livre: oferta, credenciamento,"
+    },
+    {
+      "id": "p09-b19",
+      "page": 9,
+      "text": "avaliação e diplomas dependem do poder público. Esse é o ponto de partida de todos"
+    },
+    {
+      "id": "p09-b20",
+      "page": 9,
+      "text": "os decretos seguintes, inclusive o atual."
+    },
+    {
+      "id": "p09-b21",
+      "page": 9,
+      "text": "O Sistema UAB"
+    },
+    {
+      "id": "p09-b22",
+      "page": 9,
+      "text": "A criação do Sistema Universidade Aberta do Brasil, pelo Decreto nº 5.800, de 8 de junho"
+    },
+    {
+      "id": "p09-b23",
+      "page": 9,
+      "text": "de 2006, é o principal marco político da expansão da educação superior pública a distância."
+    },
+    {
+      "id": "p09-b24",
+      "page": 9,
+      "text": "Ele nasceu como política nacional para expandir e interiorizar a oferta de cursos,"
+    },
+    {
+      "id": "p09-b25",
+      "page": 9,
+      "text": "respondendo a um problema histórico: a forte concentração das instituições públicas nos"
+    },
+    {
+      "id": "p09-b26",
+      "page": 9,
+      "text": "grandes centros urbanos e capitais (BRASIL, 2006)."
+    },
+    {
+      "id": "p10-b00",
+      "page": 10,
+      "text": "A UAB não é uma universidade: não tem autonomia universitária, corpo docente próprio ou"
+    },
+    {
+      "id": "p10-b01",
+      "page": 10,
+      "text": "estrutura acadêmica independente. É uma rede de cooperação que reúne a União (MEC e"
+    },
+    {
+      "id": "p10-b02",
+      "page": 10,
+      "text": "CAPES), estados, municípios e instituições públicas de ensino superior. As instituições"
+    },
+    {
+      "id": "p10-b03",
+      "page": 10,
+      "text": "ofertam os cursos, elaboram projetos pedagógicos, produzem materiais e certificam; a"
+    },
+    {
+      "id": "p10-b04",
+      "page": 10,
+      "text": "CAPES coordena a política, financia bolsas e acompanha indicadores; estados e municípios"
+    },
+    {
+      "id": "p10-b05",
+      "page": 10,
+      "text": "mantêm os polos de apoio presencial."
+    },
+    {
+      "id": "p10-b06",
+      "page": 10,
+      "text": "Os polos são a principal ponte entre universidades e territórios: ali acontecem avaliações"
+    },
+    {
+      "id": "p10-b07",
+      "page": 10,
+      "text": "presenciais, atividades laboratoriais, encontros acadêmicos, orientações pedagógicas,"
+    },
+    {
+      "id": "p10-b08",
+      "page": 10,
+      "text": "atividades de ensino, pesquisa e extensão e suporte administrativo e tecnológico. É nos"
+    },
+    {
+      "id": "p10-b09",
+      "page": 10,
+      "text": "polos, e nas atividades síncronas mediadas a distância, que a tutoria exerce boa parte do"
+    },
+    {
+      "id": "p10-b10",
+      "page": 10,
+      "text": "seu trabalho. A UAB também tem papel central na formação de professores da educação"
+    },
+    {
+      "id": "p10-b11",
+      "page": 10,
+      "text": "básica, ajudando a reduzir déficits históricos de formação docente, sobretudo em"
+    },
+    {
+      "id": "p10-b12",
+      "page": 10,
+      "text": "municípios com poucos indicadores educacionais e pouca presença de instituições"
+    },
+    {
+      "id": "p10-b13",
+      "page": 10,
+      "text": "públicas."
+    },
+    {
+      "id": "p10-b14",
+      "page": 10,
+      "text": "Dados em foco. Segundo a CAPES (2024), a UAB reúne cerca de 150 instituições"
+    },
+    {
+      "id": "p10-b15",
+      "page": 10,
+      "text": "públicas, aproximadamente 1.000 polos, 919 cursos ativos e cerca de 126,6 mil estudantes"
+    },
+    {
+      "id": "p10-b16",
+      "page": 10,
+      "text": "matriculados (UFPE/SPREAD, 2026a, cap. 6)."
+    },
+    {
+      "id": "p10-b17",
+      "page": 10,
+      "text": "Por tudo isso, a EaD não deve ser vista só como tecnologia educacional: é também uma"
+    },
+    {
+      "id": "p10-b18",
+      "page": 10,
+      "text": "política pública de ampliação do acesso, redução das desigualdades territoriais e"
+    },
+    {
+      "id": "p10-b19",
+      "page": 10,
+      "text": "fortalecimento da presença do Estado em regiões afastadas da educação superior."
+    },
+    {
+      "id": "p10-b20",
+      "page": 10,
+      "text": "Linha do tempo"
+    },
+    {
+      "id": "p11-b00",
+      "page": 11,
+      "text": "Fase Marco Situação"
+    },
+    {
+      "id": "p11-b01",
+      "page": 11,
+      "text": "Início do séc. XX Ensino por correspondência histórico"
+    },
+    {
+      "id": "p11-b02",
+      "page": 11,
+      "text": "1930–1970 Rádio, MEB, telecursos, teleducação histórico"
+    },
+    {
+      "id": "p11-b03",
+      "page": 11,
+      "text": "1996 LDB, art. 80 vigente"
+    },
+    {
+      "id": "p11-b04",
+      "page": 11,
+      "text": "1998 Decreto 2.494 revogado"
+    },
+    {
+      "id": "p11-b05",
+      "page": 11,
+      "text": "2005 Decreto 5.622 revogado"
+    },
+    {
+      "id": "p11-b06",
+      "page": 11,
+      "text": "2006 UAB (Decreto 5.800) vigente"
+    },
+    {
+      "id": "p11-b07",
+      "page": 11,
+      "text": "2017 Decreto 9.057 revogado"
+    },
+    {
+      "id": "p11-b08",
+      "page": 11,
+      "text": "2025 Decreto 12.456 vigente"
+    },
+    {
+      "id": "p11-b09",
+      "page": 11,
+      "text": "Quadro 1 – Marcos da EaD no Brasil. Fonte: elaborado com base em UFPE/SPREAD (2026a)."
+    },
+    {
+      "id": "p11-b10",
+      "page": 11,
+      "text": "▶"
+    },
+    {
+      "id": "p11-b11",
+      "page": 11,
+      "text": "VÍDEO · AQUECIMENTO"
+    },
+    {
+      "id": "p11-b12",
+      "page": 11,
+      "text": "Evolução da EaD (3 min 39 s)"
+    },
+    {
+      "id": "p11-b13",
+      "page": 11,
+      "text": "Saúde do Homem · 26 out. 2015"
+    },
+    {
+      "id": "p11-b14",
+      "page": 11,
+      "text": "Animação curta sobre a trajetória da EaD no Brasil."
+    },
+    {
+      "id": "p11-b15",
+      "page": 11,
+      "text": "▶"
+    },
+    {
+      "id": "p11-b16",
+      "page": 11,
+      "text": "VÍDEO · APROFUNDAMENTO"
+    },
+    {
+      "id": "p11-b17",
+      "page": 11,
+      "text": "História da EaD: Origem, Evolução e Impactos no Brasil (9 min 53 s)"
+    },
+    {
+      "id": "p11-b18",
+      "page": 11,
+      "text": "Matheus Carvalho Meira · 18 fev. 2026"
+    },
+    {
+      "id": "p11-b19",
+      "page": 11,
+      "text": "Correspondência, Telecurso e UAB."
+    },
+    {
+      "id": "p11-b20",
+      "page": 11,
+      "text": "✅ Atividade rápida · Verdadeiro ou falso"
+    },
+    {
+      "id": "p11-b21",
+      "page": 11,
+      "text": "A presença de uma norma na linha do tempo indica que ela está vigente."
+    },
+    {
+      "id": "p11-b22",
+      "page": 11,
+      "text": "Ver resposta e feedback"
+    },
+    {
+      "id": "p11-b23",
+      "page": 11,
+      "text": "Resposta: Falso. A linha do tempo mostra importância histórica, não vigência. Normas"
+    },
+    {
+      "id": "p11-b24",
+      "page": 11,
+      "text": "revogadas devem ser identificadas como tal."
+    },
+    {
+      "id": "p12-b00",
+      "page": 12,
+      "text": "Capítulo 3 · Expansão, qualidade e necessidade de"
+    },
+    {
+      "id": "p12-b01",
+      "page": 12,
+      "text": "regulação"
+    },
+    {
+      "id": "p12-b02",
+      "page": 12,
+      "text": "A regulação da EaD nunca ficou parada, porque a modalidade se desenvolve em estreita"
+    },
+    {
+      "id": "p12-b03",
+      "page": 12,
+      "text": "relação com as tecnologias disponíveis. Cada tecnologia nova abre possibilidades"
+    },
+    {
+      "id": "p12-b04",
+      "page": 12,
+      "text": "pedagógicas e, ao mesmo tempo, novas perguntas: como avaliar estudantes que não"
+    },
+    {
+      "id": "p12-b05",
+      "page": 12,
+      "text": "frequentam diariamente os espaços acadêmicos? Como garantir que as avaliações são"
+    },
+    {
+      "id": "p12-b06",
+      "page": 12,
+      "text": "autênticas? Como supervisionar instituições que atuam em centenas de municípios? Como"
+    },
+    {
+      "id": "p12-b07",
+      "page": 12,
+      "text": "assegurar qualidade equivalente em contextos territoriais tão diferentes? A cada ciclo de"
+    },
+    {
+      "id": "p12-b08",
+      "page": 12,
+      "text": "expansão, novos instrumentos regulatórios se tornaram necessários (UFPE/SPREAD,"
+    },
+    {
+      "id": "p12-b09",
+      "page": 12,
+      "text": "2026b, cap. 1)."
+    },
+    {
+      "id": "p12-b10",
+      "page": 12,
+      "text": "A expansão em números"
+    },
+    {
+      "id": "p12-b11",
+      "page": 12,
+      "text": "Entre 2014 e 2024, as matrículas de graduação em EaD passaram de 1,27 milhão para"
+    },
+    {
+      "id": "p12-b12",
+      "page": 12,
+      "text": "4,91 milhões, um crescimento acumulado de 286,7%. Em 2024, pela primeira vez, a EaD"
+    },
+    {
+      "id": "p12-b13",
+      "page": 12,
+      "text": "superou o presencial, com 50,7% das matrículas da educação superior (UFPE/SPREAD,"
+    },
+    {
+      "id": "p12-b14",
+      "page": 12,
+      "text": "2026a, cap. 8)."
+    },
+    {
+      "id": "p12-b15",
+      "page": 12,
+      "text": "Ano Matrículas EaD Variação acumulada"
+    },
+    {
+      "id": "p12-b16",
+      "page": 12,
+      "text": "2014 1,27 milhão —"
+    },
+    {
+      "id": "p12-b17",
+      "page": 12,
+      "text": "2019 2,45 milhões +92,9%"
+    },
+    {
+      "id": "p12-b18",
+      "page": 12,
+      "text": "2020 3,11 milhões +144,8%"
+    },
+    {
+      "id": "p12-b19",
+      "page": 12,
+      "text": "2021 3,73 milhões +193,7%"
+    },
+    {
+      "id": "p12-b20",
+      "page": 12,
+      "text": "2024 4,91 milhões +286,7%"
+    },
+    {
+      "id": "p12-b21",
+      "page": 12,
+      "text": "Quadro 2 – Matrículas de graduação em EaD. Fonte: UFPE/SPREAD (2026a), a partir do Censo da Educação"
+    },
+    {
+      "id": "p12-b22",
+      "page": 12,
+      "text": "Superior."
+    },
+    {
+      "id": "p12-b23",
+      "page": 12,
+      "text": "M Ó D U L O 1 · U N I D A D E 1"
+    },
+    {
+      "id": "p12-b24",
+      "page": 12,
+      "text": "Panorama da EaD e transição para o novo marco"
+    },
+    {
+      "id": "p13-b00",
+      "page": 13,
+      "text": "Também é relevante a distribuição por categoria administrativa: 95,9% das matrículas em"
+    },
+    {
+      "id": "p13-b01",
+      "page": 13,
+      "text": "EaD estavam na rede privada e 4,1% na rede pública em 2024. Entre 2023 e 2024, as"
+    },
+    {
+      "id": "p13-b02",
+      "page": 13,
+      "text": "matrículas em EaD cresceram 5,6%, enquanto as presenciais recuaram 0,5%. A expansão,"
+    },
+    {
+      "id": "p13-b03",
+      "page": 13,
+      "text": "portanto, não foi um fenômeno passageiro ligado à pandemia: associa-se às estratégias de"
+    },
+    {
+      "id": "p13-b04",
+      "page": 13,
+      "text": "crescimento de grandes grupos educacionais privados."
+    },
+    {
+      "id": "p13-b05",
+      "page": 13,
+      "text": "Esse movimento traz efeitos celebrados (democratização, interiorização, mais"
+    },
+    {
+      "id": "p13-b06",
+      "page": 13,
+      "text": "oportunidades) e preocupações legítimas sobre qualidade, infraestrutura, avaliação e"
+    },
+    {
+      "id": "p13-b07",
+      "page": 13,
+      "text": "acompanhamento pedagógico. Como ampliar oportunidades sem abrir mão de padrões?"
+    },
+    {
+      "id": "p13-b08",
+      "page": 13,
+      "text": "Como garantir flexibilidade sem reduzir exigências formativas? Essas perguntas são o pano"
+    },
+    {
+      "id": "p13-b09",
+      "page": 13,
+      "text": "de fundo do novo marco."
+    },
+    {
+      "id": "p13-b10",
+      "page": 13,
+      "text": "Quatro decretos em pouco mais de 25 anos"
+    },
+    {
+      "id": "p13-b11",
+      "page": 13,
+      "text": "O Decreto nº 2.494/1998 foi a primeira definição jurídica da EaD: forma de ensino que"
+    },
+    {
+      "id": "p13-b12",
+      "page": 13,
+      "text": "possibilita a autoaprendizagem, com mediação de recursos didáticos sistematicamente"
+    },
+    {
+      "id": "p13-b13",
+      "page": 13,
+      "text": "organizados e apresentados em diferentes suportes de informação (BRASIL, 1998, art. 1º)."
+    },
+    {
+      "id": "p13-b14",
+      "page": 13,
+      "text": "Era o contexto de uma internet ainda incipiente; o professor ficava em segundo plano. Já"
+    },
+    {
+      "id": "p13-b15",
+      "page": 13,
+      "text": "ali, os exames de certificação deveriam ser presenciais (art. 7º), uma preocupação com a"
+    },
+    {
+      "id": "p13-b16",
+      "page": 13,
+      "text": "credibilidade acadêmica que atravessa toda a regulação."
+    },
+    {
+      "id": "p13-b17",
+      "page": 13,
+      "text": "O Decreto nº 5.622/2005 mudou a chave: a EaD passou a ser a modalidade em que a"
+    },
+    {
+      "id": "p13-b18",
+      "page": 13,
+      "text": "mediação didático-pedagógica ocorre com o uso de tecnologias, com estudantes e"
+    },
+    {
+      "id": "p13-b19",
+      "page": 13,
+      "text": "professores em lugares ou tempos diversos (BRASIL, 2005, art. 1º). O professor passou a"
+    },
+    {
+      "id": "p13-b20",
+      "page": 13,
+      "text": "ser estruturante, e a EaD foi admitida em todo o sistema, da educação de jovens e adultos"
+    },
+    {
+      "id": "p13-b21",
+      "page": 13,
+      "text": "ao doutorado. Em 2007, os Referenciais de Qualidade do MEC, sem força de lei,"
+    },
+    {
+      "id": "p13-b22",
+      "page": 13,
+      "text": "organizaram a discussão em torno de currículo, comunicação, material didático, avaliação,"
+    },
+    {
+      "id": "p13-b23",
+      "page": 13,
+      "text": "equipe multidisciplinar, infraestrutura, gestão e sustentabilidade, e deram importância"
+    },
+    {
+      "id": "p13-b24",
+      "page": 13,
+      "text": "crescente aos polos de apoio presencial (BRASIL, 2007)."
+    },
+    {
+      "id": "p13-b25",
+      "page": 13,
+      "text": "O Decreto nº 9.057/2017 incorporou ao conceito pessoal qualificado, políticas de acesso,"
+    },
+    {
+      "id": "p13-b26",
+      "page": 13,
+      "text": "acompanhamento e avaliação compatíveis (BRASIL, 2017a, art. 1º). A tecnologia continuou"
+    },
+    {
+      "id": "p13-b27",
+      "page": 13,
+      "text": "importante, mas o foco se deslocou para as condições institucionais de qualidade."
+    },
+    {
+      "id": "p13-b28",
+      "page": 13,
+      "text": "O Decreto nº 12.456/2025, publicado em 20 de maio de 2025, dispõe sobre a oferta de"
+    },
+    {
+      "id": "p13-b29",
+      "page": 13,
+      "text": "EaD por instituições de educação superior em cursos de graduação e revoga o de 2017"
+    },
+    {
+      "id": "p13-b30",
+      "page": 13,
+      "text": "(BRASIL, 2025a). Os dados de expansão ajudam a explicar por que o decreto anterior ficou"
+    },
+    {
+      "id": "p13-b31",
+      "page": 13,
+      "text": "pequeno diante da realidade."
+    },
+    {
+      "id": "p14-b00",
+      "page": 14,
+      "text": "Marco Situação Conceito central"
+    },
+    {
+      "id": "p14-b01",
+      "page": 14,
+      "text": "Decreto"
+    },
+    {
+      "id": "p14-b02",
+      "page": 14,
+      "text": "2.494/1998"
+    },
+    {
+      "id": "p14-b03",
+      "page": 14,
+      "text": "Revogado Autoaprendizagem"
+    },
+    {
+      "id": "p14-b04",
+      "page": 14,
+      "text": "Decreto"
+    },
+    {
+      "id": "p14-b05",
+      "page": 14,
+      "text": "5.622/2005"
+    },
+    {
+      "id": "p14-b06",
+      "page": 14,
+      "text": "Revogado Mediação didático-pedagógica"
+    },
+    {
+      "id": "p14-b07",
+      "page": 14,
+      "text": "Decreto"
+    },
+    {
+      "id": "p14-b08",
+      "page": 14,
+      "text": "9.057/2017"
+    },
+    {
+      "id": "p14-b09",
+      "page": 14,
+      "text": "Revogado Qualidade institucional e acompanhamento"
+    },
+    {
+      "id": "p14-b10",
+      "page": 14,
+      "text": "Decreto"
+    },
+    {
+      "id": "p14-b11",
+      "page": 14,
+      "text": "12.456/2025"
+    },
+    {
+      "id": "p14-b12",
+      "page": 14,
+      "text": "Vigente Formatos de oferta, presencialidade e mediação"
+    },
+    {
+      "id": "p14-b13",
+      "page": 14,
+      "text": "pedagógica qualificada"
+    },
+    {
+      "id": "p14-b14",
+      "page": 14,
+      "text": "Quadro 3 – Evolução conceitual da EaD na legislação federal. Fonte: elaborado a partir de Brasil (1998, 2005,"
+    },
+    {
+      "id": "p14-b15",
+      "page": 14,
+      "text": "2017a, 2025a)."
+    },
+    {
+      "id": "p14-b16",
+      "page": 14,
+      "text": "Para aprofundar. Leituras complementares: panorama da EaD no Brasil (RIBEIRO, [s."
+    },
+    {
+      "id": "p14-b17",
+      "page": 14,
+      "text": "d.]) e diagnóstico do ReUni Digital (BRASIL, 2022)."
+    },
+    {
+      "id": "p14-b18",
+      "page": 14,
+      "text": "✅ Atividade rápida · Verdadeiro ou falso"
+    },
+    {
+      "id": "p14-b19",
+      "page": 14,
+      "text": "O Decreto nº 9.057/2017 permanece vigente e deve ser aplicado com o Decreto nº"
+    },
+    {
+      "id": "p14-b20",
+      "page": 14,
+      "text": "12.456/2025."
+    },
+    {
+      "id": "p14-b21",
+      "page": 14,
+      "text": "Ver resposta e feedback"
+    },
+    {
+      "id": "p14-b22",
+      "page": 14,
+      "text": "Resposta: Falso. Foi expressamente revogado e não é base normativa vigente."
+    },
+    {
+      "id": "p14-b23",
+      "page": 14,
+      "text": "✅ Retomada da situação-problema"
+    },
+    {
+      "id": "p14-b24",
+      "page": 14,
+      "text": "Na reunião da equipe, qual afirmação está adequada à legislação vigente?"
+    },
+    {
+      "id": "p14-b25",
+      "page": 14,
+      "text": "A. O Decreto 9.057/2017 permanece como norma principal da EaD."
+    },
+    {
+      "id": "p14-b26",
+      "page": 14,
+      "text": "B. O Decreto 9.057/2017 foi parcialmente alterado, mas continua vigente."
+    },
+    {
+      "id": "p14-b27",
+      "page": 14,
+      "text": "C. O Decreto 9.057/2017 foi revogado pelo 12.456/2025 e deve ser abordado só como"
+    },
+    {
+      "id": "p14-b28",
+      "page": 14,
+      "text": "marco histórico."
+    },
+    {
+      "id": "p14-b29",
+      "page": 14,
+      "text": "D. Os dois decretos devem ser aplicados simultaneamente."
+    },
+    {
+      "id": "p15-b00",
+      "page": 15,
+      "text": "Ver resposta e feedback"
+    },
+    {
+      "id": "p15-b01",
+      "page": 15,
+      "text": "Resposta correta: C. O Decreto 12.456/2025 revogou expressamente o de 2017, que"
+    },
+    {
+      "id": "p15-b02",
+      "page": 15,
+      "text": "serve para compreender a evolução, não como norma vigente."
+    },
+    {
+      "id": "p15-b03",
+      "page": 15,
+      "text": "Se errou: Revise esta unidade: o decreto de 2017 não está em vigor."
+    },
+    {
+      "id": "p15-b04",
+      "page": 15,
+      "text": "Em resumo. A EaD é anterior à internet, a UAB é central para democratizar o acesso, a"
+    },
+    {
+      "id": "p15-b05",
+      "page": 15,
+      "text": "expansão tornou a qualidade um desafio permanente e o Decreto 12.456/2025 é hoje o"
+    },
+    {
+      "id": "p15-b06",
+      "page": 15,
+      "text": "marco vigente."
+    },
+    {
+      "id": "p15-b07",
+      "page": 15,
+      "text": "📖 HQ do módulo"
+    },
+    {
+      "id": "p17-b00",
+      "page": 17,
+      "text": "Clique com o botão direito para ampliar a imagem. Texto alternativo: HQ do Módulo 1: Marina, Prof.ª Helena"
+    },
+    {
+      "id": "p17-b01",
+      "page": 17,
+      "text": "e Davi descobrem que o Decreto 9.057/2017 foi revogado."
+    },
+    {
+      "id": "p18-b00",
+      "page": 18,
+      "text": "Apresentação e Capítulo 1 · Tipos de atividade"
+    },
+    {
+      "id": "p18-b01",
+      "page": 18,
+      "text": "pedagógica"
+    },
+    {
+      "id": "p18-b02",
+      "page": 18,
+      "text": "Depois de conhecer a trajetória da EaD e entender por que o Decreto nº 9.057/2017 foi"
+    },
+    {
+      "id": "p18-b03",
+      "page": 18,
+      "text": "substituído, deslocamos o olhar para a norma em vigor. O art. 3º do Decreto nº 12.456/2025"
+    },
+    {
+      "id": "p18-b04",
+      "page": 18,
+      "text": "reúne as definições que funcionam como vocabulário comum do novo marco. Sem elas, é"
+    },
+    {
+      "id": "p18-b05",
+      "page": 18,
+      "text": "difícil interpretar percentuais de presencialidade, projetos pedagógicos e atribuições da"
+    },
+    {
+      "id": "p18-b06",
+      "page": 18,
+      "text": "equipe (BRASIL, 2025a)."
+    },
+    {
+      "id": "p18-b07",
+      "page": 18,
+      "text": "Ao final, você deve reconhecer, em situações concretas, qual tipo de atividade está em"
+    },
+    {
+      "id": "p18-b08",
+      "page": 18,
+      "text": "curso e qual profissional é responsável por conduzi-la, competência que sustenta todos os"
+    },
+    {
+      "id": "p18-b09",
+      "page": 18,
+      "text": "módulos seguintes."
+    },
+    {
+      "id": "p18-b10",
+      "page": 18,
+      "text": "Situação-problema · Quem faz o quê? Uma licenciatura faz, toda semana, um encontro"
+    },
+    {
+      "id": "p18-b11",
+      "page": 18,
+      "text": "ao vivo por videoconferência com cerca de 150 estudantes de várias turmas. A coordenação"
+    },
+    {
+      "id": "p18-b12",
+      "page": 18,
+      "text": "pede que a equipe classifique o encontro no plano pedagógico e defina quem registra a"
+    },
+    {
+      "id": "p18-b13",
+      "page": 18,
+      "text": "frequência e conduz a discussão. Um colega afirma: “Como é ao vivo, já conta como"
+    },
+    {
+      "id": "p18-b14",
+      "page": 18,
+      "text": "síncrona mediada, e qualquer pessoa da equipe, inclusive os tutores, pode registrar a"
+    },
+    {
+      "id": "p18-b15",
+      "page": 18,
+      "text": "frequência e conduzir a mediação.”"
+    },
+    {
+      "id": "p18-b16",
+      "page": 18,
+      "text": "💬 Conversa de equipe"
+    },
+    {
+      "id": "p18-b17",
+      "page": 18,
+      "text": "DAVI · COORDENADOR DE CURSO"
+    },
+    {
+      "id": "p18-b18",
+      "page": 18,
+      "text": "Será que esse encontro conta como síncrona mediada?"
+    },
+    {
+      "id": "p18-b19",
+      "page": 18,
+      "text": "PROF.ª HELENA · PROFESSORA REGENTE"
+    },
+    {
+      "id": "p18-b20",
+      "page": 18,
+      "text": "Vamos olhar o art. 3º com calma, inciso por inciso."
+    },
+    {
+      "id": "p18-b21",
+      "page": 18,
+      "text": "Os quatro tipos de atividade"
+    },
+    {
+      "id": "p18-b22",
+      "page": 18,
+      "text": "M Ó D U L O 1 · U N I D A D E 2"
+    },
+    {
+      "id": "p18-b23",
+      "page": 18,
+      "text": "Conceitos fundamentais da nova legislação"
+    },
+    {
+      "id": "p19-b00",
+      "page": 19,
+      "text": "O art. 3º define, em seus incisos, os conceitos que estruturam a oferta. A atividade"
+    },
+    {
+      "id": "p19-b01",
+      "page": 19,
+      "text": "presencial (inciso II) é realizada no mesmo espaço e ao mesmo tempo, na sede, em"
+    },
+    {
+      "id": "p19-b02",
+      "page": 19,
+      "text": "campus fora de sede ou no Polo EaD. A atividade síncrona (inciso III) ocorre por áudio"
+    },
+    {
+      "id": "p19-b03",
+      "page": 19,
+      "text": "e/ou vídeo, com professores e estudantes em lugares diversos, mas em tempo coincidente."
+    },
+    {
+      "id": "p19-b04",
+      "page": 19,
+      "text": "A atividade assíncrona (inciso V) ocorre em lugares e tempos diversos: o estudante"
+    },
+    {
+      "id": "p19-b05",
+      "page": 19,
+      "text": "acessa fóruns, videoaulas gravadas e materiais conforme a própria disponibilidade. Entre a"
+    },
+    {
+      "id": "p19-b06",
+      "page": 19,
+      "text": "síncrona e a assíncrona há uma categoria especial para a tutoria: a atividade síncrona"
+    },
+    {
+      "id": "p19-b07",
+      "page": 19,
+      "text": "mediada (inciso IV), tratada no próximo capítulo."
+    },
+    {
+      "id": "p19-b08",
+      "page": 19,
+      "text": "Tipo Situação (art. 3º) Exemplo"
+    },
+    {
+      "id": "p19-b09",
+      "page": 19,
+      "text": "Presencial Mesmo espaço e mesmo tempo (II) Aula na sede, em campus fora"
+    },
+    {
+      "id": "p19-b10",
+      "page": 19,
+      "text": "de sede ou no Polo EaD"
+    },
+    {
+      "id": "p19-b11",
+      "page": 19,
+      "text": "Síncrona Lugares diversos, tempo coincidente (III) Videoconferência ao vivo, sem"
+    },
+    {
+      "id": "p19-b12",
+      "page": 19,
+      "text": "limite definido"
+    },
+    {
+      "id": "p19-b13",
+      "page": 19,
+      "text": "Síncrona"
+    },
+    {
+      "id": "p19-b14",
+      "page": 19,
+      "text": "mediada"
+    },
+    {
+      "id": "p19-b15",
+      "page": 19,
+      "text": "Tempo real, até 70 estudantes por"
+    },
+    {
+      "id": "p19-b16",
+      "page": 19,
+      "text": "docente/mediador, controle de frequência"
+    },
+    {
+      "id": "p19-b17",
+      "page": 19,
+      "text": "(IV)"
+    },
+    {
+      "id": "p19-b18",
+      "page": 19,
+      "text": "Seminário ao vivo com turma"
+    },
+    {
+      "id": "p19-b19",
+      "page": 19,
+      "text": "de até 70"
+    },
+    {
+      "id": "p19-b20",
+      "page": 19,
+      "text": "Assíncrona Lugares e tempos diversos (V) Fórum, videoaula gravada,"
+    },
+    {
+      "id": "p19-b21",
+      "page": 19,
+      "text": "material no AVA"
+    },
+    {
+      "id": "p19-b22",
+      "page": 19,
+      "text": "Quadro 4 – Tipos de atividade. Fonte: Brasil (2025a, art. 3º)."
+    },
+    {
+      "id": "p19-b23",
+      "page": 19,
+      "text": "OLHO NA NORMA · ART. 3º"
+    },
+    {
+      "id": "p19-b24",
+      "page": 19,
+      "text": "O art. 3º define, entre outros, a educação a distância como o processo de ensino e"
+    },
+    {
+      "id": "p19-b25",
+      "page": 19,
+      "text": "aprendizagem, síncrono ou assíncrono, realizado por tecnologias de informação e"
+    },
+    {
+      "id": "p19-b26",
+      "page": 19,
+      "text": "comunicação, em que estudante e docente ou outro responsável pela atividade estejam"
+    },
+    {
+      "id": "p19-b27",
+      "page": 19,
+      "text": "em lugares ou tempos diversos (art. 3º, I). Guarde os números dos incisos: eles voltam"
+    },
+    {
+      "id": "p19-b28",
+      "page": 19,
+      "text": "o tempo todo."
+    },
+    {
+      "id": "p19-b29",
+      "page": 19,
+      "text": "Distinguir corretamente cada tipo permite situar a atuação da equipe nos limites do decreto."
+    },
+    {
+      "id": "p19-b30",
+      "page": 19,
+      "text": "Por exemplo: uma videoaula gravada e disponível no Moodle é assíncrona; uma"
+    },
+    {
+      "id": "p19-b31",
+      "page": 19,
+      "text": "videoconferência com centenas de participantes é síncrona; e só uma sessão que cumpre"
+    },
+    {
+      "id": "p19-b32",
+      "page": 19,
+      "text": "as condições do inciso IV é síncrona mediada."
+    },
+    {
+      "id": "p19-b33",
+      "page": 19,
+      "text": "✅ Atividade rápida · Verdadeiro ou falso"
+    },
+    {
+      "id": "p19-b34",
+      "page": 19,
+      "text": "Uma videoaula gravada, disponível no Moodle a qualquer hora, é atividade síncrona."
+    },
+    {
+      "id": "p20-b00",
+      "page": 20,
+      "text": "Ver resposta e feedback"
+    },
+    {
+      "id": "p20-b01",
+      "page": 20,
+      "text": "Resposta: Falso. É assíncrona (art. 3º, V). A síncrona exige tempo coincidente (art. 3º,"
+    },
+    {
+      "id": "p20-b02",
+      "page": 20,
+      "text": "III)."
+    },
+    {
+      "id": "p21-b00",
+      "page": 21,
+      "text": "Capítulo 2 · Atividade síncrona mediada"
+    },
+    {
+      "id": "p21-b01",
+      "page": 21,
+      "text": "A atividade síncrona mediada é a realizada em tempo real, com grupo de até 70 estudantes"
+    },
+    {
+      "id": "p21-b02",
+      "page": 21,
+      "text": "por docente ou mediador pedagógico e controle de frequência (BRASIL, 2025a, art. 3º, IV)."
+    },
+    {
+      "id": "p21-b03",
+      "page": 21,
+      "text": "Os três elementos precisam estar presentes ao mesmo tempo: tempo real, limite"
+    },
+    {
+      "id": "p21-b04",
+      "page": 21,
+      "text": "quantitativo por profissional e registro de frequência."
+    },
+    {
+      "id": "p21-b05",
+      "page": 21,
+      "text": "🔑 Conceito-chave · síncrona mediada"
+    },
+    {
+      "id": "p21-b06",
+      "page": 21,
+      "text": "Tempo real + até 70 estudantes por docente ou mediador + controle de frequência"
+    },
+    {
+      "id": "p21-b07",
+      "page": 21,
+      "text": "obrigatório. Faltando qualquer um, a atividade pode até ser síncrona, mas não é"
+    },
+    {
+      "id": "p21-b08",
+      "page": 21,
+      "text": "síncrona mediada."
+    },
+    {
+      "id": "p21-b09",
+      "page": 21,
+      "text": "O limite de 70 existe para que a interação em tempo real tenha condições reais de"
+    },
+    {
+      "id": "p21-b10",
+      "page": 21,
+      "text": "acompanhamento pedagógico. Uma sessão ao vivo com centenas de participantes, sem"
+    },
+    {
+      "id": "p21-b11",
+      "page": 21,
+      "text": "controle individual de frequência, é síncrona, mas não pode ser classificada como mediada."
+    },
+    {
+      "id": "p21-b12",
+      "page": 21,
+      "text": "Quando a turma é maior, a saída é dividi-la em grupos de até 70, cada um com seu docente"
+    },
+    {
+      "id": "p21-b13",
+      "page": 21,
+      "text": "ou mediador."
+    },
+    {
+      "id": "p21-b14",
+      "page": 21,
+      "text": "O controle de frequência pode ser feito por tecnologias digitais de rastreabilidade,"
+    },
+    {
+      "id": "p21-b15",
+      "page": 21,
+      "text": "identificação do estudante, ambientes virtuais integrados ou interação síncrona monitorada."
+    },
+    {
+      "id": "p21-b16",
+      "page": 21,
+      "text": "O Guia Orientador da UFPE organiza a definição em quatro condições cumulativas:"
+    },
+    {
+      "id": "p21-b17",
+      "page": 21,
+      "text": "tecnológica (áudio e vídeo), espaço-temporal (ao vivo, em lugares diversos), quantitativa"
+    },
+    {
+      "id": "p21-b18",
+      "page": 21,
+      "text": "(até 70 por mediador) e de frequência (controle obrigatório) (BARBOSA, 2025)."
+    },
+    {
+      "id": "p21-b19",
+      "page": 21,
+      "text": "Na prática. Segundo o Guia, exemplos de atividade síncrona mediada são discussões"
+    },
+    {
+      "id": "p21-b20",
+      "page": 21,
+      "text": "críticas e seminários colaborativos, resolução de problemas em grupo, mentorias em tempo"
+    },
+    {
+      "id": "p21-b21",
+      "page": 21,
+      "text": "real, debates em laboratórios virtuais e aplicação de pré e pós-testes, conduzidos pelo"
+    },
+    {
+      "id": "p21-b22",
+      "page": 21,
+      "text": "professor regente ou pelo mediador pedagógico (BARBOSA, 2025)."
+    },
+    {
+      "id": "p21-b23",
+      "page": 21,
+      "text": "✅ Atividade rápida · Verdadeiro ou falso"
+    },
+    {
+      "id": "p21-b24",
+      "page": 21,
+      "text": "Uma sessão ao vivo com 120 estudantes, conduzida por um único docente, é síncrona"
+    },
+    {
+      "id": "p21-b25",
+      "page": 21,
+      "text": "mediada."
+    },
+    {
+      "id": "p21-b26",
+      "page": 21,
+      "text": "M Ó D U L O 1 · U N I D A D E 2"
+    },
+    {
+      "id": "p21-b27",
+      "page": 21,
+      "text": "Conceitos fundamentais da nova legislação"
+    },
+    {
+      "id": "p22-b00",
+      "page": 22,
+      "text": "Ver resposta e feedback"
+    },
+    {
+      "id": "p22-b01",
+      "page": 22,
+      "text": "Resposta: Falso. Ultrapassa o limite de 70 por docente ou mediador; seria síncrona, e"
+    },
+    {
+      "id": "p22-b02",
+      "page": 22,
+      "text": "não síncrona mediada, a menos que a turma seja dividida com mediadores suficientes."
+    },
+    {
+      "id": "p23-b00",
+      "page": 23,
+      "text": "Capítulo 3 · Tutor, mediador pedagógico e Polo EaD"
+    },
+    {
+      "id": "p23-b01",
+      "page": 23,
+      "text": "O decreto distingue com clareza os papéis profissionais. O professor regente é"
+    },
+    {
+      "id": "p23-b02",
+      "page": 23,
+      "text": "responsável pela condução da unidade curricular, e cada unidade em EaD deve ter ao"
+    },
+    {
+      "id": "p23-b03",
+      "page": 23,
+      "text": "menos um. O mediador pedagógico, com formação compatível, exerce a mediação"
+    },
+    {
+      "id": "p23-b04",
+      "page": 23,
+      "text": "pedagógica e atende, no máximo, 70 estudantes nas atividades síncronas mediadas (art."
+    },
+    {
+      "id": "p23-b05",
+      "page": 23,
+      "text": "19). O tutor pode auxiliar a equipe com atribuições administrativas, distintas das funções de"
+    },
+    {
+      "id": "p23-b06",
+      "page": 23,
+      "text": "mediação (art. 21). Todos os integrantes do corpo docente e da mediação devem constar no"
+    },
+    {
+      "id": "p23-b07",
+      "page": 23,
+      "text": "Censo da Educação Superior (art. 22) (BRASIL, 2025a)."
+    },
+    {
+      "id": "p23-b08",
+      "page": 23,
+      "text": "Dimensão Tutor Mediador pedagógico"
+    },
+    {
+      "id": "p23-b09",
+      "page": 23,
+      "text": "Natureza Atribuições administrativas e de"
+    },
+    {
+      "id": "p23-b10",
+      "page": 23,
+      "text": "apoio (art. 21)"
+    },
+    {
+      "id": "p23-b11",
+      "page": 23,
+      "text": "Mediação pedagógica (art."
+    },
+    {
+      "id": "p23-b12",
+      "page": 23,
+      "text": "19)"
+    },
+    {
+      "id": "p23-b13",
+      "page": 23,
+      "text": "Pode conduzir síncrona"
+    },
+    {
+      "id": "p23-b14",
+      "page": 23,
+      "text": "mediada?"
+    },
+    {
+      "id": "p23-b15",
+      "page": 23,
+      "text": "Não Sim, com o professor"
+    },
+    {
+      "id": "p23-b16",
+      "page": 23,
+      "text": "regente"
+    },
+    {
+      "id": "p23-b17",
+      "page": 23,
+      "text": "Registro Censo da Educação Superior (art."
+    },
+    {
+      "id": "p23-b18",
+      "page": 23,
+      "text": "22)"
+    },
+    {
+      "id": "p23-b19",
+      "page": 23,
+      "text": "Censo da Educação"
+    },
+    {
+      "id": "p23-b20",
+      "page": 23,
+      "text": "Superior (art. 22)"
+    },
+    {
+      "id": "p23-b21",
+      "page": 23,
+      "text": "Quadro 5 – Tutor × mediador. Fonte: Brasil (2025a, arts. 19, 21 e 22)."
+    },
+    {
+      "id": "p23-b22",
+      "page": 23,
+      "text": "Conexão com a tutoria. Reconhecer o seu papel protege você e a equipe: apoiar, orientar"
+    },
+    {
+      "id": "p23-b23",
+      "page": 23,
+      "text": "processos e acompanhar não é o mesmo que conduzir a mediação das unidades"
+    },
+    {
+      "id": "p23-b24",
+      "page": 23,
+      "text": "curriculares. Isso não diminui a tutoria; define o lugar onde ela é mais forte."
+    },
+    {
+      "id": "p23-b25",
+      "page": 23,
+      "text": "O Polo EaD é a unidade descentralizada da instituição para o desenvolvimento de"
+    },
+    {
+      "id": "p23-b26",
+      "page": 23,
+      "text": "atividades formativas (art. 3º, VI). Compreendê-lo ajuda o tutor a situar seu trabalho na"
+    },
+    {
+      "id": "p23-b27",
+      "page": 23,
+      "text": "estrutura da UAB/UFPE; a infraestrutura e o uso do polo são aprofundados no Módulo 2."
+    },
+    {
+      "id": "p23-b28",
+      "page": 23,
+      "text": "✅ Atividade rápida · Verdadeiro ou falso"
+    },
+    {
+      "id": "p23-b29",
+      "page": 23,
+      "text": "O tutor pode assumir as mesmas atribuições do mediador pedagógico."
+    },
+    {
+      "id": "p23-b30",
+      "page": 23,
+      "text": "Ver resposta e feedback"
+    },
+    {
+      "id": "p23-b31",
+      "page": 23,
+      "text": "Resposta: Falso. O art. 21 trata de atribuições administrativas; a mediação cabe ao"
+    },
+    {
+      "id": "p23-b32",
+      "page": 23,
+      "text": "professor regente e ao mediador (art. 19)."
+    },
+    {
+      "id": "p23-b33",
+      "page": 23,
+      "text": "M Ó D U L O 1 · U N I D A D E 2"
+    },
+    {
+      "id": "p23-b34",
+      "page": 23,
+      "text": "Conceitos fundamentais da nova legislação"
+    },
+    {
+      "id": "p24-b00",
+      "page": 24,
+      "text": "✅ Retomada da situação-problema"
+    },
+    {
+      "id": "p24-b01",
+      "page": 24,
+      "text": "Qual conduta está de acordo com o Decreto 12.456/2025?"
+    },
+    {
+      "id": "p24-b02",
+      "page": 24,
+      "text": "A. Classificar qualquer encontro ao vivo como síncrona mediada."
+    },
+    {
+      "id": "p24-b03",
+      "page": 24,
+      "text": "B. Atribuir ao tutor a mediação pedagógica autônoma."
+    },
+    {
+      "id": "p24-b04",
+      "page": 24,
+      "text": "C. Reservar a síncrona mediada a grupos de até 70 por docente/mediador, com"
+    },
+    {
+      "id": "p24-b05",
+      "page": 24,
+      "text": "frequência, mantendo a mediação com professor regente ou mediador."
+    },
+    {
+      "id": "p24-b06",
+      "page": 24,
+      "text": "D. Dispensar a frequência quando houver videoconferência."
+    },
+    {
+      "id": "p24-b07",
+      "page": 24,
+      "text": "Ver resposta e feedback"
+    },
+    {
+      "id": "p24-b08",
+      "page": 24,
+      "text": "Resposta correta: C. O art. 3º, IV, limita a síncrona mediada a 70 estudantes e exige"
+    },
+    {
+      "id": "p24-b09",
+      "page": 24,
+      "text": "frequência; o art. 21 separa o papel do tutor."
+    },
+    {
+      "id": "p24-b10",
+      "page": 24,
+      "text": "Se errou: Nem todo encontro ao vivo é síncrono mediado, e o tutor não assume"
+    },
+    {
+      "id": "p24-b11",
+      "page": 24,
+      "text": "sozinho a mediação."
+    },
+    {
+      "id": "p24-b12",
+      "page": 24,
+      "text": "Em resumo. Vocabulário do art. 3º, diferença entre tutor e mediador e conceito de Polo"
+    },
+    {
+      "id": "p24-b13",
+      "page": 24,
+      "text": "EaD."
+    },
+    {
+      "id": "p25-b00",
+      "page": 25,
+      "text": "Capítulo 1 · Formatos de oferta e vedações"
+    },
+    {
+      "id": "p25-b01",
+      "page": 25,
+      "text": "A Unidade 3 aprofunda três pontos que afetam diretamente o planejamento dos cursos: os"
+    },
+    {
+      "id": "p25-b02",
+      "page": 25,
+      "text": "percentuais de carga horária por formato, as vedações à oferta a distância e o cronograma"
+    },
+    {
+      "id": "p25-b03",
+      "page": 25,
+      "text": "de transição. A regulação passou de um modelo mais permissivo, o do Decreto nº"
+    },
+    {
+      "id": "p25-b04",
+      "page": 25,
+      "text": "5.622/2005, para outro mais detalhado, que prioriza qualidade, interação e segurança"
+    },
+    {
+      "id": "p25-b05",
+      "page": 25,
+      "text": "acadêmica (BRASIL, 2025a; 2025b)."
+    },
+    {
+      "id": "p25-b06",
+      "page": 25,
+      "text": "OLHO NA NORMA · DECRETO + PORTARIA 378"
+    },
+    {
+      "id": "p25-b07",
+      "page": 25,
+      "text": "O Decreto cria três formatos de oferta (presencial, semipresencial e a distância). A"
+    },
+    {
+      "id": "p25-b08",
+      "page": 25,
+      "text": "Portaria MEC nº 378/2025 detalha os percentuais mínimos. Olhe as duas normas como"
+    },
+    {
+      "id": "p25-b09",
+      "page": 25,
+      "text": "um par: o decreto dá o desenho; a portaria ajusta os números (BRASIL, 2025a; 2025b)."
+    },
+    {
+      "id": "p25-b10",
+      "page": 25,
+      "text": "Formato"
+    },
+    {
+      "id": "p25-b11",
+      "page": 25,
+      "text": "Presenciais"
+    },
+    {
+      "id": "p25-b12",
+      "page": 25,
+      "text": "mínimas"
+    },
+    {
+      "id": "p25-b13",
+      "page": 25,
+      "text": "Presenciais ou"
+    },
+    {
+      "id": "p25-b14",
+      "page": 25,
+      "text": "síncronas mediadas"
+    },
+    {
+      "id": "p25-b15",
+      "page": 25,
+      "text": "Restrições"
+    },
+    {
+      "id": "p25-b16",
+      "page": 25,
+      "text": "Presencial Mínimo de 70% Não se aplica Atividades EaD limitadas a"
+    },
+    {
+      "id": "p25-b17",
+      "page": 25,
+      "text": "30%"
+    },
+    {
+      "id": "p25-b18",
+      "page": 25,
+      "text": "Semipresencial 30% da carga"
+    },
+    {
+      "id": "p25-b19",
+      "page": 25,
+      "text": "horária"
+    },
+    {
+      "id": "p25-b20",
+      "page": 25,
+      "text": "20% da carga horária Presencial não pode atingir os"
+    },
+    {
+      "id": "p25-b21",
+      "page": 25,
+      "text": "70% do formato presencial"
+    },
+    {
+      "id": "p25-b22",
+      "page": 25,
+      "text": "A distância 10% 10% Não pode atingir os mínimos"
+    },
+    {
+      "id": "p25-b23",
+      "page": 25,
+      "text": "do semipresencial"
+    },
+    {
+      "id": "p25-b24",
+      "page": 25,
+      "text": "Quadro 6 – Carga horária por formato. Fonte: Brasil (2025a; 2025b)."
+    },
+    {
+      "id": "p25-b25",
+      "page": 25,
+      "text": "Mesmo no formato a distância, a legislação assegura um núcleo de presencialidade e de"
+    },
+    {
+      "id": "p25-b26",
+      "page": 25,
+      "text": "mediação em tempo real. Na prática, o PPC precisa informar o formato e demonstrar como"
+    },
+    {
+      "id": "p25-b27",
+      "page": 25,
+      "text": "a carga horária se distribui entre os quatro tipos de atividade."
+    },
+    {
+      "id": "p25-b28",
+      "page": 25,
+      "text": "🔄 Atualização normativa · verifique"
+    },
+    {
+      "id": "p25-b29",
+      "page": 25,
+      "text": "A atualização do CNE de 23/06/2026 indica mínimo de 50% de carga presencial para"
+    },
+    {
+      "id": "p25-b30",
+      "page": 25,
+      "text": "licenciaturas semipresenciais. Confirme a homologação e o texto final antes de aplicar"
+    },
+    {
+      "id": "p25-b31",
+      "page": 25,
+      "text": "ao seu curso."
+    },
+    {
+      "id": "p25-b32",
+      "page": 25,
+      "text": "⚠️ Atenção"
+    },
+    {
+      "id": "p25-b33",
+      "page": 25,
+      "text": "M Ó D U L O 1 · U N I D A D E 3"
+    },
+    {
+      "id": "p25-b34",
+      "page": 25,
+      "text": "Formatos de oferta, vedações e transição"
+    },
+    {
+      "id": "p26-b00",
+      "page": 26,
+      "text": "Direito, Medicina, Enfermagem, Odontologia e Psicologia só podem ser ofertados no"
+    },
+    {
+      "id": "p26-b01",
+      "page": 26,
+      "text": "formato presencial. Licenciaturas e demais cursos da área da saúde não podem ser"
+    },
+    {
+      "id": "p26-b02",
+      "page": 26,
+      "text": "100% EaD; podem adotar o formato semipresencial, conforme as condições da norma"
+    },
+    {
+      "id": "p26-b03",
+      "page": 26,
+      "text": "(BRASIL, 2025a)."
+    },
+    {
+      "id": "p26-b04",
+      "page": 26,
+      "text": "A literatura recente interpreta essas restrições como expressão de uma preocupação"
+    },
+    {
+      "id": "p26-b05",
+      "page": 26,
+      "text": "crescente com a qualidade da formação: o contato direto e a interação em tempo real"
+    },
+    {
+      "id": "p26-b06",
+      "page": 26,
+      "text": "seriam essenciais para o desenvolvimento de competências em áreas estratégicas"
+    },
+    {
+      "id": "p26-b07",
+      "page": 26,
+      "text": "(GALASSO; TEIXEIRA, 2026)."
+    },
+    {
+      "id": "p26-b08",
+      "page": 26,
+      "text": "✅ Atividade rápida · Verdadeiro ou falso"
+    },
+    {
+      "id": "p26-b09",
+      "page": 26,
+      "text": "Enfermagem pode ser ofertada integralmente em EaD se a instituição comprovar boa"
+    },
+    {
+      "id": "p26-b10",
+      "page": 26,
+      "text": "infraestrutura."
+    },
+    {
+      "id": "p26-b11",
+      "page": 26,
+      "text": "Ver resposta e feedback"
+    },
+    {
+      "id": "p26-b12",
+      "page": 26,
+      "text": "Resposta: Falso. A vedação independe da infraestrutura: Enfermagem só pode ser"
+    },
+    {
+      "id": "p26-b13",
+      "page": 26,
+      "text": "presencial."
+    },
+    {
+      "id": "p27-b00",
+      "page": 27,
+      "text": "Capítulo 2 · Quem pode mediar e o que é vedado ao"
+    },
+    {
+      "id": "p27-b01",
+      "page": 27,
+      "text": "tutor"
+    },
+    {
+      "id": "p27-b02",
+      "page": 27,
+      "text": "A mediação de atividades síncronas mediadas tem restrições claras sobre quem pode"
+    },
+    {
+      "id": "p27-b03",
+      "page": 27,
+      "text": "exercê-la. Podem conduzi-las o docente, professor regente responsável legal e acadêmico"
+    },
+    {
+      "id": "p27-b04",
+      "page": 27,
+      "text": "pela disciplina, e o mediador pedagógico, com formação acadêmica compatível. Cada"
+    },
+    {
+      "id": "p27-b05",
+      "page": 27,
+      "text": "unidade curricular em EaD deve ter ao menos um docente regente, e a instituição deve"
+    },
+    {
+      "id": "p27-b06",
+      "page": 27,
+      "text": "garantir mediadores em proporção ao número de estudantes (BARBOSA, 2025)."
+    },
+    {
+      "id": "p27-b07",
+      "page": 27,
+      "text": "⚠️ Vedação ao tutor administrativo"
+    },
+    {
+      "id": "p27-b08",
+      "page": 27,
+      "text": "Os tutores que atuam em atividades administrativas têm atribuições de suporte e não"
+    },
+    {
+      "id": "p27-b09",
+      "page": 27,
+      "text": "podem realizar mediação pedagógica nem conduzir atividades síncronas mediadas."
+    },
+    {
+      "id": "p27-b10",
+      "page": 27,
+      "text": "Essas funções permanecem separadas das acadêmicas."
+    },
+    {
+      "id": "p27-b11",
+      "page": 27,
+      "text": "Para o dia a dia, isso significa que o tutor pode, e deve, apoiar a logística dos encontros:"
+    },
+    {
+      "id": "p27-b12",
+      "page": 27,
+      "text": "convite, link, lista de presença, orientação aos estudantes. A condução do conteúdo e a"
+    },
+    {
+      "id": "p27-b13",
+      "page": 27,
+      "text": "mediação das discussões ficam com o regente ou o mediador. Mesmo que a frequência"
+    },
+    {
+      "id": "p27-b14",
+      "page": 27,
+      "text": "seja registrada corretamente, isso não transforma o tutor em mediador."
+    },
+    {
+      "id": "p27-b15",
+      "page": 27,
+      "text": "✅ Atividade rápida · Verdadeiro ou falso"
+    },
+    {
+      "id": "p27-b16",
+      "page": 27,
+      "text": "O tutor administrativo pode conduzir síncrona mediada desde que registre"
+    },
+    {
+      "id": "p27-b17",
+      "page": 27,
+      "text": "corretamente a frequência."
+    },
+    {
+      "id": "p27-b18",
+      "page": 27,
+      "text": "Ver resposta e feedback"
+    },
+    {
+      "id": "p27-b19",
+      "page": 27,
+      "text": "Resposta: Falso. Mesmo com frequência, a condução é do professor regente ou do"
+    },
+    {
+      "id": "p27-b20",
+      "page": 27,
+      "text": "mediador com formação compatível."
+    },
+    {
+      "id": "p27-b21",
+      "page": 27,
+      "text": "▶"
+    },
+    {
+      "id": "p27-b22",
+      "page": 27,
+      "text": "VÍDEO · COMPLEMENTAR"
+    },
+    {
+      "id": "p27-b23",
+      "page": 27,
+      "text": "Webinar ABMES: Explicando o novo marco regulatório do EAD"
+    },
+    {
+      "id": "p27-b24",
+      "page": 27,
+      "text": "ABMES · 2025"
+    },
+    {
+      "id": "p27-b25",
+      "page": 27,
+      "text": "Indicação da gestão. Veja como as IES interpretam as mudanças."
+    },
+    {
+      "id": "p27-b26",
+      "page": 27,
+      "text": "M Ó D U L O 1 · U N I D A D E 3"
+    },
+    {
+      "id": "p27-b27",
+      "page": 27,
+      "text": "Formatos de oferta, vedações e transição"
+    },
+    {
+      "id": "p28-b00",
+      "page": 28,
+      "text": "Capítulo 3 · Avaliações presenciais e cronograma de"
+    },
+    {
+      "id": "p28-b01",
+      "page": 28,
+      "text": "transição"
+    },
+    {
+      "id": "p28-b02",
+      "page": 28,
+      "text": "Além de regular formatos e mediação, o novo marco estabelece regras para o controle"
+    },
+    {
+      "id": "p28-b03",
+      "page": 28,
+      "text": "acadêmico e para as avaliações, com impacto direto nos planos pedagógicos."
+    },
+    {
+      "id": "p28-b04",
+      "page": 28,
+      "text": "OLHO NA NORMA · PROTOCOLO DE AVALIAÇÃO"
+    },
+    {
+      "id": "p28-b05",
+      "page": 28,
+      "text": "Presencialidade: provas físicas periódicas na sede, em campi autorizados ou"
+    },
+    {
+      "id": "p28-b06",
+      "page": 28,
+      "text": "nos polos, nas disciplinas EaD (parciais ou integrais)."
+    },
+    {
+      "id": "p28-b07",
+      "page": 28,
+      "text": "Peso e estrutura: peso majoritário na nota final e questões discursivas de"
+    },
+    {
+      "id": "p28-b08",
+      "page": 28,
+      "text": "análise e síntese com no mínimo 1/3 do peso (exceto avaliações"
+    },
+    {
+      "id": "p28-b09",
+      "page": 28,
+      "text": "eminentemente práticas)."
+    },
+    {
+      "id": "p28-b10",
+      "page": 28,
+      "text": "Identificação segura: responsabilidade da IES, nas avaliações presenciais e a"
+    },
+    {
+      "id": "p28-b11",
+      "page": 28,
+      "text": "distância."
+    },
+    {
+      "id": "p28-b12",
+      "page": 28,
+      "text": "Essas exigências se somam ao que vimos na Unidade 1: a expansão acelerada tornou mais"
+    },
+    {
+      "id": "p28-b13",
+      "page": 28,
+      "text": "visíveis as preocupações com qualidade e avaliação, e o decreto responde com um"
+    },
+    {
+      "id": "p28-b14",
+      "page": 28,
+      "text": "protocolo mais rígido."
+    },
+    {
+      "id": "p28-b15",
+      "page": 28,
+      "text": "Prazo de adequação. O art. 41 fixa prazo improrrogável de dois anos, contado de 20 de"
+    },
+    {
+      "id": "p28-b16",
+      "page": 28,
+      "text": "maio de 2025, para que as IES e os cursos se adequem às novas regras (BRASIL, 2025a)."
+    },
+    {
+      "id": "p28-b17",
+      "page": 28,
+      "text": "Checklist de adequação"
+    },
+    {
+      "id": "p28-b18",
+      "page": 28,
+      "text": "1 Confirme os formatos permitidos"
+    },
+    {
+      "id": "p28-b19",
+      "page": 28,
+      "text": "Liste os cursos e verifique se o formato atual pode ser mantido."
+    },
+    {
+      "id": "p28-b20",
+      "page": 28,
+      "text": "2 Revise o PPC"
+    },
+    {
+      "id": "p28-b21",
+      "page": 28,
+      "text": "Confira formato e distribuição de carga horária frente às regras e às DCN."
+    },
+    {
+      "id": "p28-b22",
+      "page": 28,
+      "text": "3 Organize o registro de frequência"
+    },
+    {
+      "id": "p28-b23",
+      "page": 28,
+      "text": "Teste se a ferramenta on-line gera registro individual."
+    },
+    {
+      "id": "p28-b24",
+      "page": 28,
+      "text": "4 Confira o tamanho dos grupos"
+    },
+    {
+      "id": "p28-b25",
+      "page": 28,
+      "text": "Até 70 por docente ou mediador; divida turmas maiores."
+    },
+    {
+      "id": "p28-b26",
+      "page": 28,
+      "text": "5 Revise as parcerias dos polos"
+    },
+    {
+      "id": "p28-b27",
+      "page": 28,
+      "text": "Responsabilidades acadêmicas, administrativas e financeiras permanecem com a"
+    },
+    {
+      "id": "p28-b28",
+      "page": 28,
+      "text": "M Ó D U L O 1 · U N I D A D E 3"
+    },
+    {
+      "id": "p28-b29",
+      "page": 28,
+      "text": "Formatos de oferta, vedações e transição"
+    },
+    {
+      "id": "p29-b00",
+      "page": 29,
+      "text": "instituição."
+    },
+    {
+      "id": "p29-b01",
+      "page": 29,
+      "text": "Perspectivas sobre a transição"
+    },
+    {
+      "id": "p29-b02",
+      "page": 29,
+      "text": "Diniz (2025) destaca o aumento de custos operacionais e defende uma regulação sensível"
+    },
+    {
+      "id": "p29-b03",
+      "page": 29,
+      "text": "à diversidade dos contextos do país; o texto ajuda a pensar como a adequação dos polos e"
+    },
+    {
+      "id": "p29-b04",
+      "page": 29,
+      "text": "os custos podem afetar o acesso e a permanência. Galasso e Teixeira (2026) analisam a"
+    },
+    {
+      "id": "p29-b05",
+      "page": 29,
+      "text": "evolução da regulação brasileira em diálogo com experiências internacionais e discutem as"
+    },
+    {
+      "id": "p29-b06",
+      "page": 29,
+      "text": "tensões entre qualidade, acesso e autonomia institucional."
+    },
+    {
+      "id": "p29-b07",
+      "page": 29,
+      "text": "▶"
+    },
+    {
+      "id": "p29-b08",
+      "page": 29,
+      "text": "VÍDEO · COMPLEMENTAR Webinar Semesp: novo marco regulatório do EAD (2 h 11 min)"
+    },
+    {
+      "id": "p29-b09",
+      "page": 29,
+      "text": "Semesp · 21 maio 2025"
+    },
+    {
+      "id": "p29-b10",
+      "page": 29,
+      "text": "Durante a exibição, registre uma mudança que afeta o planejamento e uma questão para"
+    },
+    {
+      "id": "p29-b11",
+      "page": 29,
+      "text": "sua equipe. Substitua pela URL exata."
+    },
+    {
+      "id": "p30-b00",
+      "page": 30,
+      "text": "Avaliação formativa e referências"
+    },
+    {
+      "id": "p30-b01",
+      "page": 30,
+      "text": "Para concluir, responda ao questionário do módulo, com 5 questões sobre as Unidades 1, 2"
+    },
+    {
+      "id": "p30-b02",
+      "page": 30,
+      "text": "e 3. Sugestão de configuração no Moodle: atividade Questionário, 2 tentativas, feedback"
+    },
+    {
+      "id": "p30-b03",
+      "page": 30,
+      "text": "após o envio, nota mínima 60%."
+    },
+    {
+      "id": "p30-b04",
+      "page": 30,
+      "text": "Referências"
+    },
+    {
+      "id": "p30-b05",
+      "page": 30,
+      "text": "ALVES, João Roberto Moreira. A história da educação a distância no Brasil. Revista Brasileira de"
+    },
+    {
+      "id": "p30-b06",
+      "page": 30,
+      "text": "Educação a Distância, Rio de Janeiro, 2006."
+    },
+    {
+      "id": "p30-b07",
+      "page": 30,
+      "text": "BARBOSA, Dayse Patrícia Pereira. Guia orientador para adequação dos cursos de"
+    },
+    {
+      "id": "p30-b08",
+      "page": 30,
+      "text": "licenciatura ao novo marco legal da EaD. Recife: UFPE/SPREAD/UAB, 2025."
+    },
+    {
+      "id": "p30-b09",
+      "page": 30,
+      "text": "BRASIL. Decreto nº 12.456, de 19 de maio de 2025. Dispõe sobre a oferta de educação a"
+    },
+    {
+      "id": "p30-b10",
+      "page": 30,
+      "text": "distância por instituições de educação superior em cursos de graduação. Brasília, DF: Presidência"
+    },
+    {
+      "id": "p30-b11",
+      "page": 30,
+      "text": "da República, 2025a."
+    },
+    {
+      "id": "p30-b12",
+      "page": 30,
+      "text": "BRASIL. Decreto nº 2.494, de 10 de fevereiro de 1998. Regulamenta o art. 80 da Lei nº"
+    },
+    {
+      "id": "p30-b13",
+      "page": 30,
+      "text": "9.394/1996. Brasília, DF: Presidência da República, 1998."
+    },
+    {
+      "id": "p30-b14",
+      "page": 30,
+      "text": "BRASIL. Decreto nº 5.622, de 19 de dezembro de 2005. Regulamenta o art. 80 da Lei nº"
+    },
+    {
+      "id": "p30-b15",
+      "page": 30,
+      "text": "9.394/1996. Brasília, DF: Presidência da República, 2005."
+    },
+    {
+      "id": "p30-b16",
+      "page": 30,
+      "text": "BRASIL. Decreto nº 5.800, de 8 de junho de 2006. Dispõe sobre o Sistema Universidade Aberta"
+    },
+    {
+      "id": "p30-b17",
+      "page": 30,
+      "text": "do Brasil. Brasília, DF: Presidência da República, 2006."
+    },
+    {
+      "id": "p30-b18",
+      "page": 30,
+      "text": "BRASIL. Decreto nº 9.057, de 25 de maio de 2017. Regulamentou o art. 80 da Lei nº"
+    },
+    {
+      "id": "p30-b19",
+      "page": 30,
+      "text": "9.394/1996. Revogado pelo Decreto nº 12.456/2025. Brasília, DF: Presidência da República,"
+    },
+    {
+      "id": "p30-b20",
+      "page": 30,
+      "text": "2017a."
+    },
+    {
+      "id": "p30-b21",
+      "page": 30,
+      "text": "BRASIL. Lei nº 9.394, de 20 de dezembro de 1996. Estabelece as diretrizes e bases da"
+    },
+    {
+      "id": "p30-b22",
+      "page": 30,
+      "text": "educação nacional. Brasília, DF: Presidência da República, 1996."
+    },
+    {
+      "id": "p30-b23",
+      "page": 30,
+      "text": "BRASIL. Ministério da Educação. Centro de Gestão e Estudos Estratégicos. ReUni Digital:"
+    },
+    {
+      "id": "p30-b24",
+      "page": 30,
+      "text": "panorama da EaD no Brasil. Brasília, DF: MEC; CGEE, 2022. v. 2."
+    },
+    {
+      "id": "p30-b25",
+      "page": 30,
+      "text": "BRASIL. Ministério da Educação. Portaria MEC nº 378, de 19 de maio de 2025. Brasília, DF:"
+    },
+    {
+      "id": "p30-b26",
+      "page": 30,
+      "text": "MEC, 2025b."
+    },
+    {
+      "id": "p30-b27",
+      "page": 30,
+      "text": "M Ó D U L O 1"
+    },
+    {
+      "id": "p31-b00",
+      "page": 31,
+      "text": "BRASIL. Ministério da Educação. Secretaria de Educação a Distância. Referenciais de"
+    },
+    {
+      "id": "p31-b01",
+      "page": 31,
+      "text": "qualidade para educação superior a distância. Brasília, DF: MEC/SEED, 2007."
+    },
+    {
+      "id": "p31-b02",
+      "page": 31,
+      "text": "CHAVES, Eduardo O. C. [título e dados da obra a conferir]. 1999."
+    },
+    {
+      "id": "p31-b03",
+      "page": 31,
+      "text": "DIAS, Rosilâna Aparecida; LEITE, Lígia Silva. Educação a distância: da legislação ao"
+    },
+    {
+      "id": "p31-b04",
+      "page": 31,
+      "text": "pedagógico. Petrópolis: Vozes, 2014."
+    },
+    {
+      "id": "p31-b05",
+      "page": 31,
+      "text": "DINIZ, Janguiê. O novo marco regulatório da EAD e seus impactos econômicos. Blog ABMES, 16"
+    },
+    {
+      "id": "p31-b06",
+      "page": 31,
+      "text": "jun. 2025."
+    },
+    {
+      "id": "p31-b07",
+      "page": 31,
+      "text": "GALASSO, Bruno José Betti; TEIXEIRA, Dirceu Esdras. Marcos regulatórios em transição: o"
+    },
+    {
+      "id": "p31-b08",
+      "page": 31,
+      "text": "Decreto 12.456/2025 brasileiro e as tendências globais na Educação a Distância (EaD). Ensaio:"
+    },
+    {
+      "id": "p31-b09",
+      "page": 31,
+      "text": "Avaliação e Políticas Públicas em Educação, Rio de Janeiro, v. 34, n. 131, abr./jun. 2026. DOI:"
+    },
+    {
+      "id": "p31-b10",
+      "page": 31,
+      "text": "10.1590/S0104-40362026003405316."
+    },
+    {
+      "id": "p31-b11",
+      "page": 31,
+      "text": "KIPNIS, Bernardo. A Universidade Aberta do Brasil na Universidade de Brasília. Brasília: UnB,"
+    },
+    {
+      "id": "p31-b12",
+      "page": 31,
+      "text": "2009."
+    },
+    {
+      "id": "p31-b13",
+      "page": 31,
+      "text": "MEIRA, Matheus Carvalho. História da Educação a Distância (EAD): origem, evolução e"
+    },
+    {
+      "id": "p31-b14",
+      "page": 31,
+      "text": "impactos no Brasil. YouTube, 18 fev. 2026. 1 vídeo (9 min 53 s). Disponível em:"
+    },
+    {
+      "id": "p31-b15",
+      "page": 31,
+      "text": "https://www.youtube.com/watch?v=nOYg_zcdh_M. Acesso em: 9 dez. 2026."
+    },
+    {
+      "id": "p31-b16",
+      "page": 31,
+      "text": "MOORE, Michael G. Theory of transactional distance. In: KEEGAN, Desmond (ed.). Theoretical"
+    },
+    {
+      "id": "p31-b17",
+      "page": 31,
+      "text": "principles of distance education. London: Routledge, 1993. p. 22-38."
+    },
+    {
+      "id": "p31-b18",
+      "page": 31,
+      "text": "RIBEIRO, Kelly Maria Araújo. Um panorama da educação a distância (EaD) no Brasil. Goiânia:"
+    },
+    {
+      "id": "p31-b19",
+      "page": 31,
+      "text": "LAPAM/UFG, [s. d.]."
+    },
+    {
+      "id": "p31-b20",
+      "page": 31,
+      "text": "SAÚDE DO HOMEM. Evolução da EaD. YouTube, 26 out. 2015. 1 vídeo (3 min 39 s). Disponível"
+    },
+    {
+      "id": "p31-b21",
+      "page": 31,
+      "text": "em: https://www.youtube.com/watch?v=WyEV8ixyf-w. Acesso em: 9 dez. 2026."
+    },
+    {
+      "id": "p31-b22",
+      "page": 31,
+      "text": "UNIVERSIDADE FEDERAL DE PERNAMBUCO. Secretaria de Programas de Educação Aberta e"
+    },
+    {
+      "id": "p31-b23",
+      "page": 31,
+      "text": "Digital. Educação a Distância no Brasil: conceituação, trajetória histórica e consolidação da"
+    },
+    {
+      "id": "p31-b24",
+      "page": 31,
+      "text": "modalidade. Recife: UFPE/SPREAD, 2026a. v. 1."
+    },
+    {
+      "id": "p31-b25",
+      "page": 31,
+      "text": "UNIVERSIDADE FEDERAL DE PERNAMBUCO. Secretaria de Programas de Educação Aberta e"
+    },
+    {
+      "id": "p31-b26",
+      "page": 31,
+      "text": "Digital. Regulação da Educação a Distância no Brasil: trajetória normativa, qualidade e o novo"
+    },
+    {
+      "id": "p31-b27",
+      "page": 31,
+      "text": "marco regulatório. Recife: UFPE/SPREAD, 2026b. v. 2."
+    }
+  ],
+  "comicImage": {
+    "file": "assets/images/modulo-1/hq-original.png",
+    "sha256": "19c83400e23603ffa4a61c7d07ac1cf8a634dda4da16e781d81fb42b2f13bcaf"
+  }
+}
