@@ -1,6 +1,8 @@
 import {escapeHTML, padId} from '../core/html.js';
+import {safeConnectionUrl} from '../core/project-links.js';
+import {connections} from '../../../course-connections.js';
 
-export const learningResourceTypes = new Set(['sourceTable', 'sourceList', 'sourceQuote', 'sourceReferences', 'studyVideo', 'studyConversation', 'studyHints', 'studyMilestones', 'sourceQuiz', 'studyAnswer', 'studyChecklist', 'comicStory']);
+export const learningResourceTypes = new Set(['sourceTable', 'sourceList', 'sourceQuote', 'sourceReferences', 'studyVideo', 'studyConversation', 'studyHints', 'studyMilestones', 'sourceQuiz', 'studyAnswer', 'studyChecklist', 'comicStory', 'finalAssessment']);
 const characters = {
   marina: {name: 'MARINA', role: 'TUTORA', initial: 'M', color: '#d6004c'},
   helena: {name: 'PROF.ª HELENA', role: 'PROFESSORA REGENTE', initial: 'H', color: '#245575'},
@@ -68,11 +70,20 @@ function renderComic(block, id) {
   </div>`, 'learning-section--comic', block.eyebrow);
 }
 
+export function renderFinalAssessment(block, id, config = connections) {
+  const url = safeConnectionUrl(config['avaliacao-final']);
+  const action = url
+    ? `<a class="learning-assessment__action" href="${escapeHTML(url)}" target="_blank" rel="noopener noreferrer" data-assessment-link>Acessar a avaliação <span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>`
+    : `<button class="learning-assessment__action" type="button" disabled aria-describedby="${id}-status" data-assessment-link>Acessar a avaliação <span aria-hidden="true">↗</span></button><p class="learning-assessment__status" id="${id}-status">A avaliação ainda não está disponível.</p>`;
+  return section(id, block.heading, `<div class="learning-assessment"><div class="learning-assessment__copy">${paragraphs(block.paragraphs)}</div><div class="learning-assessment__actions">${action}</div></div>`, 'learning-section--assessment', 'Etapa final');
+}
+
 export function renderLearningResource(block, moduleId, pageId, blockIndex) {
   const id = `resource-${moduleId}-${pageId}-${blockIndex}`;
   switch (block.type) {
     case 'studyConversation': return renderConversation(block, id);
     case 'comicStory': return renderComic(block, id);
+    case 'finalAssessment': return renderFinalAssessment(block, id);
     case 'sourceList': return section(id, block.heading, `<ul class="learning-list${block.layout === 'cards' ? ' learning-list--cards' : ''}">${block.items.map((item, index) => `<li><span class="learning-list__index" aria-hidden="true">${padId(index + 1)}</span><p>${escapeHTML(item)}</p></li>`).join('')}</ul>`);
     case 'sourceTable': return section(id, block.heading, `<p class="learning-table__hint">Deslize o quadro para comparar todas as colunas.</p><div class="learning-table-wrap" role="region" aria-labelledby="${id}" tabindex="0"><table class="learning-table${block.variant === 'timeline' ? ' learning-table--timeline' : block.variant === 'comparison' ? ' learning-table--comparison' : ''}">
       <thead><tr>${block.headers.map(value => `<th scope="col">${escapeHTML(value)}</th>`).join('')}</tr></thead>

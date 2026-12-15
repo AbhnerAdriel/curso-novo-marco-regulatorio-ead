@@ -7,6 +7,7 @@ import {comic} from '../projects/modulo-4/comic.js';
 import {modules} from '../assets/js/data/catalog.js';
 import {modulePageTemplate} from '../assets/js/views/module-view.js';
 import {renderContentBlock} from '../assets/js/components/unit-content.js';
+import {renderFinalAssessment} from '../assets/js/components/learning-resources.js';
 import {collectProjectFiles} from '../scripts/build-projects.mjs';
 
 const source = JSON.parse(await readFile(new URL('./fixtures/module-four-pdf.json', import.meta.url), 'utf8'));
@@ -71,10 +72,28 @@ test('os quatro vídeos, atividades, casos e checklists mantêm o conteúdo', ()
   assert.equal(modules.find(module => module.id === '04').pageCount, courseModule.pages.length);
 });
 
-test('as páginas não expõem fonte PDF, notas de produção ou questionário final não configurado', () => {
+test('as páginas não expõem fonte PDF, notas de produção ou sugestões editoriais de questionário', () => {
   const html = renderPages().join(' ');
-  for (const pattern of [/\bPDF\b/i, /origem do conteúdo/i, /material original/i, /a gravar/i, /revise com a coordenação/i, /avaliação final/i, /questionário final/i]) assert.doesNotMatch(plainText(html), pattern);
+  for (const pattern of [/\bPDF\b/i, /origem do conteúdo/i, /material original/i, /a gravar/i, /revise com a coordenação/i, /sugestão: 10 questões/i, /questionário final/i]) assert.doesNotMatch(plainText(html), pattern);
   assert.doesNotMatch(html, /href="[^"]*\.pdf["?#]/i);
+});
+
+test('a avaliação antecede as referências e usa a URL da atividade sem alterar o endereço', () => {
+  const evaluation = courseModule.pages.at(-2);
+  assert.equal(evaluation.title, 'Avaliação da Aprendizagem');
+  assert.equal(courseModule.pages.at(-1).title, 'Referências');
+  assert.equal(evaluation.blocks.length, 1);
+  const block = evaluation.blocks[0];
+  assert.equal(block.type, 'finalAssessment');
+  const disabled = renderFinalAssessment(block, 'assessment-test', {'avaliacao-final': ''});
+  assert.match(disabled, /<button[^>]+disabled[^>]*data-assessment-link/);
+  assert.match(disabled, /A avaliação ainda não está disponível/);
+  const url = 'https://moodle.example/mod/quiz/view.php?id=34&attempt=2';
+  const configured = renderFinalAssessment(block, 'assessment-test', {'avaliacao-final': url});
+  assert.ok(configured.includes('href="https://moodle.example/mod/quiz/view.php?id=34&amp;attempt=2"'));
+  assert.match(configured, /target="_blank" rel="noopener noreferrer"/);
+  assert.doesNotMatch(configured, /ainda não está disponível/);
+  assert.match(renderFinalAssessment(block, 'assessment-test', {'avaliacao-final': 'javascript:alert(1)'}), /<button[^>]+disabled/);
 });
 
 test('o pacote contém os recursos do Módulo 04 e exclui o PDF de origem', async () => {

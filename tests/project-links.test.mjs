@@ -2,8 +2,14 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {projectUrl, safeConnectionUrl, projectLinkAttributes} from '../assets/js/core/project-links.js';
 import {parseRoute, resolveProjectRoute, moduleHash, localHash} from '../assets/js/core/router.js';
+import {projectIds} from '../course-connections.js';
 
 const location = {pathname: '/moodle/pluginfile.php/101/mod_resource/content/1/index.html', search: '?preview=1'};
+
+test('a avaliação externa não é tratada como projeto nem gera pacote', () => {
+  assert.deepEqual(projectIds, ['home', 'modulo-1', 'modulo-2', 'modulo-3', 'modulo-4']);
+  assert.equal(projectUrl('avaliacao-final', {currentProject: 'modulo-4', config: {'avaliacao-final': 'https://moodle.example/mod/quiz/view.php?id=34'}}), '');
+});
 
 test('paginação mantém o recurso atual e seus parâmetros mesmo com base HTML', () => {
   assert.equal(projectUrl('modulo-2', {currentProject: 'modulo-2', standalone: true, page: '03', location}), `${location.pathname}${location.search}#/modulo/02/pagina/03`);

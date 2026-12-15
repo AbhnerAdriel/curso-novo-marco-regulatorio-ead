@@ -37,6 +37,8 @@ O build mantém a página inicial, o guia, os avisos, a biblioteca e os ebooks e
 
 Preencha `connections` em [course-connections.js](course-connections.js) com a URL da Home e de cada módulo. Use URLs sem fragmentos `#`; a navegação acrescenta a página de destino. O mesmo arquivo mantém em `activities` os links de avisos, fórum de apresentação e projeto pedagógico já usados no curso.
 
+No mesmo objeto, preencha `'avaliacao-final'` com a URL da atividade de avaliação final do Moodle, por exemplo `https://seu-moodle.example/mod/quiz/view.php?id=123`. O botão na página “Avaliação da Aprendizagem” do Módulo 04 abrirá essa URL diretamente. Enquanto o campo estiver vazio, o botão permanecerá desativado. A atividade deve ser configurada no Moodle; esse endereço não gera outro ZIP.
+
 As URLs desses novos recursos começam vazias. Não foram reutilizados IDs do curso PICS. Em pacotes gerados, links para outros projetos ficam desativados enquanto sua URL não estiver configurada. As páginas e atividades do próprio módulo continuam disponíveis.
 
 Depois de preencher os destinos:

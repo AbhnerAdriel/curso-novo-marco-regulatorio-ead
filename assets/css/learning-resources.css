@@ -127,6 +127,14 @@
 .learning-section--video .lesson-media__frame { aspect-ratio: 16 / 9; }
 .learning-video__description { margin-top: 1.3rem; }
 .learning-video__external { display: inline-flex; align-items: center; gap: .5rem; min-height: 44px; margin-top: 1rem; color: var(--ink); font-size: .9rem; font-weight: 800; text-underline-offset: 4px; }
+.learning-assessment { max-width: 840px; padding: clamp(1.5rem, 4vw, 2.5rem); border: 1px solid var(--neutral-200); border-left: 4px solid var(--cyan); background: var(--neutral-50); }
+.learning-assessment__copy { max-width: 65ch; }
+.learning-assessment__actions { margin-top: 1.75rem; }
+.learning-assessment__action { min-height: 48px; max-width: 100%; padding: .85rem 1.2rem; border: 2px solid var(--pink-600); border-radius: var(--radius-xs); display: inline-flex; align-items: center; justify-content: center; gap: .75rem; color: var(--white); background: var(--pink-600); font: 800 .9rem/1.4 var(--font-body); text-align: center; text-decoration: none; cursor: pointer; }
+.learning-assessment__action:hover:not(:disabled) { border-color: var(--pink-700); background: var(--pink-700); }
+.learning-assessment__action:focus-visible { outline: 3px solid var(--cyan); outline-offset: 4px; }
+.learning-assessment__action:disabled { color: var(--neutral-700); border-color: var(--neutral-300); background: var(--neutral-100); cursor: not-allowed; }
+.learning-assessment__status { margin: .9rem 0 0; color: var(--neutral-700); font-size: .9rem !important; }
 .learning-references { margin: 0; padding-left: 1.4rem; }
 .learning-references li { padding: 1rem 0 1rem .75rem; border-bottom: 1px solid var(--neutral-200); font-size: .95rem; overflow-wrap: anywhere; }
 

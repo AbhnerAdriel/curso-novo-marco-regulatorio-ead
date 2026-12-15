@@ -45,7 +45,7 @@ export const modules = deepFreeze([
     "cardTitle": "O Tutor da UAB diante do Novo Cenário",
     "title": "A tutoria na prática: papéis, acompanhamento e conformidade",
     "firstPageId": "01",
-    "pageCount": 11
+    "pageCount": 12
   }
 ]);
 

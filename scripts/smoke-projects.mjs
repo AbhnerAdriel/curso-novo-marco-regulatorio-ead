@@ -40,7 +40,7 @@ function send(method, params = {}, sessionId) {
 
 const types = {'.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8',
   '.json': 'application/json; charset=utf-8', '.png': 'image/png', '.webp': 'image/webp'};
-async function startServer(directory, moodle = false) {
+async function startServer(directory, moodle = false, isolated = false) {
   let origin;
   const server = createServer(async (req, res) => {
     try {
@@ -63,8 +63,9 @@ async function startServer(directory, moodle = false) {
       const relative = path.relative(directory, file);
       if (relative === '..' || relative.startsWith(`..${path.sep}`) || path.isAbsolute(relative)) throw new Error('Caminho inválido');
       let content = await fs.readFile(file);
-      if (moodle && file.endsWith('course-connections.js')) {
-        const connections = Object.fromEntries(projectIds.map((id, index) => [id, `${origin}/mod/resource/view.php?id=${200 + index}`]));
+      if ((moodle || isolated) && file.endsWith('course-connections.js')) {
+        const connections = Object.fromEntries(projectIds.map((id, index) => [id, moodle ? `${origin}/mod/resource/view.php?id=${200 + index}` : '']));
+        connections['avaliacao-final'] = moodle ? `${origin}/mod/quiz/view.php?id=999` : '';
         content = Buffer.from(content.toString('utf8').replace(/export const connections = Object\.freeze\(\{[\s\S]*?\}\);/, `export const connections = Object.freeze(${JSON.stringify(connections)});`));
       }
       res.writeHead(200, {'content-type': types[path.extname(file)] || 'application/octet-stream', 'cache-control': 'no-store'});
@@ -190,7 +191,7 @@ async function tabFor(origin) {
 }
 
 async function isolatedProject(id) {
-  const server = await startServer(path.join(root, 'dist', packageName(id)));
+  const server = await startServer(path.join(root, 'dist', packageName(id)), false, true);
   const tab = await tabFor(server.origin);
   try {
     await tab.navigate(`${server.origin}/index.html`);
@@ -283,8 +284,18 @@ async function isolatedProject(id) {
             return 'OK';
           })()`);
           assert.equal(result, 'OK', page.title);
+          if (id === 'modulo-4' && page.title === 'Avaliação da Aprendizagem') {
+            assert.equal(await tab.evaluate("document.querySelector('[data-assessment-link]')?.disabled"), true, 'atividade sem URL fica indisponível');
+            assert.equal(await tab.evaluate("document.querySelector('[data-assessment-link]')?.hasAttribute('href')"), false);
+            await tab.evaluate("document.querySelector('.learning-assessment').scrollIntoView({block:'start'})");
+            await tab.screenshot('modulo-4-avaliacao-desktop');
+          }
           await tab.viewport(true);
           assert.equal(await tab.evaluate('document.documentElement.scrollWidth <= innerWidth + 2'), true, `largura mobile: ${page.title}`);
+          if (id === 'modulo-4' && page.title === 'Avaliação da Aprendizagem') {
+            await tab.evaluate("document.querySelector('.learning-assessment').scrollIntoView({block:'start'})");
+            await tab.screenshot('modulo-4-avaliacao-mobile');
+          }
           await tab.checkPagination(module, index, 'celular');
           if (index === 1) {
             await tab.evaluate("document.querySelector('.module-page-pagination [rel=prev]').click()");
@@ -351,7 +362,7 @@ async function isolatedProject(id) {
 }
 
 async function sourcePreview() {
-  const server = await startServer(root);
+  const server = await startServer(root, false, true);
   const tab = await tabFor(server.origin);
   try {
     await tab.navigate(`${server.origin}/index.html`);
@@ -391,6 +402,12 @@ async function moodleConnections() {
       await tab.evaluate("document.querySelectorAll('[data-sidebar-link]')[1].click()");
       await tab.waitFor(`document.querySelector('#lesson-title')?.textContent === ${JSON.stringify(module.pages[1].title)}`);
       assert.equal(await tab.evaluate('location.pathname'), `/pluginfile.php/${201 + index}/mod_resource/content/1/index.html`);
+      if (module.id === '04') {
+        await tab.evaluate("document.querySelector('[data-sidebar-link][href$=\"pagina/11\"]').click()");
+        await tab.waitFor("document.querySelector('#lesson-title')?.textContent === 'Avaliação da Aprendizagem'");
+        assert.equal(await tab.evaluate("document.querySelector('[data-assessment-link]')?.href"), `${server.origin}/mod/quiz/view.php?id=999`);
+        assert.equal(await tab.evaluate("document.querySelector('[data-assessment-link]')?.target"), '_blank');
+      }
       await tab.evaluate("document.querySelector('[data-sidebar-home]').click()");
       await tab.waitFor("document.querySelector('#course-title')");
     }

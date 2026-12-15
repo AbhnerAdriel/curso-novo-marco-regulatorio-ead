@@ -84,7 +84,13 @@ export const courseModule = deepFreeze({
       note('Em resumo.', t(10, 6, 7).replace('Em resumo. ', ''))
     ]),
     page(10, 2, 'HQ do módulo', 'HQ · Quem corrige a prova?', [10, 11, 12], [comic]),
-    page(11, 0, 'Referências', 'Referências', [2, 13], [
+    page(11, 0, 'Avaliação da Aprendizagem', 'Avaliação da Aprendizagem', [], [
+      {type: 'finalAssessment', heading: 'Conclusão do curso', paragraphs: [
+        'A avaliação final reúne os conhecimentos estudados ao longo dos quatro módulos e faz parte da conclusão do curso para certificação.',
+        'Acesse a atividade para consultar as orientações e responder à avaliação no ambiente do curso.'
+      ]}
+    ]),
+    page(12, 0, 'Referências', 'Referências', [2, 13], [
       {type: 'sourceReferences', heading: 'Referências', items: [
         t(13, 4, 6), t(13, 7, 8), t(13, 9, 11), t(13, 12, 14), t(13, 15, 16), t(13, 17, 18), t(13, 19, 21), t(13, 22, 24), t(2, 31)
       ]}
